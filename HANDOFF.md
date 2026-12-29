@@ -23,17 +23,21 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Current checkpoint
 
-- Corpus baseline `67659c7` contains 47 pinned official PDF receipts, 5,355 pages and a processor with 13 passing tests. The local index has 17 reviewed passages. Originals, virtual environment, model weights, OCR output and databases are ignored by Git. [Reproduction guide](05-Documentation/Legal-Corpus.md)
+- SMS answer implementation `7fd1a3e` on `feat/sms-grounded-answer`, based on `0065d1d` and the product-direction commit `163a6ab`. Use `git branch -a --contains 7fd1a3e` to confirm where the feature has landed.
+- The offline CLI answers general English and French questions about advertising SMS from the reviewed Law 09-08 Article 10 passage and cited CNDP guidance. It labels the 2009 source and applicability limit, abstains on uncovered requests, and declines case advice, court predictions and non-Moroccan law. Current-law status remains unknown. [Legal review](02-Research/Data-Protection-Verification.md#direct-marketing-by-sms--article-10)
+- Last checks on 2026-12-29 passed 20/20 unit tests and 22/22 CLI question cases, plus two missing-evidence/index checks. Both index audits covered 47 PDFs, 5,355 pages and 28 reviewed passages. Local keyword index `dce7b92658ab7dd4.sqlite` and hybrid index `989e821f5ea08e92.sqlite` are ignored artifacts. [Exact commands and retrieval results](05-Documentation/Legal-Corpus.md#grounded-cli-answer-for-advertising-sms)
+
+- Corpus baseline `67659c7` contains 47 pinned official PDF receipts, 5,355 pages and a processor with 13 passing tests. The original index had 17 reviewed passages. Originals, virtual environment, model weights, OCR output and databases are ignored by Git. [Reproduction guide](05-Documentation/Legal-Corpus.md)
 - The data-protection review established historical commencement evidence for Law 09-08 and ran column OCR on all five pages of the French decree. Its supplemental evaluation found 3/5 expected articles and abstained on 2/2 queries. All three data-protection editions remain `unknown` for current-law retrieval. [Review and exact commands](02-Research/Data-Protection-Verification.md)
-- The local index has 27 reviewed passages. The cosine cutoff and case-reference rule improved hybrid abstention to 3/3 on the bilingual set and 7/8 on fresh questions. Both sets retained all expected articles at five. The remaining false return is a current CNDP mailing-address question. Current-law status verification remains open. [Retrieval abstention check](02-Research/Data-Protection-Verification.md#retrieval-abstention-check)
+- In the prior 27-passage index, the cosine cutoff and case-reference rule improved hybrid abstention to 3/3 on the bilingual set and 7/8 on fresh questions. Both sets retained all expected articles at five. The remaining false return is a current CNDP mailing-address question. Current-law status verification remains open. [Retrieval abstention check](02-Research/Data-Protection-Verification.md#retrieval-abstention-check)
 - The local search demo was retired and its servers stopped. The roadmap records the confirmed first audience, workflow and legal domain. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2026-12-29)
 - The existing `_governance-backups/` directory is user work outside this change. Preserve it and stage by explicit path.
 
 ## Resume here
 
-1. Build the first CLI answer for phone-number use in advertising SMS. Verify Article 10 against the official edition and check CNDP guidance and later changes before describing applicability.
-2. Evaluate supported variants, misleading premises, missing evidence and excluded requests. Continue the decree OCR and applicability review as future corpus work.
-3. Pull the latest GitHub refs before publishing. Use a focused branch, make meaningful verified commits, and push to `origin`. Land checked changes on the default branch without rewriting history or bypassing required checks. Keep work-in-progress on its feature branch and record its URL when useful.
+1. Resolve the Article 10 applicability gap. Check draft 053.26 against SGG and Parliament for adoption and commencement, and reconcile the statute, CNDP SMS guidance and consumer and telecom rules before opening current-law answers.
+2. Collect independent citizen questions in French, Arabic and Darija, including opt-out, channel and prior-customer variants, and evaluate abstention before expanding the answer workflow. The CLI currently uses fixed intent patterns and the two supported answer languages.
+3. Continue the decree OCR page-boundary and applicability review before admitting decree passages.
 
 ## Update before handoff
 

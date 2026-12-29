@@ -23,7 +23,7 @@ tags: [abrid, status, project-management]
 | Local repository | SecondBrain/Projects/Abrid |
 | Corpus baseline commit | 67659c7 |
 | Agent continuity | [Handoff](HANDOFF.md) |
-| Application status | Document processor and command-line retrieval experiment |
+| Application status | Document processor, retrieval and local cited SMS answers |
 | Launch status | Not launched |
 
 The corpus and experiment were audited on 2026-12-29. Batch 01 has 47 official PDFs and 5,355 pages. Of 11,361 candidate chunks, 17 page-checked passages were indexed. Hybrid article recall@5 was 13/14, with 3/5 expected abstentions. The current-law scope is empty pending legal verification. Four OCR samples ran. The full OCR queue is 287 pages across five PDFs. All 13 automated tests passed. [Legal corpus and retrieval](05-Documentation/Legal-Corpus.md)
@@ -32,7 +32,9 @@ The follow-up verified historical data-protection dates against CNDP and SGG, ra
 
 The local search demo was retired. The roadmap is the active plan. The maintainer confirmed Moroccan citizens and personal data protection, starting with a question about using a phone number for marketing. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2026-12-29)
 
-The current 27-passage index uses cosine-gated hybrid retrieval. It retrieved all expected articles at five on the bilingual and fresh validation sets. Correct abstentions improved to 3/3 and 7/8 respectively. The remaining false return asks for a current CNDP mailing address. The 15 remaining corpus and retrieval tests passed after the website was retired. [Retrieval abstention check](02-Research/Data-Protection-Verification.md#retrieval-abstention-check)
+The prior 27-passage index used cosine-gated hybrid retrieval. It retrieved all expected articles at five on the bilingual and fresh validation sets. Correct abstentions improved to 3/3 and 7/8 respectively. The remaining false return asks for a current CNDP mailing address. The 15 remaining corpus and retrieval tests passed after the website was retired. [Retrieval abstention check](02-Research/Data-Protection-Verification.md#retrieval-abstention-check)
+
+The 28-passage index adds the checked French Article 10. The local CLI provides dated, cited answers about SMS marketing in English and French and abstains when it lacks reviewed evidence. Both indexes passed the corpus audit. The 20 unit tests and 22 CLI question cases passed. These small sets cover the local slice and its boundary checks. Current-law applicability remains unverified. [Implementation and reproduction](05-Documentation/Legal-Corpus.md#grounded-cli-answer-for-advertising-sms)
 
 ## Product direction
 
@@ -83,8 +85,8 @@ Objective: establish a reliable foundation before committing to expensive implem
 
 ## Immediate next steps
 
-1. Verify the legal evidence for marketing SMS and build the [first CLI answer](Backlog.md#abr-008--specify-the-first-vertical-slice) with citations and abstention.
-2. Evaluate supported questions, misleading premises, uncovered topics and exclusions.
+1. Verify Article 10 applicability and watch draft 053.26 before considering current-law answers. [Research](02-Research/Data-Protection-Verification.md#direct-marketing-by-sms--article-10)
+2. Evaluate independently collected citizen questions in French, Arabic and Darija before expanding the [answer slice](Backlog.md#abr-008--specify-the-first-vertical-slice).
 3. Track governance review and client instruction loading in the [foundation backlog](Backlog.md#p0--foundation).
 
 ## Open questions

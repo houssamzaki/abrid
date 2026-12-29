@@ -217,12 +217,13 @@ Acceptance criteria:
 ## ABR-008 — Specify the first vertical slice
 
 - Priority: P1
-- Status: in-progress
+- Status: in-review
 - Owner: unclaimed
 - Phase: 0
 - Dependencies: ABR-004, ABR-005, ABR-006, ABR-007, ABR-014, ABR-015
 - Related decisions: [D-003](Decisions.md#d-003--initial-product-direction), [D-005](Decisions.md#d-005--roadmap-technology-choices-remain-proposals)
-- Related research: Pending
+- Related research: [Article 10 and CNDP guidance](02-Research/Data-Protection-Verification.md#direct-marketing-by-sms--article-10)
+- Local checkpoint: The English and French SMS workflow passed 20 unit tests and 22 CLI question cases. Review Article 10's applicability and the treatment of the SMS exception before a wider rollout. [Implementation and checks](05-Documentation/Legal-Corpus.md#grounded-cli-answer-for-advertising-sms)
 
 Acceptance criteria:
 
@@ -242,7 +243,8 @@ Acceptance criteria:
 - Phase: 0
 - Dependencies: ABR-004, ABR-005, ABR-006
 - Related decisions: [D-003](Decisions.md#d-003--initial-product-direction), [D-005](Decisions.md#d-005--roadmap-technology-choices-remain-proposals)
-- Related research: Pending
+- Related research: [Answer and retrieval evaluation](05-Documentation/Legal-Corpus.md#grounded-cli-answer-for-advertising-sms)
+- Next check: Collect independent citizen questions in French, Arabic and Darija before changing the answer router. Cover scope, false premises, case-specific questions and source freshness.
 
 Acceptance criteria:
 
@@ -343,7 +345,7 @@ Acceptance criteria:
 
 Data-protection follow-up for ABR-005, ABR-006 and ABR-009 records historical dates, the French decree’s OCR boundary, and seven supplemental cases. Articles 19 and 67 passed full-page review and are indexed for edition lookup. Amendment and applicability review remains open. [Data-protection verification](02-Research/Data-Protection-Verification.md)
 
-ABR-003 has a roadmap checkpoint that records verified source and retrieval progress and records the confirmed ABR-004 product decision. ABR-008 retains the command-line retrieval and citation experiments as evidence for its acceptance criteria. The local search website was retired. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2026-12-29)
+The roadmap checkpoint records verified corpus and retrieval progress, the confirmed ABR-004 product decision, and the tested ABR-008 CLI slice. The local search website was retired. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2026-12-29)
 
 # Backlog maintenance
 

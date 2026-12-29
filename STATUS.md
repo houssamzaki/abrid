@@ -21,12 +21,14 @@ tags: [abrid, status, project-management]
 | Primary branch | main |
 | GitHub | https://github.com/houssamzaki/abrid |
 | Local repository | SecondBrain/Projects/Abrid |
-| Latest confirmed commit | 423ce6f |
-| Git relationship | Local main aligned with recorded origin/main |
+| Corpus baseline commit | 67659c7 |
+| Agent continuity | [Handoff](HANDOFF.md) |
 | Application status | Local document processor and retrieval experiment |
 | Launch status | Not launched |
 
 The corpus and experiment were audited on 2026-12-29. Batch 01 has 47 official PDFs and 5,355 pages. Of 11,361 candidate chunks, 17 page-checked passages were indexed. Hybrid article recall@5 was 13/14, with 3/5 expected abstentions. The current-law scope is empty pending legal verification. Four OCR samples ran. The full OCR queue is 287 pages across five PDFs. All 13 automated tests passed. [Legal corpus and retrieval](05-Documentation/Legal-Corpus.md)
+
+The follow-up verified historical data-protection dates against CNDP and SGG, ran two-column OCR on five decree pages, and evaluated seven supplemental questions. The unknown-status editions still require an amendment and applicability review. [Data-protection verification](02-Research/Data-Protection-Verification.md)
 
 ## Product direction
 

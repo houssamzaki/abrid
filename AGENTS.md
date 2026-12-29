@@ -40,14 +40,9 @@ Client-native instruction files are discovery and bootstrap mechanisms. They may
 
 ## 3. Mandatory onboarding
 
-Before starting work, read:
+Before starting work, read this file and [HANDOFF.md](HANDOFF.md). Read the relevant sections of STATUS.md, Decisions.md, Conventions.md, Backlog.md and the linked implementation or research. Follow the active task’s dependencies, ownership, and acceptance criteria. Consult the roadmap when the task changes a phase or scope.
 
-1. AGENTS.md
-2. STATUS.md
-3. Decisions.md
-4. Conventions.md
-5. Backlog.md: inspect the backlog and read the entries relevant to the assigned task, including their dependencies, ownership, acceptance criteria, and related decisions or research.
-6. Relevant roadmap, research, architecture, and development documents.
+Before handing off, update HANDOFF.md with verified progress, the next concrete action, relevant links and blockers. Keep detailed evidence in the owning project file.
 
 Then inspect:
 
@@ -257,7 +252,7 @@ Never create artificial empty commits to increase contribution activity.
 
 Never force-push or rewrite history without explicit authorization.
 
-Do not commit or push unless authorized.
+The maintainer authorizes focused commits and pushes to ABRID’s existing GitHub origin for completed, verified work. Use feature branches for changes in progress. Follow repository protections when landing checked work on the default branch. Preserve history and stage only files related to the task.
 
 ## 12. Documentation maintenance
 

@@ -18,10 +18,25 @@ REV = "faf4aa4225822f3bc6376869cb1164e8e3feedd0"
 EXPERIMENT = ROOT/"08-Experiments/Retrieval"
 STOP = set("a au aux ce ces dans de des du en est et il la le les ma mon ou par pour que quel quelle quelles quels qui sa se son sur un une à أي أن أو التي الذي على عن في ما من هل هو هي و واش شنو".split())
 
+# shortcut: calibrated on the reviewed demo corpus, re-evaluate when the index or model changes.
+MIN_COSINE = 0.35
+CASE_REFERENCE = re.compile(
+    r"^(?:quel(?:le)? est|donne[ -]moi|indique[ -]moi|retrouve)"
+    r"\s+(?:le |la )?(?:numero(?: de suivi)?|reference|statut|etat)"
+    r"(?: personnel(?:le)?)?\s+(?:de )?(?:mon|ma|mes)\s+(?:dossier|demande|declaration|plainte)\b"
+    r"|^ou en (?:est|sont)\s+(?:mon|ma|mes)\s+(?:dossier|demande|declaration|plainte)\b"
+    r"|^(?:ما هو|ماهو|شنو|اعطني|اعطيني)\s+رقم\s+"
+    r"(?:(?:ملفي|طلبي|شكايتي)|(?:الملف|الطلب|الشكاية)\s+ديالي)\b"
+)
+
+
+def normalize(text):
+    norm = unicodedata.normalize("NFKD", text.casefold())
+    return "".join(c for c in norm if unicodedata.category(c) != "Mn")
+
+
 def terms(text):
-    norm=unicodedata.normalize("NFKD",text.casefold())
-    norm="".join(c for c in norm if unicodedata.category(c)!="Mn")
-    return list(dict.fromkeys(w for w in re.findall(r"[^\W_]+",norm) if len(w)>1 and w not in STOP))
+    return list(dict.fromkeys(w for w in re.findall(r"[^\W_]+", normalize(text)) if len(w)>1 and w not in STOP))
 
 @lru_cache(maxsize=1)
 def encoder():
@@ -85,7 +100,7 @@ def search(db, query, k=5, language=None, document_id=None, status="current", mo
     if not 1<=k<=100 or mode not in {"keyword","semantic","hybrid"} or status not in {"edition","unknown","historical","current","repealed"}:
         raise ValueError("invalid retrieval options")
     words=terms(query)
-    if not words:
+    if not words or CASE_REFERENCE.search(normalize(query).strip()):
         return []
     predicates=["p.status != 'repealed'"]
     args=[]
@@ -97,24 +112,33 @@ def search(db, query, k=5, language=None, document_id=None, status="current", mo
     rows=db.execute("SELECT p.id,p.payload,p.vector FROM passage p WHERE "+where,args).fetchall()
     if not rows:
         return []
-    ranks=Counter()
-    if mode in {"keyword","hybrid"}:
-        match=" OR ".join('"'+w+'"' for w in words[:50])
-        hits=db.execute("SELECT p.id FROM terms_idx JOIN passage p ON p.id=terms_idx.rowid WHERE terms_idx MATCH ? AND "+where+" ORDER BY bm25(terms_idx),p.id",[match,*args])
-        for rank,(i,) in enumerate(hits,1):
-            ranks[i]+=1/(30+rank)
-    if mode in {"semantic","hybrid"}:
-        if db.execute("SELECT semantic,revision FROM config").fetchone()!=(1,REV):
+    ranks = Counter()
+    eligible = {i for i, _, _ in rows}
+    if mode in {"semantic", "hybrid"}:
+        if db.execute("SELECT semantic,revision FROM config").fetchone() != (1, REV):
             raise ValueError("semantic mode requires the matching vector index")
-        vec=list(next(iter(encoder().embed([query]))))
-        similarities=[]
-        for i,_,blob in rows:
-            v=struct.unpack("<"+"f"*(len(blob)//4),blob)
-            score=math.fsum(float(a)*b for a,b in zip(vec,v,strict=True))
-            if score>=.45:
-                similarities.append((score,i))
-        for rank,(_,i) in enumerate(sorted(similarities,key=lambda x:(-x[0],x[1])),1):
-            ranks[i]+=1/(30+rank)
+        vector = list(next(iter(encoder().embed([query]))))
+        query_length = math.hypot(*vector)
+        similarities = []
+        for i, _, blob in rows:
+            candidate = struct.unpack("<" + "f" * (len(blob) // 4), blob)
+            magnitude = query_length * math.hypot(*candidate)
+            if magnitude == 0:
+                continue
+            cosine = math.fsum(float(a) * b for a, b in zip(vector, candidate, strict=True)) / magnitude
+            if cosine >= MIN_COSINE:
+                similarities.append((cosine, i))
+        eligible = {i for _, i in similarities}
+        for rank, (_, i) in enumerate(sorted(similarities, key=lambda x: (-x[0], x[1])), 1):
+            ranks[i] += 1 / (30 + rank)
+    if mode in {"keyword", "hybrid"}:
+        match = " OR ".join('"' + word + '"' for word in words[:50])
+        hits = db.execute(
+            "SELECT p.id FROM terms_idx JOIN passage p ON p.id=terms_idx.rowid "
+            "WHERE terms_idx MATCH ? AND " + where + " ORDER BY bm25(terms_idx),p.id", [match, *args]
+        )
+        for rank, i in enumerate((i for (i,) in hits if i in eligible), 1):
+            ranks[i] += 1 / (30 + rank)
     payload={i:json.loads(p) for i,p,_ in rows}
     return [dict(payload[i],score=ranks[i],citation=payload[i]["source_url"]+"#page="+str(payload[i]["page_start"]))
             for i in sorted(ranks,key=lambda i:(-ranks[i],i))[:k]]

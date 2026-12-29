@@ -39,6 +39,24 @@ The refreshed official-source searches covered amendments to Law 09-08 and its i
 
 The same eleven questions ran against the 19- and 27-passage indexes. Hybrid article recall@5 rose from 0/8 to 8/8 as the expected passages became available. Rank-one recall was 7/8 after expansion. Article 8 in French ranked fourth on its complaint question. Hybrid correctly abstained on the current-law question and returned passages for the personal case-number and astronomy questions. Keyword search returned 6/8 target articles at five and correctly abstained on two of three negatives. These checks cover source availability and small-sample ranking. A relevance gate still needs evaluation before using these results for generated answers. [Questions](../08-Experiments/Retrieval/data-protection-bilingual-questions.jsonl) · [19-passage run](../08-Experiments/Retrieval/evaluation-a3de81d601c6.json) · [27-passage run](../08-Experiments/Retrieval/evaluation-f16dde05fcdd.json)
 
+## Retrieval abstention check
+
+The score previously compared raw dot products from unnormalized MiniLM vectors with a fixed cutoff. Similarity now uses cosine with a 0.35 cutoff shared by semantic and hybrid retrieval. Keyword matches can change hybrid ranking among eligible passages. Local keyword search still works without the model. Recognized French and Moroccan Arabic requests for personal case references or status return no passages because the index contains legislation.
+
+| Hybrid evaluation at five | Articles before → after | Correct abstentions before → after |
+|---|---:|---:|
+| Bilingual data-protection questions | 8/8 → 8/8 | 1/3 → 3/3 |
+| Fresh validation questions | 5/5 → 5/5 | 1/8 → 7/8 |
+
+Both comparisons use the same 27-passage index. The fresh questions were recorded before the retrieval change. The remaining false return asks for the current address to send a CNDP rectification request. It retrieves passages on the rectification right that contain no mailing address. Current-law controls still returned no passages for requests in the verified-current scope. These small sets measure retrieval behavior on a limited corpus. [Bilingual results](../08-Experiments/Retrieval/evaluation-93b5385413d2.json) · [Fresh questions](../08-Experiments/Retrieval/abstention-validation-questions.jsonl) · [Fresh baseline](../08-Experiments/Retrieval/evaluation-b1a7c4d53753.json) · [Fresh results](../08-Experiments/Retrieval/evaluation-05ecab75419b.json)
+
+```powershell
+$dev = '04-Development/Document-Processor'
+$python = "$dev/.venv/Scripts/python.exe"
+& $python -B "$dev/evaluate.py" 08-Experiments/Retrieval/indexes/3f14fb498000d476.sqlite --questions 08-Experiments/Retrieval/abstention-validation-questions.jsonl
+& $python -B -m unittest discover -s $dev -p 'test_*.py' -v
+```
+
 ## French decree OCR
 
 Rendered all five pages to verify the two-column layout. At 250 DPI, processing each column separately and reading left before right eliminated the page 1 interleaving. The recognizable numbered headings appeared in increasing order on all five pages. OCR still misread punctuation, including `ART, 2.` on page 1. Page 5 contains the next gazette instrument after Article 51 and needs cropping at the document boundary. Whole pages and partial OCR passages remain excluded from retrieval.

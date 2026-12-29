@@ -35,5 +35,5 @@ Open the loopback address printed in the terminal. Keep the terminal open while 
 ## Evidence
 
 - 47 original PDF receipts, 27 visually reviewed passages from nine editions in the updated jury index.
-- The bilingual follow-up retrieved eight of eight expected articles in the top five. Hybrid search correctly abstained on one of three negative cases. [Evaluation results](../08-Experiments/Retrieval/evaluation-f16dde05fcdd.json)
+- Hybrid search now finds all eight expected bilingual articles at five and abstains on all three negative cases. The separate fresh set has five of five article hits and seven of eight correct abstentions. [Retrieval abstention check](../02-Research/Data-Protection-Verification.md#retrieval-abstention-check)
 - Open items include broader independent relevance evaluation, current-law review, and visual inspection of the full decree OCR. [Data-protection review](../02-Research/Data-Protection-Verification.md)

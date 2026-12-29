@@ -1,4 +1,6 @@
 import json
+import sqlite3
+import struct
 import tempfile
 import unittest
 from pathlib import Path
@@ -10,7 +12,7 @@ import pymupdf
 
 import corpus
 from process import chunks, extract, process, quality
-from retrieve import build, readonly, search
+from retrieve import REV, build, readonly, search
 
 class CorpusTests(unittest.TestCase):
     def setUp(self):
@@ -154,6 +156,36 @@ class CorpusTests(unittest.TestCase):
             self.assertTrue(hits[0]["citation"].endswith("#page=1"))
             self.assertEqual(search(db,"données",status="repealed",mode="keyword"),[])
             self.assertEqual(search(db,"",status="edition",mode="keyword"),[])
+
+    def test_cosine_gate_ignores_vector_scale_and_filters_weak_keyword_hits(self):
+        with sqlite3.connect(":memory:") as db:
+            db.executescript("""
+                CREATE TABLE passage(id INTEGER, doc TEXT, lang TEXT, status TEXT, payload TEXT, vector BLOB);
+                CREATE VIRTUAL TABLE terms_idx USING fts5(terms);
+                CREATE TABLE config(semantic INTEGER, revision TEXT);
+                INSERT INTO terms_idx(rowid, terms) VALUES (1, 'donnees'), (2, 'donnees');
+            """)
+            db.execute("INSERT INTO config VALUES (1, ?)", (REV,))
+            for i, vector in enumerate(((1, 0), (10, 100)), 1):
+                payload = json.dumps({"source_url": "https://www.sgg.gov.ma/test.pdf", "page_start": i})
+                db.execute("INSERT INTO passage VALUES (?, 'fixture', 'fr', 'unknown', ?, ?)",
+                           (i, payload, struct.pack("<ff", *vector)))
+            with patch("retrieve.encoder") as encoder:
+                for scale in (0.01, 100):
+                    encoder.return_value.embed.return_value = [[scale, 0]]
+                    hits = search(db, "données", status="edition")
+                    self.assertEqual([hit["page_start"] for hit in hits], [1])
+                encoder.return_value.embed.return_value = [[0, 0]]
+                self.assertEqual(search(db, "données", status="edition"), [])
+
+    def test_personal_case_lookups_abstain_without_touching_index(self):
+        for question in (
+            "Quel est le numéro de suivi personnel de ma demande de rectification ?",
+            "Où en est ma demande de rectification ?",
+            "شنو رقم الملف ديالي فالشكاية؟",
+        ):
+            with self.subTest(question=question):
+                self.assertEqual(search(None, question, status="edition"), [])
 
     def test_repealed_and_unreviewed_never_enter_index(self):
         c=chunks(self.row,extract(corpus.validate(self.row),self.row))[0]

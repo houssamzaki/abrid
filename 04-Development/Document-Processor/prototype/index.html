@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ABRID | Recherche juridique marocaine</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip" href="#results">Aller aux résultats</a>
+  <header class="top wrap">
+    <a class="brand" href="/">ABRID</a>
+    <p>Prototype de recherche juridique</p>
+  </header>
+  <main>
+    <section class="search-panel">
+      <div class="wrap search-layout">
+        <div>
+          <p class="jurisdiction">Maroc</p>
+          <h1>Du texte de loi<br>à la source.</h1>
+          <p class="summary">Explorez des passages vérifiés sur leur PDF d’origine. Recherchez en français, en arabe ou en darija.</p>
+        </div>
+        <form method="post" action="/#results">
+          <label for="query">Votre recherche</label>
+          <div class="query-row">
+            <input id="query" name="query" value="$query" maxlength="500" dir="auto" placeholder="Ex. Quel article traite du récépissé CNDP ?">
+            <button type="submit" class="submit">Rechercher</button>
+          </div>
+          <div class="filters">
+            <div><label for="language">Langue du résultat</label><select id="language" name="language">$languages</select></div>
+            <div><label for="scope">Périmètre juridique</label><select id="scope" name="scope">$scopes</select></div>
+          </div>
+          <fieldset>
+            <legend>Exemples de recherche</legend>
+            <div class="examples">$examples</div>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+    <section id="results" class="wrap reading" aria-labelledby="results-title">
+      <div class="reading-heading">
+        <h2 id="results-title">Passages et sources</h2>
+        <p>$count passages contrôlés sur $document_count éditions</p>
+      </div>
+      <p class="result-message" role="status">$message</p>
+      $answer
+      <div class="results-list">$results</div>
+    </section>
+  </main>
+  <footer class="wrap">ABRID · Consultation documentaire</footer>
+</body>
+</html>

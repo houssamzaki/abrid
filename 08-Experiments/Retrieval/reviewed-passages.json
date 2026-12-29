@@ -158,5 +158,23 @@
   "page_end": 76,
   "checked": "2026-12-28",
   "review": "Compared with rendered PDF page for experimental edition retrieval"
+ },
+ {
+  "chunk_id": "8eec2b6aa234da425a62477c995abed90af2f193c4f1c945ba674d12ae56dfcb",
+  "document_id": "ma-4b5e910545336cc9d66e0a4f9af648f1b10f1c9dfb97059e610751783d2ad7ed",
+  "article_number": "19",
+  "page_start": 13,
+  "page_end": 13,
+  "checked": "2026-12-29",
+  "review": "Compared full article to the rendered CNDP French source page"
+ },
+ {
+  "chunk_id": "c9ecfa6d7693a18c82a074fcb9f892dd1742284ebb1265b2ed7fabcb2f9f2ab0",
+  "document_id": "ma-4b5e910545336cc9d66e0a4f9af648f1b10f1c9dfb97059e610751783d2ad7ed",
+  "article_number": "67",
+  "page_start": 29,
+  "page_end": 29,
+  "checked": "2026-12-29",
+  "review": "Compared full article to the rendered CNDP French source page"
  }
 ]

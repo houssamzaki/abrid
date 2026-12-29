@@ -340,7 +340,9 @@ Acceptance criteria:
 
 [Legal corpus and retrieval](05-Documentation/Legal-Corpus.md) links the artifacts and follow-up checks.
 
-Data-protection follow-up for ABR-005, ABR-006 and ABR-009 records historical dates, the French decree’s OCR boundary, and seven supplemental cases. The next acceptance checks are the amendment and applicability review and verification of articles 19 and 67 for retrieval. [Data-protection verification](02-Research/Data-Protection-Verification.md)
+Data-protection follow-up for ABR-005, ABR-006 and ABR-009 records historical dates, the French decree’s OCR boundary, and seven supplemental cases. Articles 19 and 67 passed full-page review and are indexed for edition lookup. Amendment and applicability review remains open. [Data-protection verification](02-Research/Data-Protection-Verification.md)
+
+ABR-008 has a local jury demo with passage citations, offline PDF links, and a verified-current scope. Independent relevance evaluation and public deployment remain open. [Jury demo](05-Documentation/Jury-Demo.md)
 
 # Backlog maintenance
 

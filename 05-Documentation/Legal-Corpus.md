@@ -67,15 +67,15 @@ uv pip sync --python $python "$dev/requirements-lock.txt"
 & $python -B "$dev/prepare_assets.py"
 & $python -B "$dev/process.py" $batch
 $snapshot = "$corpus/Derived/quality-reports/b9414e4de6792098"
-& $python -B "$dev/retrieve.py" build $snapshot
-$index = '08-Experiments/Retrieval/indexes/cc70ffd4ea67042a.sqlite'
+$index = & $python -B "$dev/retrieve.py" build $snapshot
+if ($LASTEXITCODE -ne 0) { throw 'Index build failed' }
 & $python -B "$dev/retrieve.py" search $index 'Où un commerçant doit-il ouvrir un compte pour son activité ?' --language ar --status edition -k 3
 & $python -B "$dev/evaluate.py" $index
 & $python -B "$dev/verify.py" $snapshot $index
 & $python -B -m unittest discover -s $dev -p 'test_*.py' -v
 ```
 
-The processor and builder print their output paths. The paths above refer to the audited run. For an offline keyword-only index, run `retrieve.py build $snapshot --keyword-only`, use the printed index path and pass `--mode keyword` to search. Acquisition and asset verification run offline when all pinned files are present.
+The processor and builder print their output paths. The benchmark table above describes the original 17-passage index. The current review list builds the 19-passage [jury demo](Jury-Demo.md) index. For an offline keyword-only index, run `retrieve.py build $snapshot --keyword-only`, use the printed index path and pass `--mode keyword` to search. Acquisition and asset verification run offline when all pinned files are present.
 
 ```powershell
 & $python -B "$dev/ocr_sample.py" $batch ma-51b0d054effc827665ee2d02d73696120fc494dfdea0d6829f92e0072b0624bc 8

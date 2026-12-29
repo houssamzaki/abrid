@@ -1,0 +1,70 @@
+:root {
+  color-scheme: light;
+  --paper: #f7f4ef;
+  --white: #fffcf8;
+  --ink: #271f2d;
+  --plum: #342238;
+  --mint: #cef0db;
+  --rule: #d7cbd7;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.wrap { width: min(1120px, calc(100% - 72px)); margin-inline: auto; }
+a { color: inherit; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid #aa5a11; outline-offset: 4px; }
+.skip { position: absolute; transform: translateY(-160%); padding: 12px; background: var(--white); }
+.skip:focus { transform: none; }
+.top { min-height: 77px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.brand { font: bold 32px Georgia, serif; text-decoration: none; letter-spacing: -.05em; }
+.top p, footer, .meta { font-size: .89rem; }
+.search-panel { background: var(--plum); color: var(--white); }
+.search-layout { padding-block: 62px 56px; display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1fr); align-items: center; gap: 58px; }
+.jurisdiction { margin: 0 0 15px; color: var(--mint); font-weight: 600; }
+h1, h2 { font-family: Georgia, serif; font-weight: normal; margin: 0; }
+h1 { font-size: clamp(2.6rem, 6vw, 5.3rem); line-height: .96; letter-spacing: -.068em; }
+.summary { max-width: 39ch; line-height: 1.6; margin-bottom: 0; color: #eee2ef; }
+form { color: var(--ink); background: var(--white); padding: 24px; border-radius: 12px; }
+label, legend { display: block; font-size: .84rem; font-weight: 650; margin-bottom: 7px; }
+input, select, button { min-height: 43px; border: 1px solid var(--rule); border-radius: 6px; color: var(--ink); }
+input, select { padding: 8px 11px; width: 100%; background: white; }
+.query-row, .filters { display: grid; gap: 10px; }
+.query-row { grid-template-columns: minmax(0, 1fr) auto; }
+.filters { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 16px; }
+.submit { padding-inline: 14px; background: var(--mint); border-color: #9dc8ac; font-weight: 650; }
+.submit:hover { background: #b7e5c9; }
+fieldset { margin: 18px 0 0; border: none; padding: 0; }
+.examples { display: flex; flex-wrap: wrap; gap: 6px; }
+.examples button { min-height: 34px; background: var(--paper); padding: 5px 8px; font-size: .78rem; }
+.examples button:hover { background: #efe3ef; }
+.reading { padding-block: 39px 28px; min-height: 225px; }
+.reading-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+h2 { font-size: clamp(1.7rem, 3.5vw, 2.45rem); letter-spacing: -.04em; }
+.reading-heading p { margin: 0; color: #584a5d; }
+.result-message { margin: 12px 0 18px; color: #584a5d; }
+.result { background: var(--white); border: 1px solid var(--rule); border-left: 4px solid #705674; padding: 22px; margin-bottom: 14px; border-radius: 0 8px 8px 0; }
+.result-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; }
+.result h3 { font-size: 1.03rem; margin: 0; }
+.status { color: #513857; background: #eee4ef; font-size: .78rem; padding: 4px 8px; border-radius: 5px; }
+.meta { margin: 7px 0 0; color: #584a5d; }
+blockquote { margin: 15px 0; font: 1.03rem/1.6 Georgia, "Segoe UI", serif; white-space: pre-line; overflow-wrap: anywhere; }
+blockquote[lang="ar"] { font-family: Tahoma, sans-serif; }
+.source-links { display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: .88rem; font-weight: 650; }
+footer { border-top: 1px solid var(--rule); padding-block: 19px; color: #584a5d; }
+.answer { background: #e7f2e9; border: 1px solid #a6c4ac; border-radius: 8px; padding: 22px; margin-bottom: 20px; }
+.answer h3 { margin: 0; font: 1.45rem Georgia, serif; }
+.answer p { color: #43574a; font-size: .9rem; }
+.answer .status { display: inline-block; margin: 6px; }
+@media (max-width: 780px) {
+  .wrap { width: calc(100% - 32px); }
+  .search-layout { grid-template-columns: 1fr; gap: 24px; padding-block: 33px; }
+  form { padding: 16px; }
+}
+@media (max-width: 420px) {
+  .query-row, .filters { grid-template-columns: 1fr; }
+  .top p { text-align: right; }
+}

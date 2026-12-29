@@ -29,6 +29,10 @@ $python = '04-Development/Document-Processor/.venv/Scripts/python.exe'
 & $python -B 04-Development/Document-Processor/ocr_sample.py 07-Resources/Legal-Corpus/Batch-01/manifest.csv ma-0a930a84d692c5b7e82a328970c52f10c52ee55ba75bb974918f0694a901365b 1 2 3 4 5 --two-columns
 ```
 
+## Jury prototype review
+
+The full French text and article boundaries for Articles 19 and 67 match rendered PDF pages 13 and 29. Both passages were admitted to edition-scoped retrieval. Their current-law status remains unknown. The same seven questions on the enlarged jury index returned 5/5 expected articles at rank one in hybrid mode, with 2/2 expected abstentions. This comparison measures coverage after adding the two target articles. [Article 19](https://www.cndp.ma/wp-content/uploads/2023/11/Loi-09-08-Fr.pdf#page=13) · [Article 67](https://www.cndp.ma/wp-content/uploads/2023/11/Loi-09-08-Fr.pdf#page=29) · [Post-review results](../08-Experiments/Retrieval/evaluation-d30dc5ffb062.json)
+
 ## Supplemental retrieval check
 
 Seven questions were labelled against the editions before scoring the existing index, including two deliberately unavailable article targets and two expected abstentions. Arabic, French and Darija-to-French cases used the same index and rankings as the baseline. The dataset is small and edition-filtered.

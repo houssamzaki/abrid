@@ -78,7 +78,7 @@ Do not assume every client automatically reads AGENTS.md.
 ## ABR-003 — Reconcile roadmap and project status
 
 - Priority: P0
-- Status: not-started
+- Status: in-review
 - Owner: unclaimed
 - Phase: 0
 - Dependency: ABR-001
@@ -342,7 +342,7 @@ Acceptance criteria:
 
 Data-protection follow-up for ABR-005, ABR-006 and ABR-009 records historical dates, the French decree’s OCR boundary, and seven supplemental cases. Articles 19 and 67 passed full-page review and are indexed for edition lookup. Amendment and applicability review remains open. [Data-protection verification](02-Research/Data-Protection-Verification.md)
 
-ABR-008 has a local jury demo with passage citations, offline PDF links, and a verified-current scope. Independent relevance evaluation and public deployment remain open. [Jury demo](05-Documentation/Jury-Demo.md)
+ABR-003 has a roadmap checkpoint that records verified source and retrieval progress and identifies ABR-004 as the next product decision. ABR-008 retains the command-line retrieval and citation experiments as evidence for its acceptance criteria. The local search website was retired. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2026-12-29)
 
 # Backlog maintenance
 

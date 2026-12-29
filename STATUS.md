@@ -23,16 +23,16 @@ tags: [abrid, status, project-management]
 | Local repository | SecondBrain/Projects/Abrid |
 | Corpus baseline commit | 67659c7 |
 | Agent continuity | [Handoff](HANDOFF.md) |
-| Application status | Local document processor and jury search prototype |
+| Application status | Document processor and command-line retrieval experiment |
 | Launch status | Not launched |
 
 The corpus and experiment were audited on 2026-12-29. Batch 01 has 47 official PDFs and 5,355 pages. Of 11,361 candidate chunks, 17 page-checked passages were indexed. Hybrid article recall@5 was 13/14, with 3/5 expected abstentions. The current-law scope is empty pending legal verification. Four OCR samples ran. The full OCR queue is 287 pages across five PDFs. All 13 automated tests passed. [Legal corpus and retrieval](05-Documentation/Legal-Corpus.md)
 
 The follow-up verified historical data-protection dates against CNDP and SGG, ran two-column OCR on five decree pages, and evaluated seven supplemental questions. The unknown-status editions still require an amendment and applicability review. [Data-protection verification](02-Research/Data-Protection-Verification.md)
 
-The jury prototype serves 19 reviewed passages with extractive responses, file-page citations and an offline PDF viewer path. Hybrid retrieval found 5/5 expected articles and abstained on both negative cases in the edition-filtered data-protection check. [Launch and jury walkthrough](05-Documentation/Jury-Demo.md)
+The local search demo was retired. The roadmap is the active plan. The first target user, workflow and legal domain remain open Phase 0 decisions. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2026-12-29)
 
-The current 27-passage index uses cosine-gated hybrid retrieval. It retrieved all expected articles at five on the bilingual and fresh validation sets. Correct abstentions improved to 3/3 and 7/8 respectively. The remaining false return asks for a current CNDP mailing address. All 17 automated tests passed. [Retrieval abstention check](02-Research/Data-Protection-Verification.md#retrieval-abstention-check)
+The current 27-passage index uses cosine-gated hybrid retrieval. It retrieved all expected articles at five on the bilingual and fresh validation sets. Correct abstentions improved to 3/3 and 7/8 respectively. The remaining false return asks for a current CNDP mailing address. The 15 remaining corpus and retrieval tests passed after the website was retired. [Retrieval abstention check](02-Research/Data-Protection-Verification.md#retrieval-abstention-check)
 
 ## Product direction
 
@@ -85,16 +85,10 @@ Objective: establish a reliable foundation before committing to expensive implem
 
 ## Immediate next steps
 
-Run an end-to-end legal review in one domain. Reconcile editions against the Bulletin officiel, verify the OCR and article evidence, and add independent retrieval cases. The foundation items below still apply.
-
-1. Review and commit the governance baseline.
-2. Verify instruction loading in each intended AI coding client.
-3. Reconcile the roadmap with the actual project state.
-4. Begin the preliminary inventory of authoritative Moroccan legal sources.
-5. Select and validate the first user workflow.
-6. Refine the source inventory around the selected legal domain.
-7. Specify document identity, versioning, and provenance.
-8. Define the first end-to-end retrieval prototype.
+1. Confirm the first user, high-value workflow, and legal domain under [ABR-004](Backlog.md#abr-004--define-first-target-user-and-workflow).
+2. Use that decision to scope source terms, version and applicability review, and the representative benchmark. Data protection has source material and retrieval evidence for evaluating a candidate workflow.
+3. Define citation, minimum supporting evidence, and abstention requirements for the [first vertical slice](Backlog.md#abr-008--specify-the-first-vertical-slice). Use the existing command-line experiment for measurement.
+4. Track governance review and client instruction loading in the [foundation backlog](Backlog.md#p0--foundation).
 
 ## Open questions
 

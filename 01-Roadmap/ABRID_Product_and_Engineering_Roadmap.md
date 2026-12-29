@@ -4,7 +4,7 @@ type: roadmap
 status: proposed
 phase: 0
 claimed_by: Houssam Zaki
-updated: 2026-12-22
+updated: 2026-12-29
 tags:
   - abrid
   - rag
@@ -1241,7 +1241,19 @@ At the end of these sessions, the expected output is a tested retrieval prototyp
 
 ## 21. Immediate next actions
 
-Start in this order:
+### Execution checkpoint · 2026-12-29
+
+| Roadmap phase | Verified evidence and open work |
+|---|---|
+| 0 · Product definition | The repository and governance baseline exist. Confirm the first user, their highest-value task, and the legal domain for V0. [ABR-004](../Backlog.md#abr-004--define-first-target-user-and-workflow) |
+| 1 · Official sources | The source registry and reproducible acquisition pipeline cover 47 PDFs. The current review list has 27 article passages. Source reuse and provision-level applicability need review for the chosen domain. [Corpus inventory and provenance](../05-Documentation/Legal-Corpus.md) |
+| 2 · Retrieval | The local SQLite experiment measures article retrieval and abstention in Arabic, French, and Darija. On the fresh set, it finds 5/5 target articles and abstains on 7/8 unanswered questions. Set acceptance criteria based on the chosen workflow. Production storage and ranking choices remain open. [Evaluation](../02-Research/Data-Protection-Verification.md#retrieval-abstention-check) |
+| 3 · Grounded answers | The next engineering milestone after retrieval acceptance is to validate the evidence pack, claim-to-citation behavior, and refusal to answer when passages lack the requested fact. |
+| 4 · Web application | The local search demo was retired. The web application remains the planned delivery phase after the grounded-answer engine. |
+
+The active Phase 0 decision is the first user's workflow. Data protection is the best-documented candidate in the current corpus. Treat it as a working candidate until the audience, problem, and scope have been validated through ABR-004. [Project status](../STATUS.md)
+
+### Planned sequence
 
 1. **Freeze the V0 definition.** Confirm the first legal domains and what ABRID will explicitly not answer.
 2. **Create the source inventory.** List official candidate sources, access methods, source terms, and expected document types.

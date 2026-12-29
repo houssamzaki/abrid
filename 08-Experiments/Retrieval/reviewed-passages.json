@@ -255,5 +255,14 @@
   "page_end": 13,
   "checked": "2026-12-29",
   "review": "Full article and adjacent boundaries visually checked against the CNDP PDF."
+ },
+ {
+  "chunk_id": "caab8573a1f9b002a0746b4199ed98e9e3dea46b07aa42dde717a29bab7d348f",
+  "document_id": "ma-4b5e910545336cc9d66e0a4f9af648f1b10f1c9dfb97059e610751783d2ad7ed",
+  "article_number": "10",
+  "page_start": 9,
+  "page_end": 10,
+  "checked": "2026-12-29",
+  "review": "Compared full article with rendered CNDP French PDF pages 9–10 and SGG BO 5714 p. 348. Native text includes a printed page marker and minor transcription differences without changing the consent or exception clauses."
  }
 ]

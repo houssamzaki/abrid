@@ -75,12 +75,35 @@ if ($LASTEXITCODE -ne 0) { throw 'Index build failed' }
 & $python -B -m unittest discover -s $dev -p 'test_*.py' -v
 ```
 
-The processor and builder print their output paths. The benchmark table above describes the original 17-passage index. The current review list builds the 27-passage local research index. For an offline keyword-only index, run `retrieve.py build $snapshot --keyword-only`, use the printed index path and pass `--mode keyword` to search. Acquisition and asset verification run offline when all pinned files are present.
+The processor and builder print their output paths. The benchmark table above describes the original 17-passage index. The current review list builds the 28-passage local research index. For an offline keyword-only index, run `retrieve.py build $snapshot --keyword-only`, use the printed index path and pass `--mode keyword` to search. Acquisition and asset verification run offline when all pinned files are present.
 
 ```powershell
 & $python -B "$dev/ocr_sample.py" $batch ma-51b0d054effc827665ee2d02d73696120fc494dfdea0d6829f92e0072b0624bc 8
 ```
 
+## Grounded CLI answer for advertising SMS
+
+[answer.py](../04-Development/Document-Processor/answer.py) accepts a general question in English or French about permission to use a phone number for advertising SMS. It reuses SQLite keyword retrieval with an intent check and requires the exact reviewed French Article 10 passage before it can return a prepared explanation. The answer links to the dated law edition and the CNDP brochure, identifies the limit of current applicability, and keeps the authority of each source visible. It runs locally with the existing dependencies and either index type. Calls, other channels, other legal domains and unsupported phrasings fall outside this slice. Arabic and Darija answer coverage needs evaluation and implementation.
+
+Once the corpus snapshot exists, run from the project root:
+
+```powershell
+$dev = '04-Development/Document-Processor'
+$python = "$dev/.venv/Scripts/python.exe"
+$snapshot = '07-Resources/Legal-Corpus/Derived/quality-reports/b9414e4de6792098'
+$index = & $python -B "$dev/retrieve.py" build $snapshot --keyword-only
+if ($LASTEXITCODE -ne 0) { throw 'Index build failed' }
+& $python -B "$dev/verify.py" $snapshot $index
+& $python -B "$dev/answer.py" $index 'Can a company use my phone number for marketing without my permission?'
+& $python -B "$dev/answer.py" $index 'Une société peut-elle envoyer des SMS publicitaires sans mon consentement préalable au Maroc ?'
+& $python -B "$dev/answer.py" $index 'Can a company send me marketing texts without consent today?'
+& $python -B -m unittest discover -s $dev -p 'test_*.py' -v
+```
+
+Verified on 2026-12-29. Both keyword and hybrid audits accounted for 47 PDFs, 5,355 pages and 28 reviewed passages. The real CLI returned the expected result in 22/22 question cases from [test_answer.py](../04-Development/Document-Processor/test_answer.py). It gave cited answers to five supported questions and two questions with an overbroad premise, and abstained on eight unsupported questions, two personal-advice requests, one court-prediction request, two foreign-law requests and two explicit current-law requests. An older index without Article 10 abstained, and a missing index produced a CLI error. All 20 unit tests passed.
+
+The 28-passage hybrid index reproduced the previous top-five results using [evaluate.py](../04-Development/Document-Processor/evaluate.py) and the existing questions. It retrieved 8/8 articles with 3/3 expected abstentions on the [bilingual set](../08-Experiments/Retrieval/data-protection-bilingual-questions.jsonl), and 5/5 articles with 7/8 expected abstentions on the [fresh retrieval set](../08-Experiments/Retrieval/abstention-validation-questions.jsonl). The current CNDP mailing-address question still returns an unrelated passage in raw retrieval. The answer CLI abstains on it. Article 10 ranked first for the French SMS evidence query in edition scope and was absent from current-law scope. These are local regression checks on small sets.
+
 ## Next milestone
 
-Continue the [data-protection verification](../02-Research/Data-Protection-Verification.md). Historical dates and two-column OCR have been checked, and seven follow-up questions have been evaluated. The remaining work is to reconcile later changes and applicability, review the complete decree within its gazette boundaries, and verify missing passages for retrieval. The additional coverage queue includes the former Civil Procedure Code, newer road compilations, more implementing instruments, newer stock-company editions, and official jurisprudence. A current-law rollout needs reviewed legal status and a relevance gate that abstains on unanswered questions.
+Continue the [data-protection verification](../02-Research/Data-Protection-Verification.md). Historical dates and two-column OCR have been checked, and seven follow-up questions have been evaluated. The remaining work is to reconcile later changes and applicability, review the complete decree within its gazette boundaries, and verify missing passages for retrieval. The additional coverage queue includes the former Civil Procedure Code, newer road compilations, more implementing instruments, newer stock-company editions, and official jurisprudence. Before expanding this answer workflow, review Article 10's current applicability, including draft 053.26 and interaction with consumer and telecom rules. Then evaluate French, Arabic and Darija questions selected independently of the current routing patterns.

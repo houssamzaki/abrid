@@ -95,12 +95,13 @@ Acceptance criteria:
 ## ABR-004 — Define first target user and workflow
 
 - Priority: P0
-- Status: not-started
+- Status: done
 - Owner: unclaimed
 - Phase: 0
 - Dependency: ABR-003
-- Related decisions: [D-003](Decisions.md#d-003--initial-product-direction)
-- Related research: Pending
+- Related decisions: [D-008](Decisions.md#d-008--first-audience-domain-and-answer-experience)
+- Related research: [Data-protection verification](02-Research/Data-Protection-Verification.md)
+- Completed: 2026-12-29. The maintainer confirmed the audience, domain and answer experience. The workflow begins with a citizen asking about marketing use of their phone number, reading a short answer and checking its official sources. The likely workaround of searching regulator sites or the gazette and interpreting provisions manually still needs citizen validation.
 
 Acceptance criteria:
 
@@ -342,7 +343,7 @@ Acceptance criteria:
 
 Data-protection follow-up for ABR-005, ABR-006 and ABR-009 records historical dates, the French decree’s OCR boundary, and seven supplemental cases. Articles 19 and 67 passed full-page review and are indexed for edition lookup. Amendment and applicability review remains open. [Data-protection verification](02-Research/Data-Protection-Verification.md)
 
-ABR-003 has a roadmap checkpoint that records verified source and retrieval progress and identifies ABR-004 as the next product decision. ABR-008 retains the command-line retrieval and citation experiments as evidence for its acceptance criteria. The local search website was retired. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2026-12-29)
+ABR-003 has a roadmap checkpoint that records verified source and retrieval progress and records the confirmed ABR-004 product decision. ABR-008 retains the command-line retrieval and citation experiments as evidence for its acceptance criteria. The local search website was retired. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2026-12-29)
 
 # Backlog maintenance
 

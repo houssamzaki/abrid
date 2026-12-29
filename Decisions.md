@@ -67,7 +67,7 @@ Remote:
 
 ## D-003 — Initial product direction
 
-**Status:** Accepted as current direction; detailed scope remains open
+**Status:** Accepted. Detailed initial scope is recorded in D-008.
 **Date:** 2026-12-22
 
 **Decision:** Begin with Morocco-first legal information and knowledge retrieval.
@@ -127,23 +127,31 @@ Remote:
 
 **Evidence:** The hybrid experiment retrieved 13 of 14 expected edition articles at five and returned irrelevant results for two of five abstention questions. [Legal corpus and retrieval](05-Documentation/Legal-Corpus.md)
 
+## D-008 — First audience, domain and answer experience
+
+**Status:** Accepted by the maintainer<br>
+**Date:** 2026-12-29
+
+**Decision:** Start with Moroccan citizens asking natural-language questions about personal data protection and privacy. Give short, conversational explanations, link substantive legal claims to official Moroccan provisions, and identify uncertainty or abstain when evidence is insufficient. Personal legal advice, court outcome predictions, non-Moroccan law and answers without supporting citations are excluded.
+
+**First workflow:** A citizen asks whether a company can use their phone number for marketing without permission. Start with advertising SMS. Validate retrieval, claim support and abstention through the CLI before designing the conversational interface. Gradually expand to other Moroccan legal fields after verifying evidence and answer quality.
+
+---
+
 ## Open decisions
 
 The following remain unresolved:
-
-1. Initial target user and workflow.
-2. Initial legal domain.
-3. Authoritative source inventory.
-4. Legal document identity and versioning model.
-5. Amendment and repeal handling.
-6. Extraction and OCR technology.
-7. Retrieval and ranking architecture.
-8. Database and search infrastructure.
-9. Model providers and fallback policy.
-10. Hosting and deployment architecture.
-11. Authentication and user-data retention.
-12. Pricing and monetization.
-13. Applicable legal and regulatory obligations.
+1. Authoritative source inventory.
+2. Legal document identity and versioning model.
+3. Amendment and repeal handling.
+4. Extraction and OCR technology.
+5. Retrieval and ranking architecture.
+6. Database and search infrastructure.
+7. Model providers and fallback policy.
+8. Hosting and deployment architecture.
+9. Authentication and user-data retention.
+10. Pricing and monetization.
+11. Applicable legal and regulatory obligations.
 
 ## New decision template
 

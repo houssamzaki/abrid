@@ -21,7 +21,8 @@ tags:
 **Document status:** Proposed working roadmap  
 **Product:** ABRID  
 **Initial market:** Morocco  
-**Initial audience:** General public, with potential later workflows for students, researchers, businesses, and legal professionals  
+**Initial audience:** Moroccan citizens with everyday legal questions<br>
+**First domain:** Personal data protection and privacy<br>
 **Initial delivery:** Web application  
 **Core technology:** Retrieval-augmented generation (RAG)  
 **Primary product promise:** Find relevant Moroccan legal provisions quickly, explain them in accessible language, and show the user exactly where the information came from.
@@ -30,7 +31,7 @@ tags:
 
 ## 1. Executive summary
 
-ABRID is planned as a subscription-based AI legal-information assistant focused initially on Moroccan legislation. A user asks a question in Arabic, French, Darija, English, or a mixture of languages. ABRID searches a curated collection of legal sources, retrieves the most relevant provisions, and produces a concise explanation grounded in those sources.
+ABRID is a planned conversational legal-information assistant for Moroccan citizens, starting with personal data protection and privacy. The intended experience is to ask a natural-language question and get a short, plain-language reply with official Moroccan provisions, links and any applicability limits. A user asks a question in Arabic, French, Darija, English, or a mixture of languages. ABRID searches a curated collection of legal sources, retrieves the most relevant provisions, and produces a concise explanation grounded in those sources.
 
 ABRID is **not a law firm, lawyer, attorney, or substitute for professional legal advice**. It should help users locate and understand legal information, not make case-specific legal decisions on their behalf.
 
@@ -60,7 +61,7 @@ The first version should not attempt to cover every legal topic, every document 
 The initial product should include:
 
 - A public web application with a simple question-and-answer interface.
-- A curated corpus of selected Moroccan legal texts from official or otherwise authoritative sources.
+- A curated corpus of official Moroccan personal data protection and privacy sources. Expand to additional Moroccan legal fields as source and answer quality can be verified.
 - Document processing for HTML and PDF, with OCR only where required.
 - Article-level and provision-level document segmentation.
 - Metadata for source, document title, jurisdiction, language, dates, article number, and version.
@@ -75,12 +76,10 @@ The initial product should include:
 
 ### 2.2 Explicit non-goals for V0
 
-Do not build these into the first release unless evidence shows they are essential:
+ABRID excludes personal legal advice, court outcome predictions, non-Moroccan law and answers without supporting citations. The first release also excludes:
 
 - Automated legal representation or lawyer-client services.
-- Definitive case-specific legal opinions.
 - Drafting and filing court documents on a user's behalf.
-- Predicting court outcomes.
 - A complete database of every Moroccan legal document from day one.
 - A mobile native application.
 - Voice calls, WhatsApp automation, or complex agent workflows.
@@ -98,13 +97,13 @@ Do not build these into the first release unless evidence shows they are essenti
 
 | User group | Need | Initial priority |
 |---|---|---:|
-| General public | Understand a legal question and find the relevant provision | High |
-| Students | Research legislation and locate articles for coursework | High |
-| Small businesses | Find relevant regulatory and administrative requirements | Medium |
-| Researchers and journalists | Search, compare, and cite legal texts | Medium |
+| Moroccan citizens | Understand everyday questions about their personal data and check the official provision | First |
+| Students, small businesses, researchers and journalists | Research legislation and regulatory requirements | Later validation |
 | Legal professionals | Faster source discovery and research support | Later validation |
 
 ### 3.2 Initial use cases
+
+The first workflow answers an everyday data-protection question such as **“Can a company use my phone number for marketing without my permission?”** The local slice starts with advertising SMS, links each legal statement to official evidence, identifies the edition and its limitations, and abstains if the retrieved evidence cannot answer the question. Candidate uses for later evaluation include:
 
 1. **Locate a provision:** “Which article covers this subject?”
 2. **Explain a provision:** “Explain this article in simple French.”
@@ -779,7 +778,7 @@ Tasks:
 - [ ] Create the ABRID repository and project structure.
 - [ ] Write a concise product requirements document.
 - [ ] Define the V0 user and top five use cases.
-- [ ] Confirm the first legal domains for the pilot.
+- [x] Confirm personal data protection and privacy as the first legal domain.
 - [ ] Define source acceptance and rejection rules.
 - [ ] Create a source registry schema.
 - [ ] Create document and version metadata schemas.
@@ -1245,17 +1244,17 @@ At the end of these sessions, the expected output is a tested retrieval prototyp
 
 | Roadmap phase | Verified evidence and open work |
 |---|---|
-| 0 · Product definition | The repository and governance baseline exist. Confirm the first user, their highest-value task, and the legal domain for V0. [ABR-004](../Backlog.md#abr-004--define-first-target-user-and-workflow) |
+| 0 · Product definition | The maintainer confirmed Moroccan citizens, short conversational replies and personal data protection as the first domain. [ABR-004](../Backlog.md#abr-004--define-first-target-user-and-workflow) |
 | 1 · Official sources | The source registry and reproducible acquisition pipeline cover 47 PDFs. The current review list has 27 article passages. Source reuse and provision-level applicability need review for the chosen domain. [Corpus inventory and provenance](../05-Documentation/Legal-Corpus.md) |
 | 2 · Retrieval | The local SQLite experiment measures article retrieval and abstention in Arabic, French, and Darija. On the fresh set, it finds 5/5 target articles and abstains on 7/8 unanswered questions. Set acceptance criteria based on the chosen workflow. Production storage and ranking choices remain open. [Evaluation](../02-Research/Data-Protection-Verification.md#retrieval-abstention-check) |
 | 3 · Grounded answers | The next engineering milestone after retrieval acceptance is to validate the evidence pack, claim-to-citation behavior, and refusal to answer when passages lack the requested fact. |
 | 4 · Web application | The local search demo was retired. The web application remains the planned delivery phase after the grounded-answer engine. |
 
-The active Phase 0 decision is the first user's workflow. Data protection is the best-documented candidate in the current corpus. Treat it as a working candidate until the audience, problem, and scope have been validated through ABR-004. [Project status](../STATUS.md)
+The first workflow is a cited answer about using a phone number for marketing. The local answer prototype covers SMS. Broader privacy workflows and usability with Moroccan citizens still need validation. [Project status](../STATUS.md)
 
 ### Planned sequence
 
-1. **Freeze the V0 definition.** Confirm the first legal domains and what ABRID will explicitly not answer.
+1. **Record the V0 direction.** Start with Moroccan citizens and personal data protection. Enforce the answer boundaries in the first workflow.
 2. **Create the source inventory.** List official candidate sources, access methods, source terms, and expected document types.
 3. **Define the data model.** Agree on source, document, version, article, and passage identifiers before large-scale ingestion.
 4. **Create the benchmark skeleton.** Start collecting representative questions and have expected provisions reviewed.
@@ -1276,7 +1275,6 @@ That small end-to-end workflow is the first meaningful milestone.
 
 These decisions should be recorded rather than silently assumed:
 
-- Which legal domains should be included in the first pilot?
 - Which official sources can legally and technically be ingested and reused?
 - Will the initial corpus contain only Arabic and French official texts, or additional languages?
 - Which embedding model performs best on the benchmark?

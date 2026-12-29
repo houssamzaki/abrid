@@ -30,15 +30,13 @@ The corpus and experiment were audited on 2026-12-29. Batch 01 has 47 official P
 
 The follow-up verified historical data-protection dates against CNDP and SGG, ran two-column OCR on five decree pages, and evaluated seven supplemental questions. The unknown-status editions still require an amendment and applicability review. [Data-protection verification](02-Research/Data-Protection-Verification.md)
 
-The local search demo was retired. The roadmap is the active plan. The first target user, workflow and legal domain remain open Phase 0 decisions. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2026-12-29)
+The local search demo was retired. The roadmap is the active plan. The maintainer confirmed Moroccan citizens and personal data protection, starting with a question about using a phone number for marketing. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2026-12-29)
 
 The current 27-passage index uses cosine-gated hybrid retrieval. It retrieved all expected articles at five on the bilingual and fresh validation sets. Correct abstentions improved to 3/3 and 7/8 respectively. The remaining false return asks for a current CNDP mailing address. The 15 remaining corpus and retrieval tests passed after the website was retired. [Retrieval abstention check](02-Research/Data-Protection-Verification.md#retrieval-abstention-check)
 
 ## Product direction
 
-ABRID aims to make Moroccan legal and regulatory information easier to discover, retrieve, understand, and navigate.
-
-The product must preserve source traceability and distinguish legal information from legal advice.
+ABRID is a conversational Moroccan legal-information assistant for citizens. It will start with personal data protection and privacy, answer everyday questions briefly, cite official Moroccan provisions and acknowledge uncertainty. Personal legal advice, court predictions, non-Moroccan law and uncited answers are outside its scope. [D-008](Decisions.md#d-008--first-audience-domain-and-answer-experience)
 
 The roadmap is a proposal, not proof of implementation.
 
@@ -85,15 +83,12 @@ Objective: establish a reliable foundation before committing to expensive implem
 
 ## Immediate next steps
 
-1. Confirm the first user, high-value workflow, and legal domain under [ABR-004](Backlog.md#abr-004--define-first-target-user-and-workflow).
-2. Use that decision to scope source terms, version and applicability review, and the representative benchmark. Data protection has source material and retrieval evidence for evaluating a candidate workflow.
-3. Define citation, minimum supporting evidence, and abstention requirements for the [first vertical slice](Backlog.md#abr-008--specify-the-first-vertical-slice). Use the existing command-line experiment for measurement.
-4. Track governance review and client instruction loading in the [foundation backlog](Backlog.md#p0--foundation).
+1. Verify the legal evidence for marketing SMS and build the [first CLI answer](Backlog.md#abr-008--specify-the-first-vertical-slice) with citations and abstention.
+2. Evaluate supported questions, misleading premises, uncovered topics and exclusions.
+3. Track governance review and client instruction loading in the [foundation backlog](Backlog.md#p0--foundation).
 
 ## Open questions
 
-- Who is the first target user?
-- Which legal domain should be supported first?
 - Which official sources provide reliable access?
 - How should amendments and repeals be represented?
 - Which languages are essential for the first release?

@@ -4,7 +4,7 @@ type: decision-log
 status: active
 phase: 0
 claimed_by: "ABRID maintainers"
-updated: 2026-12-22
+updated: 2026-12-29
 tags: [abrid, decisions, architecture, governance]
 ---
 
@@ -110,6 +110,20 @@ Remote:
 **Consequences:** Every intended client must have its own instruction-loading behavior verified. Subagents must receive the same policy.
 
 ---
+
+## D-007 — Local retrieval experiment
+
+**Status:** Implemented for this experiment. Production decision open.
+
+**Date:** 2026-12-29
+
+**Context:** The first experiment requires reproducible, local article lookup across Arabic and French, explicit edition and status filtering, and page-level citations.
+
+**Decision:** Use SQLite FTS5 with SQLite-stored float32 embeddings from the pinned multilingual MiniLM ONNX model. Apply metadata filters before scoring, use exact dot products for the reviewed sample, and combine keyword and semantic ranks. Provide keyword-only mode and keep the current-law scope empty until an edition has status evidence.
+
+**Alternatives and cost:** Qdrant provides vector indexing and payload filtering, with a separate service or local-mode dependency. PostgreSQL with pgvector provides relational constraints, full-text search and vector indexes, with a database service to configure. SQLite fits the 17-passage workload without a service. The model assets use about 267 MB of disk and CPU inference was tested with two model threads. The run required no paid API. Exact scoring scans the filtered sample. Compare indexed alternatives and Arabic, French and Darija relevance on a larger reviewed set before deployment. [SQLite FTS5](https://www.sqlite.org/fts5.html), [Qdrant filtering](https://qdrant.tech/documentation/concepts/filtering/), [pgvector](https://github.com/pgvector/pgvector), [pinned model repository](https://huggingface.co/qdrant/paraphrase-multilingual-MiniLM-L12-v2-onnx-Q/tree/faf4aa4225822f3bc6376869cb1164e8e3feedd0)
+
+**Evidence:** The hybrid experiment retrieved 13 of 14 expected edition articles at five and returned irrelevant results for two of five abstention questions. [Legal corpus and retrieval](05-Documentation/Legal-Corpus.md)
 
 ## Open decisions
 

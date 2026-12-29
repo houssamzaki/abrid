@@ -1,0 +1,86 @@
+---
+title: "ABRID Legal Corpus and Retrieval"
+type: documentation
+status: active
+phase: 1
+claimed_by: "unclaimed"
+updated: 2026-12-29
+tags: [abrid, legal-corpus, ocr, retrieval, evaluation]
+---
+
+# ABRID legal corpus and retrieval
+
+ABRID began at `423ce6f` on `main`, aligned with the locally recorded `origin/main`. It had governance files, a proposed roadmap, and untracked governance backups. The project directories contained no corpus, processor, or retrieval experiment.
+
+## Official sources and versions
+
+[Batch 01](../07-Resources/Legal-Corpus/Batch-01/README.md) contains **47 original PDFs, 35 Arabic and 12 French, covering 5,355 pages**. Adala supplied 34, SGG 4, CNDP 3, Competition Council 2, MEF/DGI 2, the Constitutional Court 1, and OMPIC 1. The [source inventory](../07-Resources/Legal-Corpus/Source-Registry/official-sources.csv) records the verified entry points. The [document registry](../07-Resources/Legal-Corpus/Source-Registry/document-registry.csv) gives each PDF’s official URL, edition identity, language, hash, page count, retrieval timestamp, and available publication and version evidence.
+
+Acquisition checks HTTPS on approved official hosts, HTTP 200, PDF signature, encryption, readability, page count, and SHA-256. A fresh checkout can restore an original when the publisher still returns the exact bytes pinned in its receipt. A changed file calls for a separate, reviewed edition. Public redistribution rights remain under ABR-015.
+
+The registry has **42 unknown, 4 historical and 1 repealed** editions. Printed consolidation dates describe the edition. Lifecycle status requires its own evidence. The [edition notes](../07-Resources/Legal-Corpus/Source-Registry/edition-notes.json) track evidence by PDF hash. The [version search log](../07-Resources/Legal-Corpus/Source-Registry/version-searches.jsonl) covers 37 instrument groups and records leads for follow-up verification.
+
+- **Civil procedure.** Law 58.25 cites BO 7485, 23 February 2026. Article 643 provides for commencement six months after publication and specifies transition rules. Article 644 lists repeals, including Law 41.90. Check the transition against the procedural event before applying either edition to a case. [Adala civil legislation](https://adala.justice.gov.ma/fr/resources/19)
+- **Criminal procedure.** The 22.01 consolidation dated 8 September 2025 lists Laws 03.23 and 43.22 on PDF page 2. Later changes and provision-specific commencement remain open.
+- **Employment.** The 16 July 2026 Arabic edition names Laws 032.26 and 02.21. The 2011 French edition is historical.
+- **Procurement.** The 5 November 2026 consolidation lists ministerial orders 1913.26, 1914.26 and 1915.26. Check their effect and subsequent changes.
+- **Road Code.** The 2016 edition lists Law 116.14. Footnotes quote implementing instruments and repeat article numbers. Check later amendments and confirm the instrument identity before approving more passages.
+- **Tax.** Both DGI 2026 compilations identify finance law 50.25. Verify later finance legislation and effective dates by provision.
+- **Competition Council.** Two different French PDFs cite Law 41-21. Resolve edition differences before approving either for current-law use.
+
+## Extraction and OCR
+
+Page records preserve native Unicode text and one-based PDF page numbers. Article detection covers Arabic and French headings and retains continuous page spans when it can identify a boundary. Chunk IDs derive from edition identity, page span, article label, and native text. Uncertain fragments keep a null article or a boundary-review flag.
+
+The [quality summary](../07-Resources/Legal-Corpus/Derived/quality-reports/b9414e4de6792098/summary.md) and [machine report](../07-Resources/Legal-Corpus/Derived/quality-reports/b9414e4de6792098/quality.json) record 11,361 candidate chunks, 2,926 boundary-review flags, one suppressed duplicate chunk, zero exact duplicate PDFs, one possible edition conflict, and zero document or page extraction exceptions. The text heuristic passed 4,767 pages. It flagged 298 for garbling, two for script mismatch, and one for sparse text.
+
+**OCR was required on 287 pages across five PDFs.** The Arabic and French Constitutions contributed 82 and 64 respectively, the Arabic Criminal Code four, the French privacy decree five, and the corrupt-font Arabic company-law edition 132. PyMuPDF 1.26.7 ran its bundled Tesseract integration at 250 DPI with pinned `ara` and `fra` data. A standalone Tesseract executable was absent.
+
+Four OCR samples ran. French Constitution page 8 recovered readable articles. The two-column French privacy decree interleaved columns. Arabic Constitution page 8 and the Arabic company-law cover still had recognition or order errors. [Sample output](../07-Resources/Legal-Corpus/Derived/ocr/samples/) preserves page mapping, engine versions, and data hashes. OCR stays outside retrieval pending visual review.
+
+## Retrieval and evaluation
+
+The offline SQLite experiment combines FTS5 with a pinned multilingual MiniLM ONNX model and rank fusion. The [review list](../08-Experiments/Retrieval/reviewed-passages.json) admits 17 visually checked passages from nine editions. Seven Arabic passages use page-checked transcriptions and retain the original native extraction. Results provide document, edition, article, PDF page span, legal status and citation. The default `current` scope has no eligible passages. Use `--status edition` for explicitly edition-scoped research. Repealed editions are excluded. [D-007](../Decisions.md#d-007--local-retrieval-experiment)
+
+The [questions](../08-Experiments/Retrieval/questions.jsonl) include 14 verified article lookups, five expected abstentions, and one unscored procurement example. They exercise Arabic, French, Darija and cross-language search. One of the 14 positive articles was deliberately held out of the index. [Per-case results](../08-Experiments/Retrieval/evaluation-4afb9693830d.json)
+
+| Mode | Article recall@1 | Article recall@3 | Article recall@5 | Document hits@5 | Correct abstentions@5 |
+|---|---:|---:|---:|---:|---:|
+| Keyword | 10/14 | 11/14 | 11/14 | 12/14 | 4/5 |
+| Semantic | 11/14 | 11/14 | 13/14 | 14/14 | 3/5 |
+| Hybrid | 12/14 | 12/14 | 13/14 | 14/14 | 3/5 |
+
+Hybrid found the French-to-Arabic commerce article at rank 1 and Darija-to-French privacy article at rank 4. It missed the held-out labour article even though it found the edition. It returned irrelevant passages for the personal tax-file and Neptune questions. All three current-law queries abstained. Zero incorrect current-law returns reflect the empty verified-current scope. These scores describe a small, selected edition-lookup experiment.
+
+## Reproduce from the ABRID root
+
+The commands below use PowerShell and Python 3.12. Install `requirements.txt` alone for extraction and keyword retrieval. The full lock pins the Windows semantic experiment dependencies.
+
+```powershell
+$dev = '04-Development/Document-Processor'
+$corpus = '07-Resources/Legal-Corpus'
+$batch = "$corpus/Batch-01/manifest.csv"
+uv venv --python 3.12 "$dev/.venv"
+$python = "$dev/.venv/Scripts/python.exe"
+uv pip sync --python $python "$dev/requirements-lock.txt"
+& $python -B "$dev/acquire.py"
+& $python -B "$dev/prepare_assets.py"
+& $python -B "$dev/process.py" $batch
+$snapshot = "$corpus/Derived/quality-reports/b9414e4de6792098"
+& $python -B "$dev/retrieve.py" build $snapshot
+$index = '08-Experiments/Retrieval/indexes/cc70ffd4ea67042a.sqlite'
+& $python -B "$dev/retrieve.py" search $index 'Où un commerçant doit-il ouvrir un compte pour son activité ?' --language ar --status edition -k 3
+& $python -B "$dev/evaluate.py" $index
+& $python -B "$dev/verify.py" $snapshot $index
+& $python -B -m unittest discover -s $dev -p 'test_*.py' -v
+```
+
+The processor and builder print their output paths. The paths above refer to the audited run. For an offline keyword-only index, run `retrieve.py build $snapshot --keyword-only`, use the printed index path and pass `--mode keyword` to search. Acquisition and asset verification run offline when all pinned files are present.
+
+```powershell
+& $python -B "$dev/ocr_sample.py" $batch ma-51b0d054effc827665ee2d02d73696120fc494dfdea0d6829f92e0072b0624bc 8
+```
+
+## Next milestone
+
+Review a single domain end to end. Data protection already has paired Arabic and French primary materials. Check later changes and commencement against the BO, validate the implementing decree’s column order, and add independent questions with page-checked expected passages. The additional coverage queue includes the former Civil Procedure Code, newer road compilations, more implementing instruments, newer stock-company editions, and official jurisprudence. A current-law rollout needs reviewed legal status and a relevance gate that abstains on unanswered questions.

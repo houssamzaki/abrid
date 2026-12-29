@@ -1,0 +1,407 @@
+[
+  {
+    "slug": "labour",
+    "legal_domain": "employment",
+    "legal_identifier": "65.99",
+    "title": "مدونة الشغل",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2026/09/18/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.03.194%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2065.99%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D9%85%D8%AF%D9%88%D9%86%D8%A9%20%D8%A7%D9%84%D8%B4%D8%BA%D9%84%28%20%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%201%29-1789723578772.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "family",
+    "legal_domain": "family",
+    "legal_identifier": "70.03",
+    "title": "مدونة الأسرة",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2024/07/22/%D9%85%D8%AF%D9%88%D9%86%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-1721646687560.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "civil-procedure",
+    "legal_domain": "civil",
+    "legal_identifier": "58.25",
+    "title": "المسطرة المدنية",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2026/09/09/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.26.07%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2058.25%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%A7%D9%84%D9%85%D8%B3%D8%B7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9-1788960927552.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "obligations",
+    "legal_domain": "civil",
+    "legal_identifier": "9 Ramadan 1331",
+    "title": "قانون الالتزامات والعقود",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2026/07/29/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%A8%D9%85%D8%AB%D8%A7%D8%A8%D8%A9%20%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF%20%D8%B5%D9%8A%D8%BA%D8%A9%20%D9%85%D8%AD%D9%8A%D9%86%D8%A9-1785316295256.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "real-rights",
+    "legal_domain": "civil",
+    "legal_identifier": "39.08",
+    "title": "مدونة الحقوق العينية",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2026/07/28/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.11.178%20%2039.08%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D9%85%D8%AF%D9%88%D9%86%D8%A9%20%D8%A7%D9%84%D8%AD%D9%82%D9%88%D9%82%20%D8%A7%D9%84%D8%B9%D9%8A%D9%86%D9%8A%D8%A9-1785250244908.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "land-registration",
+    "legal_domain": "civil",
+    "legal_identifier": "9 Ramadan 1331",
+    "title": "التحفيظ العقاري",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2026/03/19/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%A7%D9%84%D8%AA%D8%AD%D9%81%D9%8A%D8%B8%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-1773931844340.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "co-ownership",
+    "legal_domain": "civil",
+    "legal_identifier": "18.00",
+    "title": "نظام الملكية المشتركة للعقارات المبنية",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2026/07/29/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%20%201.02.298%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2018.00-1785318450026.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "urban-planning",
+    "legal_domain": "civil",
+    "legal_identifier": "12.90",
+    "title": "التعمير",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2026/04/03/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.92.31%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2012.90%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D9%85%D9%8A%D8%B1-1775210617708.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "subdivisions",
+    "legal_domain": "civil",
+    "legal_identifier": "25.90",
+    "title": "التجزئات العقارية والمجموعات السكنية وتقسيم العقارات",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2026/09/11/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.92.7%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2025.90%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8-1789135284034.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "criminal-code",
+    "legal_domain": "criminal",
+    "legal_identifier": "1.59.413",
+    "title": "مجموعة القانون الجنائي",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2025/03/14/%D8%B8%D9%80%D9%87%D9%8A%D8%B1%20%D8%B4%D9%80%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.59.413%20%D8%A8%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%AF%D9%82%D8%A9%20%D8%B9%D9%84%D9%89%20%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A-1741952873602.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "criminal-procedure",
+    "legal_domain": "criminal",
+    "legal_identifier": "22.01",
+    "title": "المسطرة الجنائية",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2026/09/09/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.02.255%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2022.01%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%A7%D9%84%D9%85%29-1788960852357.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "commercial",
+    "legal_domain": "business",
+    "legal_identifier": "15.95",
+    "title": "مدونة التجارة",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2026/05/25/%D8%B8%D9%80%D9%80%D9%87%D9%80%D9%80%D9%8A%D9%80%D9%80%D8%B1%20%D8%B4%D9%80%D9%80%D8%B1%D9%8A%D9%80%D9%80%D9%81%20%D8%B1%D9%82%D9%80%D9%80%D9%85%201.96.83%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2015.95-1779718527894.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "companies",
+    "legal_domain": "business",
+    "legal_identifier": "5.96",
+    "title": "الشركات التجارية (القانون رقم 5.96)",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2025/12/03/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.97.49-1764751267036.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "consumer",
+    "legal_domain": "business",
+    "legal_identifier": "31.08",
+    "title": "تحديد تدابير لحماية المستهلك",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2026/10/22/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.11.03%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2031.08%20%D8%A7%20%281%29-1792665155973.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "road",
+    "legal_domain": "transport",
+    "legal_identifier": "52.05",
+    "title": "مدونة السير على الطرق",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2024/02/07/%D9%85%D8%AF%D9%88%D9%86%D8%A9%20%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B7%D8%B1%D9%82_compressed%20%281%29-1707298759783.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "admin-courts",
+    "legal_domain": "administration",
+    "legal_identifier": "41.90",
+    "title": "إحداث محاكم إدارية",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2026/08/27/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.91.225%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2041.90%20%D8%A7%D9%84%D9%85%D8%AD%D8%AF%D8%AB%20%D8%A8%D9%85%D9%88%D8%AC%D8%A8%D9%87-1787839632796.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "public-service",
+    "legal_domain": "administration",
+    "legal_identifier": "1.58.008",
+    "title": "النظام الأساسي العام للوظيفة العمومية",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2025/11/25/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.58.008%20%D9%8A%D8%AD%D8%AA%D9%88%D9%8A%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%A7%D8%B3%D8%A7%D8%B3%D9%8A%20-1764082380507.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "information",
+    "legal_domain": "administration",
+    "legal_identifier": "31.13",
+    "title": "الحق في الحصول على المعلومات",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2024/02/13/%D8%A7%D9%84%D8%AD%D9%82%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-1707831482089.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "municipal",
+    "legal_domain": "administration",
+    "legal_identifier": "113.14",
+    "title": "الجماعات",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2025/03/19/%D8%B8%D9%80%D9%87%D9%8A%D8%B1%20%D8%B4%D9%80%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.15.85%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85%D9%8A%20%D8%B1%D9%82%D9%85%20113.14%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-1742382816926.pdf",
+    "document_type": "organic law"
+  },
+  {
+    "slug": "procurement",
+    "legal_domain": "administration",
+    "legal_identifier": "2.22.431",
+    "title": "الصفقات العمومية",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2026/11/16/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.22.431%20%D9%8A%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%A7%D9%84%D8%B5%D9%81%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9%20%D8%B5%D9%8A%D8%BA%D8%A9%20%D9%85%D8%AD%D9%8A%D9%86%D8%A9-1794840118933.pdf",
+    "document_type": "decree"
+  },
+  {
+    "slug": "electronic",
+    "legal_domain": "digital",
+    "legal_identifier": "53.05",
+    "title": "التبادل الإلكتروني للمعطيات القانونية",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2024/09/05/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.07.129%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2053.05%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%A7%D9%84%D8%AA%D8%A8%D8%A7%D8%AF%D9%84%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1.._-1725534390706.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "banking",
+    "legal_domain": "finance",
+    "legal_identifier": "103.12",
+    "title": "Établissements de crédit et organismes assimilés",
+    "language": "fr",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2024/03/15/loi%20relative%20aux%20etablissements%20de%20credit%20et%20organismes%20assimiles-1710514746601.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "insurance",
+    "legal_domain": "finance",
+    "legal_identifier": "17.99",
+    "title": "مدونة التأمينات",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2025/11/26/%D8%B8%D9%80%D9%80%D9%87%D9%80%D9%80%D9%8A%D8%B1%20%D8%B4%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.02.238%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2017.99%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D9%85%D8%AF%D9%88%D9%86%D8%A9%20%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86%D8%A7%D8%AA-1764168111488.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "competition",
+    "legal_domain": "business",
+    "legal_identifier": "104-12",
+    "title": "Liberté des prix et de la concurrence",
+    "language": "fr",
+    "publisher": "Conseil de la concurrence",
+    "source_url": "https://conseil-concurrence.ma/wp-content/uploads/2024/01/Loi-n%C2%B0-104-12-relative-a-la-liberte-des-prix-et-de-la-concurrence-telle-que-modifiee-par-la-loi-n%C2%B0-40-21.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "council",
+    "legal_domain": "business",
+    "legal_identifier": "20-13",
+    "title": "Conseil de la concurrence",
+    "language": "fr",
+    "publisher": "Conseil de la concurrence",
+    "source_url": "https://conseil-concurrence.ma/wp-content/uploads/2024/01/Loi-n%C2%B0-20-13-relative-au-Conseil-de-la-concurrence-telle-que-modifiee-et-completee-par-la-loi-n%C2%B0-41-21.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "joint-stock",
+    "legal_domain": "business",
+    "legal_identifier": "17.95",
+    "title": "Sociétés anonymes",
+    "language": "fr",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2024/12/12/Soci%C3%A9t%C3%A9s%20Anonymes-1734015032558.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "family",
+    "legal_domain": "family",
+    "legal_identifier": "70.03",
+    "title": "Code de la famille",
+    "language": "fr",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2024/02/29/Code%20de%20la%20Famille-1709214478462.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "labour",
+    "legal_domain": "employment",
+    "legal_identifier": "65.99",
+    "title": "Code du travail",
+    "language": "fr",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2024/04/30/code%20du%20travail-1714463246806.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "information",
+    "legal_domain": "administration",
+    "legal_identifier": "31.13",
+    "title": "Droit d’accès à l’information",
+    "language": "fr",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2025/10/27/Dahir%20n%C2%B0%201-18-15%20portant%20promulgation%20de%20la%20loi%20n%C2%B0%2031-13%20relative%20au%20droit%20d%27acc%C3%A8s%20%C3%A0%20l%27information-1761558922160.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "working-hours",
+    "legal_domain": "employment",
+    "legal_identifier": "2.04.570",
+    "title": "شروط تشغيل الأجراء خارج مدة الشغل العادية",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2024/09/13/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.04.570%20%D8%B5%D8%A7%D8%AF%D8%B1%20%D9%81%D9%8A%2016%D9%85%D9%86%20%D8%B0%D8%B1%D9%88%D8%B7%20%D8%AA%D8%B4%D8%BA%D9%8A%D9%84%20%D8%A7%D9%84%D8%A3%D8%AC%D8%B1%D8%A7%D8%A1%20%D8%AE%D8%A7%D8%B1%D8%AC%20%D9%85%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B4%D8%BA%D9%84%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9-1726223399549.pdf",
+    "document_type": "decree"
+  },
+  {
+    "slug": "driving-licence-regulation",
+    "legal_domain": "transport",
+    "legal_identifier": "2.10.311",
+    "title": "تطبيق مدونة السير بشأن رخصة السياقة",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2024/11/20/%D9%85%D8%B1%D8%B3%D9%88%D9%85%20%D8%B1%D9%82%D9%85%202.10.311%20%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D9%85%D8%AF%D9%88%D9%86%D8%A9%20%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B7%D8%B1%D9%82%20%D8%A8%D8%B4%D8%A3%D9%86%20%D8%B1%D8%AE%D8%B5%D8%A9%20%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D9%82%D8%A9-1732094541092.pdf",
+    "document_type": "decree"
+  },
+  {
+    "slug": "driving-licence-order",
+    "legal_domain": "transport",
+    "legal_identifier": "2709.10",
+    "title": "شروط طلب وإنجاز وتسليم رخص السياقة",
+    "language": "ar",
+    "publisher": "Ministère de la Justice (Adala)",
+    "source_url": "https://adala.justice.gov.ma/api/uploads/2026/09/15/%D9%82%D8%B1%D8%A7%D8%B1%20%D9%84%D9%88%D8%B2%D9%8A%D8%B1%20%D8%A7%D9%84%D8%AA%D8%AC%D9%87%D9%8A%D8%B2%20%D9%88%D8%A7%D9%84%D9%86%D9%82%D9%84%20%D8%B1%D9%82%D9%85%202709.10%20%20%D8%A8%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D8%B7%20%D8%A7%D9%84%D8%AA%D9%8A%20%D9%8A%D8%AA%D9%85-1789481735697.pdf",
+    "document_type": "ministerial order"
+  },
+  {
+    "slug": "constitution",
+    "legal_domain": "constitutional",
+    "legal_identifier": "1-11-91",
+    "title": "الدستور",
+    "language": "ar",
+    "publisher": "Secrétariat Général du Gouvernement",
+    "source_url": "https://www.sgg.gov.ma/Portals/1/lois/constitution_2011_Ar.pdf",
+    "document_type": "constitution",
+    "edition_date": "2011",
+    "edition_kind": "official 2011 edition"
+  },
+  {
+    "slug": "constitution",
+    "legal_domain": "constitutional",
+    "legal_identifier": "1-11-91",
+    "title": "La Constitution",
+    "language": "fr",
+    "publisher": "Secrétariat Général du Gouvernement",
+    "source_url": "https://www.sgg.gov.ma/Portals/0/constitution/constitution_2011_Fr.pdf",
+    "document_type": "constitution",
+    "edition_date": "2011",
+    "edition_kind": "official 2011 edition"
+  },
+  {
+    "slug": "constitutional-court-1",
+    "legal_domain": "constitutional",
+    "legal_identifier": "066.13",
+    "title": "المحكمة الدستورية",
+    "language": "ar",
+    "publisher": "Secrétariat Général du Gouvernement",
+    "source_url": "https://www.sgg.gov.ma/Portals/1/lois/Loi-organique_066.13_Ar.pdf",
+    "document_type": "organic law"
+  },
+  {
+    "slug": "constitutional-court-3",
+    "legal_domain": "constitutional",
+    "legal_identifier": "36.24",
+    "title": "تغيير وتتميم القانون التنظيمي المتعلق بالمحكمة الدستورية",
+    "language": "ar",
+    "publisher": "Secrétariat Général du Gouvernement",
+    "source_url": "https://www.sgg.gov.ma/Portals/1/lois/Loi_organique_36.24_Ar.pdf",
+    "document_type": "organic law"
+  },
+  {
+    "slug": "personal-data",
+    "legal_domain": "digital",
+    "legal_identifier": "09-08",
+    "title": "حماية الأشخاص الذاتيين تجاه معالجة المعطيات ذات الطابع الشخصي",
+    "language": "ar",
+    "publisher": "CNDP",
+    "source_url": "https://www.cndp.ma/wp-content/uploads/2022/08/Loi-09-08-Ar.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "personal-data",
+    "legal_domain": "digital",
+    "legal_identifier": "09-08",
+    "title": "Protection des personnes physiques à l’égard du traitement des données à caractère personnel",
+    "language": "fr",
+    "publisher": "CNDP",
+    "source_url": "https://www.cndp.ma/wp-content/uploads/2023/11/Loi-09-08-Fr.pdf",
+    "document_type": "law"
+  },
+  {
+    "slug": "privacy-decree",
+    "legal_domain": "digital",
+    "legal_identifier": "2-09-165",
+    "title": "Application de la loi 09-08",
+    "language": "fr",
+    "publisher": "CNDP",
+    "source_url": "https://www.cndp.ma/wp-content/uploads/2023/06/Decret-2-09-165-FR.pdf",
+    "document_type": "decree"
+  },
+  {
+    "slug": "tax-code",
+    "legal_domain": "finance",
+    "legal_identifier": "CGI 2026",
+    "title": "Code général des impôts",
+    "language": "fr",
+    "publisher": "Ministère de l’Économie et des Finances / DGI",
+    "source_url": "https://www.finances.gov.ma/Publication/dgi/2025/cgi-2026-fr.pdf",
+    "document_type": "code",
+    "edition_date": "2026"
+  }
+]

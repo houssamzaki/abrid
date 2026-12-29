@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+07-Resources/Legal-Corpus/Batch-*/originals/
+07-Resources/Legal-Corpus/Derived/
+08-Experiments/Retrieval/indexes/

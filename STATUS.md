@@ -4,7 +4,7 @@ type: project-status
 status: active
 phase: 0
 claimed_by: "Houssam Zaki"
-updated: 2026-12-22
+updated: 2026-12-29
 tags: [abrid, status, project-management]
 ---
 
@@ -16,17 +16,17 @@ tags: [abrid, status, project-management]
 |---|---|
 | Project | ABRID |
 | Domain | Moroccan legal information and knowledge retrieval |
-| Lifecycle | Foundation / pre-implementation |
+| Lifecycle | Foundation with local corpus and retrieval experiment |
 | Current phase | Phase 0 |
 | Primary branch | main |
 | GitHub | https://github.com/houssamzaki/abrid |
 | Local repository | SecondBrain/Projects/Abrid |
-| Latest confirmed commit | 83cb8f1 |
-| Latest confirmed push | Initial push to origin/main |
-| Application status | Not implemented |
+| Latest confirmed commit | 423ce6f |
+| Git relationship | Local main aligned with recorded origin/main |
+| Application status | Local document processor and retrieval experiment |
 | Launch status | Not launched |
 
-This snapshot reflects information verified on 2026-12-22. Recheck the repository before relying on operational details.
+The corpus and experiment were audited on 2026-12-29. Batch 01 has 47 official PDFs and 5,355 pages. Of 11,361 candidate chunks, 17 page-checked passages were indexed. Hybrid article recall@5 was 13/14, with 3/5 expected abstentions. The current-law scope is empty pending legal verification. Four OCR samples ran. The full OCR queue is 287 pages across five PDFs. All 13 automated tests passed. [Legal corpus and retrieval](05-Documentation/Legal-Corpus.md)
 
 ## Product direction
 
@@ -78,6 +78,8 @@ Objective: establish a reliable foundation before committing to expensive implem
 - Legal, privacy, security, and data-rights questions recorded.
 
 ## Immediate next steps
+
+Run an end-to-end legal review in one domain. Reconcile editions against the Bulletin officiel, verify the OCR and article evidence, and add independent retrieval cases. The foundation items below still apply.
 
 1. Review and commit the governance baseline.
 2. Verify instruction loading in each intended AI coding client.

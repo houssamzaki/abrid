@@ -4,7 +4,7 @@ type: backlog
 status: active
 phase: 0
 claimed_by: "ABRID maintainers"
-updated: 2026-12-22
+updated: 2026-12-29
 tags: [abrid, backlog, planning]
 ---
 
@@ -114,7 +114,7 @@ Acceptance criteria:
 ## ABR-005 — Inventory authoritative Moroccan legal sources
 
 - Priority: P0
-- Status: not-started
+- Status: in-progress
 - Owner: unclaimed
 - Phase: 0
 - Related decisions: [D-003](Decisions.md#d-003--initial-product-direction)
@@ -133,7 +133,7 @@ Acceptance criteria:
 ## ABR-006 — Define legal document provenance and lifecycle
 
 - Priority: P0
-- Status: not-started
+- Status: in-progress
 - Owner: unclaimed
 - Phase: 0
 - Dependency: ABR-005
@@ -216,7 +216,7 @@ Acceptance criteria:
 ## ABR-008 — Specify the first vertical slice
 
 - Priority: P1
-- Status: not-started
+- Status: in-progress
 - Owner: unclaimed
 - Phase: 0
 - Dependencies: ABR-004, ABR-005, ABR-006, ABR-007, ABR-014, ABR-015
@@ -236,7 +236,7 @@ Acceptance criteria:
 ## ABR-009 — Build the initial evaluation set
 
 - Priority: P1
-- Status: not-started
+- Status: in-review
 - Owner: unclaimed
 - Phase: 0
 - Dependencies: ABR-004, ABR-005, ABR-006
@@ -256,7 +256,7 @@ Acceptance criteria:
 ## ABR-010 — Compare architecture options
 
 - Priority: P1
-- Status: not-started
+- Status: in-progress
 - Owner: unclaimed
 - Phase: 0
 - Dependencies: ABR-008, ABR-009
@@ -329,6 +329,16 @@ Acceptance criteria:
 - Document evidence and uncertainty.
 
 ---
+
+## Corpus experiment progress · 2026-12-29
+
+- **ABR-005.** Official source inventory and 47 verified PDF downloads are available. Publisher reuse review and additional sources remain open.
+- **ABR-006.** The registry preserves byte identity, consolidation metadata and edition evidence. Verify current legal status and amendment timelines by instrument.
+- **ABR-008.** The processor, local article index, citation fields, OCR sampling and abstention evaluation ran successfully. Validate a selected user workflow and its release criteria.
+- **ABR-009.** The 20-case evaluation has recorded evidence and per-case results. Review the small case set and add independent labels before acceptance.
+- **ABR-010.** The experiment comparison and local choice are recorded in [D-007](Decisions.md#d-007--local-retrieval-experiment). Production search architecture remains open.
+
+[Legal corpus and retrieval](05-Documentation/Legal-Corpus.md) links the artifacts and follow-up checks.
 
 # Backlog maintenance
 

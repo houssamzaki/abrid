@@ -1,0 +1,13 @@
+publisher,url,source_type,formats,update_pattern,acquisition,checked_utc,http_status,reuse_status
+"Secrétariat Général du Gouvernement","https://www.sgg.gov.ma/Bulletinofficiel.aspx","Gazette catalogue","PDF by issue","New issues and language editions","4 PDFs","2026-12-28","200","unverified"
+"Secrétariat Général du Gouvernement","https://www.sgg.gov.ma/legimaroc/","Gazette full-text search","HTML search and gazette references","Issue-based","Discovery and version research","2026-12-28","200","unverified"
+"Ministère de la Justice (Adala)","https://adala.justice.gov.ma/","Arabic legal portal","HTML catalogue and PDF","Rolling uploads. Use printed update dates","34 PDFs including French portal","2026-12-28","200","unverified"
+"Ministère de la Justice (Adala)","https://adala.justice.gov.ma/fr","French legal portal","HTML catalogue and PDF","Rolling uploads. Use printed update dates","Included in Adala count","2026-12-28","200","unverified"
+"Ministère de l’Économie et des Finances / DGI","https://www.finances.gov.ma/","Finance ministry","HTML and downloadable PDF","Fiscal-year editions and later finance acts","2 PDFs","2026-12-28","200","unverified"
+"Commission Nationale de Contrôle de Protection des Données à Caractère Personnel","https://www.cndp.ma/","Data protection authority","HTML and PDF reproductions","Publisher updates framework pages","3 PDFs","2026-12-28","200","unverified"
+"Autorité Marocaine du Marché des Capitaux","https://www.ammc.ma/","Capital-market authority","HTML catalogue and PDF","Instrument-specific updates","Source checked. No edition acquired from this host","2026-12-28","200","unverified"
+"Conseil de la concurrence","https://conseil-concurrence.ma/","Competition authority","HTML and consolidated PDF","Instrument-specific updates","2 PDFs","2026-12-28","200","unverified"
+"Bank Al-Maghrib","https://www.bkam.ma/","Central bank","HTML and publications","Instrument-specific updates","Source checked. Banking texts acquired from Adala and Cour constitutionnelle","2026-12-28","200","unverified"
+"Conseil supérieur du pouvoir judiciaire","https://www.cspj.ma/","Judiciary portal","HTML and linked jurisprudence","Decision-specific updates","Source checked. No decisions acquired","2026-12-28","200","unverified"
+"Cour constitutionnelle","https://www.cour-constitutionnelle.ma/","Constitutional court","HTML and PDF reproductions","Document-specific updates","1 PDF","2026-12-28","200","unverified"
+"Office marocain de la propriété industrielle et commerciale","https://www.ompic.ma/","Industrial and commercial property office","HTML and PDF reproductions","Document-specific updates","1 PDF","2026-12-28","200","unverified"

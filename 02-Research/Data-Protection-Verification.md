@@ -20,6 +20,25 @@ tags: [abrid, data-protection, legal-corpus, ocr]
 
 Official searches on 29 December 2026 covered `09-08`/ `09.08`, `2-09-165`/ `2.09.165`, amendment terms in French and Arabic, BO 5744 and BO 5891. The source checks above establish edition identity and historical dates. Keep the gate closed until a provision-level update and applicability review is complete.
 
+## Bilingual source review
+
+Eight additional Law 09-08 passages passed comparison with the rendered CNDP editions on 29 December 2026. The review list preserves the raw extraction and records page-checked Arabic text where extraction had letter-order or spacing errors. The review text for French Articles 7 and 8 omits the printed page markers. The index retains the PDF page spans for every passage.
+
+| Article | Arabic PDF pages | French PDF pages |
+|---|---|---|
+| 7 | 8–9 | 7–8 |
+| 8 | 9–10 | 8–9 |
+| 9 | 10 | 9 |
+| 17 | 14 | 13 |
+| 19 | 15 | 13 |
+| 67 | 32 | 29 |
+
+[CNDP Arabic edition](https://www.cndp.ma/wp-content/uploads/2022/08/Loi-09-08-Ar.pdf) · [CNDP French edition](https://www.cndp.ma/wp-content/uploads/2023/11/Loi-09-08-Fr.pdf)
+
+The refreshed official-source searches covered amendments to Law 09-08 and its implementing decree. CNDP’s legal framework and recent guidance still cite the law. The searches did not establish the complete amendment history or article-level applicability, so both law editions and the decree remain `unknown` for current-law retrieval. [CNDP legal framework](https://www.cndp.ma/textes-et-lois/) · [CNDP guidance](https://www.cndp.ma/les-dix-imperatifs-a-respecter-durant-les-operations-et-les-consultations-electorales/)
+
+The same eleven questions ran against the 19- and 27-passage indexes. Hybrid article recall@5 rose from 0/8 to 8/8 as the expected passages became available. Rank-one recall was 7/8 after expansion. Article 8 in French ranked fourth on its complaint question. Hybrid correctly abstained on the current-law question and returned passages for the personal case-number and astronomy questions. Keyword search returned 6/8 target articles at five and correctly abstained on two of three negatives. These checks cover source availability and small-sample ranking. A relevance gate still needs evaluation before using these results for generated answers. [Questions](../08-Experiments/Retrieval/data-protection-bilingual-questions.jsonl) · [19-passage run](../08-Experiments/Retrieval/evaluation-a3de81d601c6.json) · [27-passage run](../08-Experiments/Retrieval/evaluation-f16dde05fcdd.json)
+
 ## French decree OCR
 
 Rendered all five pages to verify the two-column layout. At 250 DPI, processing each column separately and reading left before right eliminated the page 1 interleaving. The recognizable numbered headings appeared in increasing order on all five pages. OCR still misread punctuation, including `ART, 2.` on page 1. Page 5 contains the next gazette instrument after Article 51 and needs cropping at the document boundary. Whole pages and partial OCR passages remain excluded from retrieval.

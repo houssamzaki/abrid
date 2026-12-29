@@ -32,6 +32,8 @@ The follow-up verified historical data-protection dates against CNDP and SGG, ra
 
 The jury prototype serves 19 reviewed passages with extractive responses, file-page citations and an offline PDF viewer path. Hybrid retrieval found 5/5 expected articles and abstained on both negative cases in the edition-filtered data-protection check. [Launch and jury walkthrough](05-Documentation/Jury-Demo.md)
 
+The bilingual source review raised the index to 27 reviewed passages. Hybrid article recall@5 reached 8/8 on the new coverage set, with one of three expected abstentions. Source coverage and missing-evidence behavior are the active work. [Bilingual source review](02-Research/Data-Protection-Verification.md)
+
 ## Product direction
 
 ABRID aims to make Moroccan legal and regulatory information easier to discover, retrieve, understand, and navigate.

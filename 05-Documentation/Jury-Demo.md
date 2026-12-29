@@ -19,7 +19,7 @@ Run from the ABRID root in PowerShell.
 ```powershell
 $python = '04-Development/Document-Processor/.venv/Scripts/python.exe'
 $dev = '04-Development/Document-Processor'
-$index = '08-Experiments/Retrieval/indexes/e81dbf63686f6577.sqlite'
+$index = '08-Experiments/Retrieval/indexes/3f14fb498000d476.sqlite'
 & $python -B "$dev/prototype.py" --index $index
 ```
 
@@ -34,6 +34,6 @@ Open the loopback address printed in the terminal. Keep the terminal open while 
 
 ## Evidence
 
-- 47 original PDF receipts, 19 visually reviewed passages from nine editions in the jury index.
-- Data-protection check after admitting Articles 19 and 67 had 5/5 article hits at rank one and 2/2 expected abstentions in hybrid mode. The questions were already known before the index expansion. This measures coverage on the demo set. [Evaluation results](../08-Experiments/Retrieval/evaluation-d30dc5ffb062.json)
+- 47 original PDF receipts, 27 visually reviewed passages from nine editions in the updated jury index.
+- The bilingual follow-up retrieved eight of eight expected articles in the top five. Hybrid search correctly abstained on one of three negative cases. [Evaluation results](../08-Experiments/Retrieval/evaluation-f16dde05fcdd.json)
 - Open items include broader independent relevance evaluation, current-law review, and visual inspection of the full decree OCR. [Data-protection review](../02-Research/Data-Protection-Verification.md)

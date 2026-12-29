@@ -32,12 +32,16 @@ def evaluate(conn, cases, mode, k):
 if __name__=="__main__":
     ap=argparse.ArgumentParser()
     ap.add_argument("index",type=Path)
+    ap.add_argument("--questions",type=Path,default=EXPERIMENT/"questions.jsonl")
     args=ap.parse_args()
-    cases=[json.loads(l) for l in (EXPERIMENT/"questions.jsonl").read_text("utf-8").splitlines()]
+    question_bytes=args.questions.read_bytes()
+    cases=[json.loads(line) for line in question_bytes.decode("utf-8").splitlines()]
     with readonly(args.index) as conn:
         modes=["keyword","semantic","hybrid"] if conn.execute("SELECT semantic FROM config").fetchone()[0] else ["keyword"]
         runs=[evaluate(conn,cases,mode,k) for mode in modes for k in (1,3,5)]
     result=dict(index_sha256=digest(args.index.read_bytes()),runs=runs)
+    if args.questions != EXPERIMENT/"questions.jsonl":
+        result["questions_sha256"]=digest(question_bytes)
     out=EXPERIMENT/("evaluation-"+digest(jsontext(result).encode())[:12]+".json")
     freeze(out,jsontext(result)+"\n")
     for run in runs:

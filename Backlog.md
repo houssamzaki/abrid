@@ -340,6 +340,8 @@ Acceptance criteria:
 
 [Legal corpus and retrieval](05-Documentation/Legal-Corpus.md) links the artifacts and follow-up checks.
 
+Data-protection follow-up for ABR-005, ABR-006 and ABR-009 records historical dates, the French decree’s OCR boundary, and seven supplemental cases. The next acceptance checks are the amendment and applicability review and verification of articles 19 and 67 for retrieval. [Data-protection verification](02-Research/Data-Protection-Verification.md)
+
 # Backlog maintenance
 
 - Add concrete tasks with measurable acceptance criteria.

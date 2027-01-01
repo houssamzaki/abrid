@@ -180,10 +180,10 @@ export const COPY = {
       alt: 'Aperçu de l’interface de discussion ABRID avec champ de question et suggestions',
     },
     guide: {
-      label: 'Identité & Transparence',
-      title: 'Un repère fiable, pas une boîte noire.',
-      text: 'ABRID commence par la protection des données personnelles au Maroc et s’étend progressivement, uniquement lorsque les textes officiels sont vérifiés.',
-      cta: 'Explorer les sources & la méthode',
+      label: 'Offres ABRID',
+      title: 'Trouvez votre offre ABRID.',
+      text: 'Découvrez le modèle d’accès envisagé pour ABRID et les offres proposées.',
+      cta: 'Explorer les offres',
       alt: 'Mascotte juridique marocaine ABRID tenant un livre de droit',
     },
     pricing: {
@@ -470,10 +470,10 @@ export const COPY = {
       alt: 'ABRID chat interface preview with a question input and suggested prompts',
     },
     guide: {
-      label: 'Identity & Transparency',
-      title: 'A verifiable guide, not a black box.',
-      text: 'ABRID starts with Moroccan personal data protection and expands gradually — only as official editions pass verification.',
-      cta: 'Explore sources & method',
+      label: 'ABRID plans',
+      title: 'Find your ABRID plan.',
+      text: 'Explore the proposed access model and available plan details for ABRID.',
+      cta: 'Explore plans',
       alt: 'ABRID Moroccan legal mascot holding a law book',
     },
     pricing: {

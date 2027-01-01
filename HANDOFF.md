@@ -33,6 +33,10 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 - The local search demo was retired and its servers stopped. The roadmap records the confirmed first audience, workflow and legal domain. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2026-12-29)
 - The existing `_governance-backups/` directory is user work outside this change. Preserve it and stage by explicit path.
 
+## Website workspace prototype
+
+A copy of the separate website and RAG experiments is in [Website-Workspace](08-Experiments/Website-Workspace/README.md). The connected home page is `outputs/abrid`; the changes made to its home page were reverted after the intended website was unclear. Its two offline Python tests passed after copying using the original workspace dependencies. The React concept built in the original workspace. These prototypes are not integrated with the reviewed legal-answer CLI. Browser profiles, dependencies, builds, local databases, environment files and nested Git metadata were excluded; the original remains in place.
+
 ## Resume here
 
 1. Resolve the Article 10 applicability gap. Check draft 053.26 against SGG and Parliament for adoption and commencement, and reconcile the statute, CNDP SMS guidance and consumer and telecom rules before opening current-law answers.

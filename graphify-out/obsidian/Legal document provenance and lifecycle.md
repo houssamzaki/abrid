@@ -1,12 +1,12 @@
 ---
 source_file: "03-Architecture/Legal-Document-Lifecycle.md"
 type: "document"
-community: "Legal Document Lifecycle"
+community: "Community 20"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Legal_Document_Lifecycle
+  - community/Community_20
 ---
 
 # Legal document provenance and lifecycle
@@ -16,4 +16,4 @@ tags:
 - [[Mapping and gates]] - `contains` [EXTRACTED]
 - [[Validation and remaining decisions]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Legal_Document_Lifecycle
+#graphify/document #graphify/EXTRACTED #community/Community_20

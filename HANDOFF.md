@@ -23,7 +23,7 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Current checkpoint
 
-- 2027-01-01 · [ABR-009 routing follow-up](08-Experiments/Retrieval/French-Citizen-Evaluation.md#intent-routing-follow-up--2027-01-01). Both indexes returned 7/10 grounded answers, 10/10 correct refusals and 4/4 explicit freshness refusals. Prior-customer variants and independent evaluation remain open. Alwayzz `522d760` is catalogued and built locally. The two branches have a [merge-readiness checklist](05-Documentation/Merge-Readiness.md).
+- 2027-01-01 · [ABR-009 routing follow-up](08-Experiments/Retrieval/French-Citizen-Evaluation.md#intent-routing-follow-up--2027-01-01), commit `041fbde`. Both indexes returned 7/10 grounded answers, 10/10 correct refusals and 4/4 explicit freshness refusals. Prior-customer variants and independent evaluation remain open. Alwayzz `522d760` is catalogued and built locally. The two branches have a [merge-readiness checklist](05-Documentation/Merge-Readiness.md).
 
 - 2027-01-01 · ABR-012/013, commit `40c1e31`. [Deployment and cost](03-Architecture/Deployment-and-Observability.md) and [business validation](02-Research/Business-Assumptions-Validation.md) proposals. Both temporary SQLite backup copies passed corpus/index audit. Staging and citizen research remain in review.
 
@@ -75,9 +75,9 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Final verification · 2027-01-01
 
-- [Core and demo commands](STATUS.md#verification--2027-01-01) passed 23 processor tests and four RAG demo tests. Both corpus/index audits and both restored copies covered 47 PDFs, 5,355 pages and 28 indexed passages. The baseline answer outcomes reproduced on all 20 candidate cases per index.
-- [Graphify](graphify-out/GRAPH_REPORT.md) was refreshed from committed source snapshot `40c1e31` using `graphify update .` in an isolated archive and offline semantic review. Verified 518 nodes, 1,201 edges, 25 communities and all 518 file references in the [Obsidian canvas](graphify-out/obsidian/graph.canvas). `graphify def column_regions` and `graphify query "French answer UX edition badges backup restore business validation" --depth 1 --budget 1400` resolved locally.
-- ABRID checkpoints are on `work/abrid-execution`. The nested legal pages are on `work/french-legal-ux`. Existing unrelated Web work remains in both worktrees. No branch was pushed or deployed.
+- [Core and demo commands](STATUS.md#verification--2027-01-01) passed 25 processor tests and four RAG demo tests. Both current audits covered 47 PDFs, 5,355 pages and 28 indexed passages. Two local legal API/CLI smoke cases passed with provider keys simulated. `npm run build` passed from `08-Experiments/Web/alwayzz`.
+- `graphify update .` refreshed the [graph](graphify-out/GRAPH_REPORT.md) from `041fbde`, including all three Alwayzz modules. Graphify resolved `marketing_intent` and the Alwayzz component and content outlines. The refreshed [Obsidian canvas](graphify-out/obsidian/graph.canvas) has 539 verified file references. The prior 518-node graph captured the earlier operations and business checkpoint.
+- ABRID checkpoints are on `work/abrid-execution`. The nested legal pages are on `work/french-legal-ux`. Pre-existing nested changes remain outside the landing diff. Merging, pushing and deployment remain pending.
 
 ## Update before handoff
 

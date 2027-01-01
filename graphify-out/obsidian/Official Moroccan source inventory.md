@@ -1,12 +1,12 @@
 ---
 source_file: "02-Research/Official-Source-Inventory.md"
 type: "document"
-community: "Official Source Inventory"
+community: "Community 19"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Official_Source_Inventory
+  - community/Community_19
 ---
 
 # Official Moroccan source inventory
@@ -16,4 +16,4 @@ tags:
 - [[Official-Source-Inventory]] - `contains` [EXTRACTED]
 - [[What each authority can establish]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Official_Source_Inventory
+#graphify/document #graphify/EXTRACTED #community/Community_19

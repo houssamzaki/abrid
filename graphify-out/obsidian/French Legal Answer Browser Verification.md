@@ -1,12 +1,12 @@
 ---
 source_file: "05-Documentation/Answer-UX.md"
 type: "concept"
-community: "Corpus Docs, Brand & Web Experiments"
+community: "Alwayzz React Prototype"
 location: "L29-L33"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Corpus_Docs_Brand__Web_Experiments
+  - community/Alwayzz_React_Prototype
 ---
 
 # French Legal Answer Browser Verification
@@ -16,4 +16,4 @@ tags:
 - [[Grounded Answer Presentation and Accessibility]] - `references` [EXTRACTED]
 - [[Offline Legal API Question Boundary]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Corpus_Docs_Brand__Web_Experiments
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

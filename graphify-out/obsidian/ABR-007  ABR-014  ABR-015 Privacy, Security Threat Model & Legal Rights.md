@@ -1,12 +1,12 @@
 ---
 source_file: "Backlog.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L158-L224"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # ABR-007 / ABR-014 / ABR-015: Privacy, Security Threat Model & Legal Rights
@@ -22,4 +22,4 @@ tags:
 - [[Defensive Validation and Incident Ownership]] - `references` [EXTRACTED]
 - [[Edition-Level Reuse Clearance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

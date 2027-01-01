@@ -34,6 +34,7 @@ tags:
 - [[Governance File Roles, Backlog Task IDs & Link Maintenance]] - `references` [EXTRACTED]
 - [[Governance-and-Client-Loading]] - `references` [EXTRACTED]
 - [[Instruction Priority Hierarchy]] - `references` [EXTRACTED]
+- [[Merge-Readiness]] - `references` [EXTRACTED]
 - [[Phase 0 Open Decisions List (11 Unresolved Areas)]] - `references` [EXTRACTED]
 - [[Phase-0-Architecture-Comparison]] - `references` [EXTRACTED]
 - [[Task-Oriented Daily Navigation Hub ('I want to...')]] - `references` [EXTRACTED]

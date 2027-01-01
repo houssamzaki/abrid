@@ -1,12 +1,12 @@
 ---
 source_file: "Backlog.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L269-L289"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # ABR-010: Compare Architecture Options
@@ -20,4 +20,4 @@ tags:
 - [[D-007 Local Retrieval Experiment (SQLite FTS5 + MiniLM ONNX)]] - `references` [EXTRACTED]
 - [[Production Architecture Selection Gates]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

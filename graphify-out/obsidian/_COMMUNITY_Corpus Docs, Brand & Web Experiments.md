@@ -1,11 +1,11 @@
 ---
 type: community
-members: 41
+members: 40
 ---
 
 # Corpus Docs, Brand & Web Experiments
 
-**Members:** 41 nodes
+**Members:** 40 nodes
 
 ## Members
 - [[04-Development Core Legal Processing Directory]] - document - 04-Development/README.md
@@ -25,12 +25,11 @@ members: 41
 - [[Brand Showcase Static Page (River Bend + Parallel Study 07, styles.css, ForestIvory Colorways)]] - code - 08-Experiments/Web/brand-showcase/index.html
 - [[Document Upload RAG Demo (chat.html, Gemini EmbeddingsGeneration, Hive deepseek-v4.1-flash-1214, rug.sqlite3)]] - concept - 08-Experiments/RAG-Demo/README.md
 - [[Document-Processor Core Dependency Stack (PyMuPDF==1.26.7)]] - code - 04-Development/Document-Processor/requirements.txt
-- [[Document-Processor Pinned Lock Stack (31 packages PyMuPDF, fastembed, onnxruntime, numpy, huggingface_hub, httpx==0.29.0, t_29f69d59]] - code - 04-Development/Document-Processor/requirements-lock.txt
+- [[Document-Processor Pinned Lock Stack (31 packages PyMuPDF, fastembed, onnxruntime, numpy, huggingface_hub, httpx==0.29.0, tokeniz_29f69d59]] - code - 04-Development/Document-Processor/requirements-lock.txt
 - [[Document-Processor Pipeline (acquire, process, ocr_sample, retrieve, evaluate, verify, answer)]] - code - 04-Development/README.md
 - [[Document-Processor Semantic Dependency Stack (fastembed==0.7.4)]] - code - 04-Development/Document-Processor/requirements-semantic.txt
 - [[Document-Processor Unit Test Suite (20 tests test_pipeline.py, test_answer.py)]] - code - 04-Development/README.md
 - [[Edition-Scoped Retrieval Benchmarks and Local Indexes]] - document - 08-Experiments/Retrieval/README.md
-- [[French Legal Answer Browser Verification]] - concept - 05-Documentation/Answer-UX.md
 - [[French SMS Legal Demo (legal.html - apilegalask, 2009 Article 10 & CNDP Guidance, Current-Law Refusal)]] - concept - 08-Experiments/RAG-Demo/README.md
 - [[Identity Study 01-06 (Initial LogoWordmark Studies & OFL.txt)]] - concept - 07-Resources/Brand/README.md
 - [[Juniper Lab Equipment Loans Sample Fixture (5-Day Field Recorder Loan)]] - document - 08-Experiments/RAG-Demo/sample-source.md
@@ -58,13 +57,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Governance, Decisions & Backlog]]
-- 2 edges to [[_COMMUNITY_Backlog]]
-- 1 edge to [[_COMMUNITY_Local RAG Server & Hybrid Mark Scripts]]
+- 9 edges to [[_COMMUNITY_Governance, Decisions & Backlog]]
+- 2 edges to [[_COMMUNITY_Alwayzz React Prototype]]
 
 ## Top bridge nodes
-- [[French Legal Answer Browser Verification]] - degree 3, connects to 2 communities
 - [[ABRID Brand Assets Canonical Home]] - degree 11, connects to 1 community
-- [[08-Experiments Web Prototypes Overview]] - degree 10, connects to 1 community
+- [[08-Experiments Web Prototypes Overview]] - degree 11, connects to 1 community
 - [[Legal Corpus Batch 01 (47 PDF Editions 35 Arabic, 12 French; 5,355 Pages)]] - degree 7, connects to 1 community
 - [[Presentations Deck-Build Pipeline (build.mjs, simple.mjs, finalize.mjs, capture.mjs)]] - degree 4, connects to 1 community
+- [[French SMS Legal Demo (legal.html - apilegalask, 2009 Article 10 & CNDP Guidance, Current-Law Refusal)]] - degree 4, connects to 1 community

@@ -19,6 +19,7 @@ tags:
 - [[ask()]] - `calls` [EXTRACTED]
 - [[compact()]] - `calls` [EXTRACTED]
 - [[corpus.py]] - `imports` [EXTRACTED]
+- [[marketing_intent()]] - `calls` [EXTRACTED]
 - [[process.py]] - `imports` [EXTRACTED]
 - [[rag_app.py]] - `imports` [EXTRACTED]
 - [[retrieve.py]] - `imports` [EXTRACTED]

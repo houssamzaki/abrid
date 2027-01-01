@@ -1,12 +1,12 @@
 ---
 source_file: "08-Experiments/Retrieval/French-Citizen-Evaluation.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L47-L59"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # French Candidate Retrieval and Answer Results
@@ -18,4 +18,4 @@ tags:
 - [[Local Keyword and Hybrid Lookup Measurements]] - `references` [EXTRACTED]
 - [[answer()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

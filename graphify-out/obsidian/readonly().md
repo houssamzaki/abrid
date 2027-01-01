@@ -15,6 +15,7 @@ tags:
 - [[dot-test_misleading_premises_keep_rule_and_narrow_exception()]] - `calls` [EXTRACTED]
 - [[dot-test_missing_reviewed_article_abstains()]] - `calls` [EXTRACTED]
 - [[dot-test_retrieval_filters_conflicting_editions_and_provenance()]] - `calls` [EXTRACTED]
+- [[dot-test_self_contained_marketing_intents_use_dated_evidence()]] - `calls` [EXTRACTED]
 - [[dot-test_supported_questions_require_citations_and_date()]] - `calls` [EXTRACTED]
 - [[answer.py]] - `imports` [EXTRACTED]
 - [[audit()]] - `calls` [EXTRACTED]

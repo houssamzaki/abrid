@@ -12,6 +12,6 @@ tags:
 # Document-Processor Core Dependency Stack (PyMuPDF==1.26.7)
 
 ## Connections
-- [[Document-Processor Pinned Lock Stack (31 packages PyMuPDF, fastembed, onnxruntime, numpy, huggingface_hub, httpx==0.29.0, t_29f69d59]] - `implements` [EXTRACTED]
+- [[Document-Processor Pinned Lock Stack (31 packages PyMuPDF, fastembed, onnxruntime, numpy, huggingface_hub, httpx==0.29.0, tokeniz_29f69d59]] - `implements` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Corpus_Docs_Brand__Web_Experiments

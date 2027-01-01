@@ -1,12 +1,12 @@
 ---
 source_file: "03-Architecture/Deployment-and-Observability.md"
 type: "document"
-community: "Deployment And Observability"
+community: "Brand PNG PowerShell Renderer"
 location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Deployment_And_Observability
+  - community/Brand_PNG_PowerShell_Renderer
 ---
 
 # Environments and promotion
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Deployment, observability and cost specification]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Deployment_And_Observability
+#graphify/document #graphify/EXTRACTED #community/Brand_PNG_PowerShell_Renderer

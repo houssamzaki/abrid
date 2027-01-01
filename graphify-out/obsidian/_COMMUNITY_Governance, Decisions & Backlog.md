@@ -1,11 +1,11 @@
 ---
 type: community
-members: 77
+members: 78
 ---
 
 # Governance, Decisions & Backlog
 
-**Members:** 77 nodes
+**Members:** 78 nodes
 
 ## Members
 - [[00-Overview Index]] - document - 00-Overview/README.md
@@ -60,6 +60,7 @@ members: 77
 - [[Legal-Obligations-and-Source-Rights]] - document - 02-Research/Legal-Obligations-and-Source-Rights.md
 - [[M0 Milestone Governance and Project Foundation]] - concept - STATUS.md
 - [[Mandatory Onboarding & Handoff Protocol]] - concept - AGENTS.md
+- [[Merge-Readiness]] - document - 05-Documentation/Merge-Readiness.md
 - [[Multi-Agent & Subagent Policy]] - concept - AGENTS.md
 - [[Naming & YAML Frontmatter Schema]] - concept - Conventions.md
 - [[Official Moroccan Source Traceability Principle]] - concept - START-HERE.md
@@ -95,25 +96,26 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 35 edges to [[_COMMUNITY_Roadmap, Legal Research & Vault Structure]]
-- 32 edges to [[_COMMUNITY_Backlog]]
-- 8 edges to [[_COMMUNITY_Corpus Docs, Brand & Web Experiments]]
-- 1 edge to [[_COMMUNITY_Article 10 Applicability]]
-- 1 edge to [[_COMMUNITY_French Citizen Evaluation]]
-- 1 edge to [[_COMMUNITY_Governance And Client Loading]]
-- 1 edge to [[_COMMUNITY_Legal Obligations And Source Rights]]
-- 1 edge to [[_COMMUNITY_Privacy Assessment]]
-- 1 edge to [[_COMMUNITY_Security Threat Model]]
+- 32 edges to [[_COMMUNITY_Alwayzz React Prototype]]
+- 9 edges to [[_COMMUNITY_Corpus Docs, Brand & Web Experiments]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Local RAG Server & Hybrid Mark Scripts]]
-- 1 edge to [[_COMMUNITY_Official Source Inventory]]
-- 1 edge to [[_COMMUNITY_Phase 0 Architecture Comparison]]
-- 1 edge to [[_COMMUNITY_Legal Document Lifecycle]]
-- 1 edge to [[_COMMUNITY_Sms Vertical Slice]]
-- 1 edge to [[_COMMUNITY_Answer Ux]]
-- 1 edge to [[_COMMUNITY_Deployment And Observability]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Brand Font Export Script]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Brand PNG PowerShell Renderer]]
 
 ## Top bridge nodes
-- [[ABRID Agent Handoff (HANDOFF.md)]] - degree 32, connects to 3 communities
+- [[ABRID Agent Handoff (HANDOFF.md)]] - degree 33, connects to 3 communities
 - [[Legal-Document-Lifecycle]] - degree 10, connects to 3 communities
-- [[ABRID Master Vault Index (INDEX.md)]] - degree 42, connects to 2 communities
+- [[ABRID Master Vault Index (INDEX.md)]] - degree 43, connects to 2 communities
 - [[ABRID Start Here Entry Point (START-HERE.md)]] - degree 21, connects to 2 communities
 - [[Article-10-Applicability]] - degree 12, connects to 2 communities

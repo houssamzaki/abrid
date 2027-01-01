@@ -1,16 +1,18 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # Brand PNG PowerShell Renderer
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[abrid-png.ps1]] - code - 07-Resources/Brand/Scripts/abrid-png.ps1
-- [[brushFor()_1]] - code - 07-Resources/Brand/Scripts/abrid-png.ps1
-- [[drawNode()_1]] - code - 07-Resources/Brand/Scripts/abrid-png.ps1
+- [[Backup, recovery and deletion]] - document - 03-Architecture/Deployment-and-Observability.md
+- [[Deployment, observability and cost specification]] - document - 03-Architecture/Deployment-and-Observability.md
+- [[Environments and promotion]] - document - 03-Architecture/Deployment-and-Observability.md
+- [[Planning costs · 2027-01-01]] - document - 03-Architecture/Deployment-and-Observability.md
+- [[Signals and response]] - document - 03-Architecture/Deployment-and-Observability.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +20,11 @@ members: 3
 TABLE source_file, type FROM #community/Brand_PNG_PowerShell_Renderer
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Document Processor & Legal Retrieval Pipeline]]
+- 1 edge to [[_COMMUNITY_Governance, Decisions & Backlog]]
+
+## Top bridge nodes
+- [[Deployment, observability and cost specification]] - degree 5, connects to 1 community
+- [[Backup, recovery and deletion]] - degree 2, connects to 1 community

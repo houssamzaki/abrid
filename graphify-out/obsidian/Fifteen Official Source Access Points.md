@@ -1,12 +1,12 @@
 ---
 source_file: "02-Research/Official-Source-Inventory.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L15-L30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # Fifteen Official Source Access Points
@@ -18,4 +18,4 @@ tags:
 - [[Official-Source-Inventory]] - `references` [EXTRACTED]
 - [[Qualified Moroccan Article 10 Review]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

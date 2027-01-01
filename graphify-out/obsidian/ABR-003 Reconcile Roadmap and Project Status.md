@@ -1,12 +1,12 @@
 ---
 source_file: "Backlog.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L80-L97"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # ABR-003: Reconcile Roadmap and Project Status
@@ -17,4 +17,4 @@ tags:
 - [[ABRID Backlog (Backlog.md)]] - `references` [EXTRACTED]
 - [[D-005 Roadmap Technology Choices Remain Proposals]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

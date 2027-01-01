@@ -1,12 +1,12 @@
 ---
 source_file: "03-Architecture/Phase-0-Architecture-Comparison.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L33-L39"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # Production Architecture Selection Gates
@@ -20,4 +20,4 @@ tags:
 - [[Local Keyword and Hybrid Lookup Measurements]] - `rationale_for` [EXTRACTED]
 - [[Phase-0-Architecture-Comparison]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

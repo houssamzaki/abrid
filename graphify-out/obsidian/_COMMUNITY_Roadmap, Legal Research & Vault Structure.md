@@ -75,7 +75,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 35 edges to [[_COMMUNITY_Governance, Decisions & Backlog]]
-- 5 edges to [[_COMMUNITY_Backlog]]
+- 5 edges to [[_COMMUNITY_Alwayzz React Prototype]]
 - 1 edge to [[_COMMUNITY_Document Processor & Legal Retrieval Pipeline]]
 
 ## Top bridge nodes

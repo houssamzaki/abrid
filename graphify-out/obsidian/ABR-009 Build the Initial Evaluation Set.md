@@ -1,12 +1,12 @@
 ---
 source_file: "Backlog.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L246-L268"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # ABR-009: Build the Initial Evaluation Set
@@ -24,4 +24,4 @@ tags:
 - [[Frozen French Citizen Question Candidate Set]] - `references` [EXTRACTED]
 - [[SMS Refusal Boundary Checks & Draft 053.26 Current-Law Restriction]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

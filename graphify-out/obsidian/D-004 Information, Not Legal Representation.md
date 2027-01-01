@@ -1,12 +1,12 @@
 ---
 source_file: "Decisions.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L81-L91"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # D-004: Information, Not Legal Representation
@@ -17,4 +17,4 @@ tags:
 - [[ABRID Mission & Legal-Information Boundary]] - `implements` [INFERRED]
 - [[Moroccan Legal Information Product Obligations]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

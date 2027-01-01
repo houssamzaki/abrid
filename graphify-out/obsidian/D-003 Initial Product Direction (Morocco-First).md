@@ -1,12 +1,12 @@
 ---
 source_file: "Decisions.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L68-L80"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # D-003: Initial Product Direction (Morocco-First)
@@ -21,4 +21,4 @@ tags:
 - [[ABRID Decision Log (Decisions.md)]] - `references` [EXTRACTED]
 - [[D-008 First Audience, Domain and Answer Experience]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

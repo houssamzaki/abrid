@@ -1,12 +1,12 @@
 ---
 source_file: "03-Architecture/SMS-Vertical-Slice.md"
 type: "document"
-community: "Sms Vertical Slice"
+community: "Brand Font Export Script"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sms_Vertical_Slice
+  - community/Brand_Font_Export_Script
 ---
 
 # Advertising SMS vertical-slice specification
@@ -18,4 +18,4 @@ tags:
 - [[SMS-Vertical-Slice]] - `contains` [EXTRACTED]
 - [[Scope and source]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sms_Vertical_Slice
+#graphify/document #graphify/EXTRACTED #community/Brand_Font_Export_Script

@@ -1,12 +1,12 @@
 ---
 source_file: "08-Experiments/Retrieval/French-Citizen-Evaluation.md"
 type: "document"
-community: "French Citizen Evaluation"
+community: "Community 16"
 location: "L21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/French_Citizen_Evaluation
+  - community/Community_16
 ---
 
 # Reproduce retrieval from the repository root
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[French citizen question evaluation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/French_Citizen_Evaluation
+#graphify/document #graphify/EXTRACTED #community/Community_16

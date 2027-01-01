@@ -35,6 +35,7 @@ tags:
 - [[Legal-Document-Lifecycle]] - `references` [EXTRACTED]
 - [[Legal-Obligations-and-Source-Rights]] - `references` [EXTRACTED]
 - [[M0 Milestone Governance and Project Foundation]] - `references` [EXTRACTED]
+- [[Merge-Readiness]] - `references` [EXTRACTED]
 - [[Official-Source-Inventory]] - `references` [EXTRACTED]
 - [[Phase 0 Exit Criteria]] - `references` [EXTRACTED]
 - [[Phase-0-Architecture-Comparison]] - `references` [EXTRACTED]

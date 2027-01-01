@@ -1,12 +1,12 @@
 ---
 source_file: "02-Research/Privacy-Assessment.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L15-L24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # CLI and Upload Personal Data Flow
@@ -19,4 +19,4 @@ tags:
 - [[Production Architecture Selection Gates]] - `references` [EXTRACTED]
 - [[Proposed Retention and Data Rights Controls]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

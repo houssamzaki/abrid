@@ -24,6 +24,7 @@ tags:
 - [[Data-Protection Edition Verification]] - `references` [EXTRACTED]
 - [[Draft 053.26 & Parliamentary Proposals (272, 334) Amending Law 09-08]] - `references` [EXTRACTED]
 - [[French SMS Web Demo & Public Wording Regression Checks]] - `references` [EXTRACTED]
+- [[French-Citizen-Evaluation]] - `references` [EXTRACTED]
 - [[Grounded CLI Answer Workflow for Advertising SMS (answer.py)]] - `references` [EXTRACTED]
 - [[Multi-Domain Legal Edition & Repeal Verification Leads]] - `references` [EXTRACTED]
 - [[OCR Pipeline Assessment (287 Pages Across 5 PDFs)]] - `references` [EXTRACTED]

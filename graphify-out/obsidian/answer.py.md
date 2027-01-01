@@ -18,6 +18,7 @@ tags:
 - [[corpus.py]] - `imports_from` [EXTRACTED]
 - [[digest()]] - `imports` [EXTRACTED]
 - [[jsontext()]] - `imports` [EXTRACTED]
+- [[marketing_intent()]] - `contains` [EXTRACTED]
 - [[normalize()]] - `imports` [EXTRACTED]
 - [[pathlib]] - `imports_from` [EXTRACTED]
 - [[re]] - `imports` [EXTRACTED]

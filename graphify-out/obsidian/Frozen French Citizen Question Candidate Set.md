@@ -1,12 +1,12 @@
 ---
 source_file: "08-Experiments/Retrieval/French-Citizen-Evaluation.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L15-L20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # Frozen French Citizen Question Candidate Set
@@ -19,4 +19,4 @@ tags:
 - [[Source Freshness and Answer Quality Signals]] - `conceptually_related_to` [INFERRED]
 - [[evaluate()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

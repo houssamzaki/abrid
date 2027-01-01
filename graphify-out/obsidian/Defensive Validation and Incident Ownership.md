@@ -1,12 +1,12 @@
 ---
 source_file: "03-Architecture/Security-Threat-Model.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L29-L34"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # Defensive Validation and Incident Ownership
@@ -17,4 +17,4 @@ tags:
 - [[Production Architecture Selection Gates]] - `references` [EXTRACTED]
 - [[Untrusted Upload Evidence Boundary]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

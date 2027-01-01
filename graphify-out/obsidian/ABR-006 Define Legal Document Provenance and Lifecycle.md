@@ -1,12 +1,12 @@
 ---
 source_file: "Backlog.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L138-L157"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # ABR-006: Define Legal Document Provenance and Lifecycle
@@ -19,4 +19,4 @@ tags:
 - [[D-003 Initial Product Direction (Morocco-First)]] - `references` [EXTRACTED]
 - [[Provision-Level Legal Lifecycle Events]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

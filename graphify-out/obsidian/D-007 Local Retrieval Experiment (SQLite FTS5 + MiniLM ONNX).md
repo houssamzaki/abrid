@@ -1,12 +1,12 @@
 ---
 source_file: "Decisions.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L114-L129"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # D-007: Local Retrieval Experiment (SQLite FTS5 + MiniLM ONNX)
@@ -20,4 +20,4 @@ tags:
 - [[Production Architecture Selection Gates]] - `references` [EXTRACTED]
 - [[Retrieval Benchmarks, Reviewed Passages & SQLite Indexes (08-ExperimentsRetrieval)]] - `shares_data_with` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

@@ -1,12 +1,12 @@
 ---
 source_file: "03-Architecture/Deployment-and-Observability.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L13-L23"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # Environment and Index Promotion Gates
@@ -18,4 +18,4 @@ tags:
 - [[Source Freshness and Answer Quality Signals]] - `references` [EXTRACTED]
 - [[Verified Local SQLite Backup and Restore]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

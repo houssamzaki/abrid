@@ -1,12 +1,12 @@
 ---
 source_file: "Backlog.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L118-L137"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # ABR-005: Inventory Authoritative Moroccan Legal Sources
@@ -20,4 +20,4 @@ tags:
 - [[D-003 Initial Product Direction (Morocco-First)]] - `references` [EXTRACTED]
 - [[Fifteen Official Source Access Points]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

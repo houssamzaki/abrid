@@ -1,12 +1,12 @@
 ---
 source_file: "08-Experiments/Web/alwayzz/package.json"
 type: "code"
-community: "Alwayzz React Prototype"
+community: "Brand Identity SVG Generator"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Alwayzz_React_Prototype
+  - community/Brand_Identity_SVG_Generator
 ---
 
 # dependencies
@@ -17,4 +17,4 @@ tags:
 - [[react-dom@19.1.1]] - `contains` [EXTRACTED]
 - [[react@19.1.1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Alwayzz_React_Prototype
+#graphify/code #graphify/EXTRACTED #community/Brand_Identity_SVG_Generator

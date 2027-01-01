@@ -1,12 +1,12 @@
 ---
 source_file: "05-Documentation/Answer-UX.md"
 type: "document"
-community: "Answer Ux"
+community: "Community 15"
 location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Answer_Ux
+  - community/Community_15
 ---
 
 # Interaction and language
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Grounded answer user experience]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Answer_Ux
+#graphify/document #graphify/EXTRACTED #community/Community_15

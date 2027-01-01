@@ -15,5 +15,6 @@ tags:
 - [[ABRID Legal Corpus and Retrieval Guide]] - `references` [EXTRACTED]
 - [[Answer-UX]] - `references` [EXTRACTED]
 - [[Governance-and-Client-Loading]] - `references` [EXTRACTED]
+- [[Merge-Readiness]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Governance_Decisions__Backlog

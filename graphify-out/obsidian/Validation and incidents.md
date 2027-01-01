@@ -1,12 +1,12 @@
 ---
 source_file: "03-Architecture/Security-Threat-Model.md"
 type: "document"
-community: "Security Threat Model"
+community: "Community 14"
 location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Security_Threat_Model
+  - community/Community_14
 ---
 
 # Validation and incidents
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ABRID Phase 0 security threat model]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Security_Threat_Model
+#graphify/document #graphify/EXTRACTED #community/Community_14

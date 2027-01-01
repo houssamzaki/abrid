@@ -74,12 +74,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 25 edges to [[_COMMUNITY_Document Processor & Legal Retrieval Pipeline]]
-- 2 edges to [[_COMMUNITY_Backlog]]
+- 3 edges to [[_COMMUNITY_Alwayzz React Prototype]]
 - 1 edge to [[_COMMUNITY_Governance, Decisions & Backlog]]
-- 1 edge to [[_COMMUNITY_Corpus Docs, Brand & Web Experiments]]
 
 ## Top bridge nodes
-- [[Offline Legal API Question Boundary]] - degree 6, connects to 3 communities
+- [[Offline Legal API Question Boundary]] - degree 6, connects to 2 communities
 - [[rag_app.py]] - degree 38, connects to 1 community
 - [[test_rag.py]] - degree 13, connects to 1 community
 - [[ask()]] - degree 10, connects to 1 community

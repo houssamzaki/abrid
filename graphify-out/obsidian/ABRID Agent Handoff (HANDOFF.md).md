@@ -36,6 +36,7 @@ tags:
 - [[Legal-Document-Lifecycle]] - `references` [EXTRACTED]
 - [[Legal-Obligations-and-Source-Rights]] - `references` [EXTRACTED]
 - [[Mandatory Onboarding & Handoff Protocol]] - `references` [EXTRACTED]
+- [[Merge-Readiness]] - `references` [EXTRACTED]
 - [[Official-Source-Inventory]] - `references` [EXTRACTED]
 - [[Phase-0-Architecture-Comparison]] - `references` [EXTRACTED]
 - [[Privacy-Assessment]] - `references` [EXTRACTED]

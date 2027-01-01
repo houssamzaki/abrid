@@ -1,16 +1,18 @@
 ---
 type: community
-cohesion: 1.00
-members: 1
+members: 5
 ---
 
 # Brand Font Export Script
 
-**Cohesion:** 1.00 - tightly connected
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[abrid-font.ps1]] - code - 07-Resources/Brand/Scripts/abrid-font.ps1
+- [[Acceptance checks]] - document - 03-Architecture/SMS-Vertical-Slice.md
+- [[Advertising SMS vertical-slice specification]] - document - 03-Architecture/SMS-Vertical-Slice.md
+- [[Answer and citation contract]] - document - 03-Architecture/SMS-Vertical-Slice.md
+- [[Data flow]] - document - 03-Architecture/SMS-Vertical-Slice.md
+- [[Scope and source]] - document - 03-Architecture/SMS-Vertical-Slice.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +20,9 @@ members: 1
 TABLE source_file, type FROM #community/Brand_Font_Export_Script
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Governance, Decisions & Backlog]]
+
+## Top bridge nodes
+- [[Advertising SMS vertical-slice specification]] - degree 5, connects to 1 community

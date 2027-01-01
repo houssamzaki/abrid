@@ -1,12 +1,12 @@
 ---
 source_file: "07-Resources/Brand/Scripts/abrid-build.py"
 type: "code"
-community: "Brand Identity SVG Generator"
+community: "SMS Answer Grounding Tests"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brand_Identity_SVG_Generator
+  - community/SMS_Answer_Grounding_Tests
 ---
 
 # abrid-build.py
@@ -26,4 +26,4 @@ tags:
 - [[txt()_1]] - `contains` [EXTRACTED]
 - [[word()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brand_Identity_SVG_Generator
+#graphify/code #graphify/EXTRACTED #community/SMS_Answer_Grounding_Tests

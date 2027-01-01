@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Alwayzz React Prototype"
+community: "Brand Identity SVG Generator"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alwayzz_React_Prototype
+  - community/Brand_Identity_SVG_Generator
 ---
 
 # ref:stylesheet:08-Experiments/Web/alwayzz/src/styles.css
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[main.jsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype
+#graphify/concept #graphify/EXTRACTED #community/Brand_Identity_SVG_Generator

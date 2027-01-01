@@ -1,12 +1,12 @@
 ---
 source_file: "Backlog.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L292-L349"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # ABR-011 / ABR-012 / ABR-013: Answer UX, Deployment & Business Validation (P2)
@@ -22,4 +22,4 @@ tags:
 - [[Exploratory Citizen Needs Validation]] - `references` [EXTRACTED]
 - [[Grounded Answer Presentation and Accessibility]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

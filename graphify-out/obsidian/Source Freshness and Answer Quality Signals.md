@@ -1,12 +1,12 @@
 ---
 source_file: "03-Architecture/Deployment-and-Observability.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L24-L35"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # Source Freshness and Answer Quality Signals
@@ -15,4 +15,4 @@ tags:
 - [[Environment and Index Promotion Gates]] - `references` [EXTRACTED]
 - [[Frozen French Citizen Question Candidate Set]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

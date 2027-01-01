@@ -1,12 +1,12 @@
 ---
 source_file: "03-Architecture/Phase-0-Architecture-Comparison.md"
 type: "document"
-community: "Phase 0 Architecture Comparison"
+community: "Community 11"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Phase_0_Architecture_Comparison
+  - community/Community_11
 ---
 
 # Phase 0 requirements and architecture options
@@ -18,4 +18,4 @@ tags:
 - [[Phase-0-Architecture-Comparison]] - `contains` [EXTRACTED]
 - [[Requirements]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Phase_0_Architecture_Comparison
+#graphify/document #graphify/EXTRACTED #community/Community_11

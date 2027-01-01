@@ -20,6 +20,7 @@ tags:
 - [[Abrid Landing Page Nested Repo (houssamzakiAbrid-landing-page hero.html, legal.html, chat.html, abrid-loader.html)]] - `references` [EXTRACTED]
 - [[Alwayzz React 19  Vite  Tailwind Landing Concept (srcmain.jsx, Inter + Source Serif 4)]] - `references` [EXTRACTED]
 - [[Brand Showcase Static Page (River Bend + Parallel Study 07, styles.css, ForestIvory Colorways)]] - `references` [EXTRACTED]
+- [[Merge-Readiness]] - `references` [EXTRACTED]
 - [[Two-Element ABRID SVG Loader Prototype (abrid-loader.css, abrid-mark + 16 abrid-dot circles)]] - `references` [EXTRACTED]
 - [[Web UI Screenshots (5 PNGs chat-mobile, chat-motion, legal-qa-3203901440)]] - `references` [EXTRACTED]
 

@@ -19,5 +19,6 @@ tags:
 - [[ABRID Project Status (STATUS.md)]] - `references` [EXTRACTED]
 - [[Grounded Answer Presentation and Accessibility]] - `references` [EXTRACTED]
 - [[Grounded answer user experience]] - `contains` [EXTRACTED]
+- [[Merge-Readiness]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Governance_Decisions__Backlog

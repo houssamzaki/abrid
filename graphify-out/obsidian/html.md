@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Brand Identity SVG Generator"
+community: "SMS Answer Grounding Tests"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brand_Identity_SVG_Generator
+  - community/SMS_Answer_Grounding_Tests
 ---
 
 # html
@@ -14,4 +14,4 @@ tags:
 - [[abrid-build.py]] - `imports` [EXTRACTED]
 - [[txt()_1]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Brand_Identity_SVG_Generator
+#graphify/concept #graphify/EXTRACTED #community/SMS_Answer_Grounding_Tests

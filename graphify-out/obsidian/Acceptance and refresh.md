@@ -1,12 +1,12 @@
 ---
 source_file: "02-Research/Official-Source-Inventory.md"
 type: "document"
-community: "Official Source Inventory"
+community: "Community 19"
 location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Official_Source_Inventory
+  - community/Community_19
 ---
 
 # Acceptance and refresh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Official Moroccan source inventory]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Official_Source_Inventory
+#graphify/document #graphify/EXTRACTED #community/Community_19

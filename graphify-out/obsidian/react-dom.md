@@ -1,12 +1,12 @@
 ---
 source_file: "08-Experiments/Web/alwayzz/package.json"
 type: "concept"
-community: "Alwayzz React Prototype"
+community: "Brand Identity SVG Generator"
 location: "L14"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alwayzz_React_Prototype
+  - community/Brand_Identity_SVG_Generator
 ---
 
 # react-dom
@@ -16,4 +16,4 @@ tags:
 - [[package.json]] - `imports` [EXTRACTED]
 - [[react-dom@19.1.1]] - `declares` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype
+#graphify/concept #graphify/EXTRACTED #community/Brand_Identity_SVG_Generator

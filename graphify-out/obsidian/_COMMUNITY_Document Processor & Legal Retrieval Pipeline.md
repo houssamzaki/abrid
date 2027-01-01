@@ -1,32 +1,42 @@
 ---
 type: community
-members: 97
+members: 109
 ---
 
 # Document Processor & Legal Retrieval Pipeline
 
-**Members:** 97 nodes
+**Members:** 109 nodes
 
 ## Members
 - [[dot-redirect_request()]] - code - 04-Development/Document-Processor/acquire.py
 - [[dot-setUp()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-setUpClass()]] - code - 04-Development/Document-Processor/test_answer.py
+- [[dot-test_abstentions_and_exclusions_do_not_retrieve_or_cite()]] - code - 04-Development/Document-Processor/test_answer.py
 - [[dot-test_arabic_headings_and_fragment()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_bad_page_breaks_continuation()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_cosine_gate_ignores_vector_scale_and_filters_weak_keyword_hits()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_duplicate_files_broken_row_and_atomic_reports()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_duplicate_headings_need_review()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_extraction_boundaries_and_determinism()]] - code - 04-Development/Document-Processor/test_pipeline.py
+- [[dot-test_french_demo_refuses_uncovered_topics_in_french()]] - code - 04-Development/Document-Processor/test_answer.py
 - [[dot-test_hash_identity_count_and_signature()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_immutable_output()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_manifest_roundtrip_and_missing_schema()]] - code - 04-Development/Document-Processor/test_pipeline.py
+- [[dot-test_marketing_keywords_cannot_override_scope()]] - code - 04-Development/Document-Processor/test_answer.py
+- [[dot-test_misleading_premises_keep_rule_and_narrow_exception()]] - code - 04-Development/Document-Processor/test_answer.py
+- [[dot-test_missing_reviewed_article_abstains()]] - code - 04-Development/Document-Processor/test_answer.py
+- [[dot-test_multilingual_sms_boundaries()]] - code - 04-Development/Document-Processor/test_answer.py
 - [[dot-test_personal_case_lookups_abstain_without_touching_index()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_pinned_decree_columns_exclude_next_instrument()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_quality()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_repealed_and_unreviewed_never_enter_index()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_restore_missing_original_from_pinned_receipt()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_retrieval_filters_conflicting_editions_and_provenance()]] - code - 04-Development/Document-Processor/test_pipeline.py
+- [[dot-test_self_contained_marketing_intents_use_dated_evidence()]] - code - 04-Development/Document-Processor/test_answer.py
+- [[dot-test_supported_questions_require_citations_and_date()]] - code - 04-Development/Document-Processor/test_answer.py
+- [[dot-test_text_or_source_change_abstains()]] - code - 04-Development/Document-Processor/test_answer.py
 - [[dot-test_trust_boundaries()]] - code - 04-Development/Document-Processor/test_pipeline.py
+- [[AnswerTests]] - code - 04-Development/Document-Processor/test_answer.py
 - [[CorpusTests]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[Evaluate edition lookup and abstentions separately. One expected article per…]] - rationale - 04-Development/Document-Processor/evaluate.py
 - [[Extract immutable edition snapshots. Only individually reviewed passages enter…]] - rationale - 04-Development/Document-Processor/process.py
@@ -45,6 +55,7 @@ members: 97
 - [[abrid-lock.py]] - code - 07-Resources/Brand/Scripts/abrid-lock.py
 - [[acquire()]] - code - 04-Development/Document-Processor/acquire.py
 - [[acquire.py]] - code - 04-Development/Document-Processor/acquire.py
+- [[answer()]] - code - 04-Development/Document-Processor/answer.py
 - [[answer.py]] - code - 04-Development/Document-Processor/answer.py
 - [[argparse]] - concept
 - [[audit()]] - code - 04-Development/Document-Processor/verify.py
@@ -72,6 +83,7 @@ members: 97
 - [[jsonlines()]] - code - 04-Development/Document-Processor/process.py
 - [[jsontext()]] - code - 04-Development/Document-Processor/corpus.py
 - [[main()]] - code - 04-Development/Document-Processor/acquire.py
+- [[marketing_intent()]] - code - 04-Development/Document-Processor/answer.py
 - [[normalize()]] - code - 04-Development/Document-Processor/retrieve.py
 - [[ocr_sample.py]] - code - 04-Development/Document-Processor/ocr_sample.py
 - [[official()]] - code - 04-Development/Document-Processor/corpus.py
@@ -115,15 +127,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 25 edges to [[_COMMUNITY_Local RAG Server & Hybrid Mark Scripts]]
-- 12 edges to [[_COMMUNITY_SMS Answer Grounding Tests]]
-- 4 edges to [[_COMMUNITY_Brand Identity SVG Generator]]
-- 1 edge to [[_COMMUNITY_Backlog]]
+- 4 edges to [[_COMMUNITY_SMS Answer Grounding Tests]]
+- 3 edges to [[_COMMUNITY_Alwayzz React Prototype]]
 - 1 edge to [[_COMMUNITY_Roadmap, Legal Research & Vault Structure]]
-- 1 edge to [[_COMMUNITY_Deployment And Observability]]
+- 1 edge to [[_COMMUNITY_Brand PNG PowerShell Renderer]]
 
 ## Top bridge nodes
-- [[re]] - degree 14, connects to 3 communities
 - [[json]] - degree 22, connects to 2 communities
-- [[search()]] - degree 17, connects to 2 communities
 - [[pathlib]] - degree 16, connects to 2 communities
+- [[re]] - degree 15, connects to 2 communities
 - [[corpus.py]] - degree 30, connects to 1 community
+- [[retrieve.py]] - degree 28, connects to 1 community

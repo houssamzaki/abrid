@@ -1,12 +1,12 @@
 ---
 source_file: "02-Research/Business-Assumptions-Validation.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # Exploratory Citizen Needs Validation
@@ -18,4 +18,4 @@ tags:
 - [[Grounded Answer Presentation and Accessibility]] - `conceptually_related_to` [INFERRED]
 - [[Hypothetical Free Plus and Pro Pricing]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

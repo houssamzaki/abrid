@@ -1,12 +1,12 @@
 ---
 source_file: "03-Architecture/SMS-Vertical-Slice.md"
 type: "concept"
-community: "Backlog"
+community: "Alwayzz React Prototype"
 location: "L25-L30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Backlog
+  - community/Alwayzz_React_Prototype
 ---
 
 # Edition-Scoped SMS Citation and Abstention Contract
@@ -19,4 +19,4 @@ tags:
 - [[SMS-Vertical-Slice]] - `references` [EXTRACTED]
 - [[answer()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Backlog
+#graphify/concept #graphify/EXTRACTED #community/Alwayzz_React_Prototype

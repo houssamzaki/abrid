@@ -1,12 +1,12 @@
 ---
 source_file: "02-Research/Legal-Obligations-and-Source-Rights.md"
 type: "document"
-community: "Legal Obligations And Source Rights"
+community: "Community 18"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Legal_Obligations_And_Source_Rights
+  - community/Community_18
 ---
 
 # Phase 0 legal obligations and source-rights register
@@ -16,4 +16,4 @@ tags:
 - [[Product obligations]] - `contains` [EXTRACTED]
 - [[Publisher rights by catalogue entry]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Legal_Obligations_And_Source_Rights
+#graphify/document #graphify/EXTRACTED #community/Community_18

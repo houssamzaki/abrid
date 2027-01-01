@@ -1,12 +1,12 @@
 ---
 source_file: "05-Documentation/Governance-and-Client-Loading.md"
 type: "document"
-community: "Governance And Client Loading"
+community: "Community 21"
 location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Governance_And_Client_Loading
+  - community/Community_21
 ---
 
 # Governance baseline
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Phase 0 governance and client instruction audit]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Governance_And_Client_Loading
+#graphify/document #graphify/EXTRACTED #community/Community_21

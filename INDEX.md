@@ -16,6 +16,7 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 - [START-HERE.md](START-HERE.md) — One-screen daily entry point ("I want to...").
 - [INDEX.md](INDEX.md) — This master catalog of vault files and projects.
 - [AGENTS.md](AGENTS.md) — Canonical policy for all AI agents and subagents.
+- [CLAUDE.md](CLAUDE.md) — Native Claude Code import of the canonical project policy.
 - [STATUS.md](STATUS.md) — Current project snapshot, milestones, and verified checks.
 - [Decisions.md](Decisions.md) — Durable product, architecture, and research decisions (`D-001`–`D-009`).
 - [Conventions.md](Conventions.md) — Repository structure, naming, frontmatter, and Git rules.
@@ -44,6 +45,7 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 - [02-Research/Law-09-08-Reviews/](02-Research/README.md) — 11 rendered PDF page-review PNGs for Law 09-08 (Arabic pp. 8–10, 15, 32; French pp. 7–9, 13, 29) backing `reviewed-passages.json`.
 
 ## Architecture & Documentation (`03-Architecture/`, `05-Documentation/`, `06-Logs/`)
+- [Governance and client instruction audit](05-Documentation/Governance-and-Client-Loading.md) — Five-file baseline review, client versions, adapters and runtime checks.
 - [Phase 0 architecture comparison](03-Architecture/Phase-0-Architecture-Comparison.md) — Requirements, extraction and retrieval alternatives, cost and selection evidence.
 - [Security threat model](03-Architecture/Security-Threat-Model.md) — Ingestion, retrieval and demo boundaries and defensive validation.
 - [Legal document provenance and lifecycle](03-Architecture/Legal-Document-Lifecycle.md) — Instrument, publication, edition, lifecycle event, provision and review fields.

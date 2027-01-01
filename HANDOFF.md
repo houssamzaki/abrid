@@ -23,7 +23,9 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Current checkpoint
 
-- 2027-01-01 · ABR-010 [architecture comparison](03-Architecture/Phase-0-Architecture-Comparison.md), proposal D-009. Benchmarked 30 local warm lookups per mode with 28 indexed passages. Production candidates require representative measurements and maintainer review.
+- 2027-01-01 · ABR-001/002 [governance and client loading](05-Documentation/Governance-and-Client-Loading.md). Codex 0.180.0, Claude Code 2.1.353 and OpenCode 2.6.6 verified. The Claude adapter imports the canonical policy. Separate authenticated loading and adoption remain in review.
+
+- 2027-01-01 · ABR-010 [architecture comparison](03-Architecture/Phase-0-Architecture-Comparison.md), commit `27b5600`, proposal D-009. Benchmarked 30 local warm lookups per mode with 28 indexed passages. Production candidates require representative measurements and maintainer review.
 
 - 2027-01-01 · ABR-015 [legal obligations and source rights](02-Research/Legal-Obligations-and-Source-Rights.md), commit `86624a9`. Terms and evidence gaps recorded for all 12 baseline entries. Qualified Moroccan review and per-edition permission decisions are pending.
 
@@ -62,7 +64,7 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Resume here
 
-1. Audit [ABR-001 and ABR-002](Backlog.md#p0--foundation). Start with `Get-Command codex,claude,opencode -ErrorAction SilentlyContinue` and inspect existing project adapters before changing any client configuration.
+1. Specify and verify the [ABR-011 answer UX](Backlog.md#abr-011--define-answer-ux). Start with `git -C 08-Experiments/Web/landing-page status --short --branch` to distinguish the existing nested changes from the local French demo refinements.
 2. The qualified reviewer can use the [Article 10 review packet](02-Research/Article-10-Applicability.md#qualified-review-packet). Adding decree passages requires reviewed OCR transcriptions and replayable admission.
 
 ## Update before handoff

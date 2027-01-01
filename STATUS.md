@@ -44,6 +44,8 @@ The roadmap is a proposal, not proof of implementation.
 
 ## Confirmed achievements
 
+- 2027-01-01 · [Governance and client instruction audit](05-Documentation/Governance-and-Client-Loading.md) checked the five root files, verified three installed CLI versions and added the Claude adapter. Maintainer adoption and fresh-session verification remain open.
+
 - 2027-01-01 · [Architecture comparison](03-Architecture/Phase-0-Architecture-Comparison.md) records candidate pipelines and measured local keyword/hybrid timings. D-009 is proposed. Production selection remains open.
 
 - 2027-01-01 · [Legal obligations and rights register](02-Research/Legal-Obligations-and-Source-Rights.md) covers every baseline portal, Law 66.23, official-text rights and the planned paid-offer boundary. Qualified review and edition-level reuse clearance remain open.

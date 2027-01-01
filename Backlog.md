@@ -34,11 +34,12 @@ Every task needs an owner or must remain explicitly unclaimed.
 ## ABR-001 — Review and adopt governance baseline
 
 - Priority: P0
-- Status: in-progress
+- Status: in-review
 - Owner: Houssam Zaki
 - Phase: 0
 - Related decisions: [D-006](Decisions.md#d-006--agentsmd-is-the-canonical-agent-policy)
-- Related research: Pending
+- Related research: [Governance and instruction audit](05-Documentation/Governance-and-Client-Loading.md)
+- Review needed: Maintainer acceptance and landing of the approved five-file baseline on `main`.
 
 Deliverables:
 - AGENTS.md
@@ -57,12 +58,13 @@ Acceptance criteria:
 ## ABR-002 — Verify AI client instruction loading
 
 - Priority: P0
-- Status: not-started
+- Status: in-review
 - Owner: unclaimed
 - Phase: 0
 - Dependency: ABR-001
 - Related decisions: [D-006](Decisions.md#d-006--agentsmd-is-the-canonical-agent-policy)
-- Related research: Pending
+- Related research: [Client loading matrix](05-Documentation/Governance-and-Client-Loading.md#client-matrix--2027-01-01)
+- Review needed: Fresh authenticated-session and delegation checks for Codex CLI, Claude Code and OpenCode.
 
 Acceptance criteria:
 

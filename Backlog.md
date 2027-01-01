@@ -120,7 +120,8 @@ Acceptance criteria:
 - Owner: unclaimed
 - Phase: 0
 - Related decisions: [D-003](Decisions.md#d-003--initial-product-direction)
-- Related research: [Article 10 applicability matrix](02-Research/Article-10-Applicability.md)
+- Related research: [Official-source inventory](02-Research/Official-Source-Inventory.md), [Article 10 applicability matrix](02-Research/Article-10-Applicability.md)
+- Checkpoint: 15 access points and 47 pinned editions audited. Source-reuse permissions and provision-level conflicts remain open.
 
 Acceptance criteria:
 
@@ -140,7 +141,7 @@ Acceptance criteria:
 - Phase: 0
 - Dependency: ABR-005
 - Related decisions: [D-003](Decisions.md#d-003--initial-product-direction)
-- Related research: [Article 10 applicability matrix](02-Research/Article-10-Applicability.md#qualified-review-packet)
+- Related research: [Provenance and lifecycle specification](03-Architecture/Legal-Document-Lifecycle.md), [Article 10 review packet](02-Research/Article-10-Applicability.md#qualified-review-packet)
 - Checkpoint: [Five decree pages](02-Research/Data-Protection-Verification.md#french-decree-ocr) have checked order and crop bounds. The scan still needs verified transcription and OCR-to-index provenance before admission.
 
 Acceptance criteria:

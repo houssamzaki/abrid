@@ -18,6 +18,8 @@ ABRID began at `423ce6f` on `main`, aligned with the locally recorded `origin/ma
 
 Acquisition checks HTTPS on approved official hosts, HTTP 200, PDF signature, encryption, readability, page count, and SHA-256. A fresh checkout can restore an original when the publisher still returns the exact bytes pinned in its receipt. A changed file calls for a separate, reviewed edition. Public redistribution rights remain under ABR-015.
 
+The [Phase 0 inventory](../02-Research/Official-Source-Inventory.md) adds both chambers and ANRT as discovery sources. Snapshot `ad421433296c20c9` records the CNDP's historical commencement date for Law 09-08 and the reviewed decree page span. All candidate chunks were byte-identical to the prior snapshot, and both existing indexes passed the audit against the new registry.
+
 The registry has **42 unknown, 4 historical and 1 repealed** editions. Printed consolidation dates describe the edition. Lifecycle status requires its own evidence. The [edition notes](../07-Resources/Legal-Corpus/Source-Registry/edition-notes.json) track evidence by PDF hash. The [version search log](../07-Resources/Legal-Corpus/Source-Registry/version-searches.jsonl) covers 37 instrument groups and records leads for follow-up verification.
 
 - **Civil procedure.** Law 58.25 cites BO 7485, 23 February 2026. Article 643 provides for commencement six months after publication and specifies transition rules. Article 644 lists repeals, including Law 41.90. Check the transition against the procedural event before applying either edition to a case. [Adala civil legislation](https://adala.justice.gov.ma/fr/resources/19)
@@ -68,7 +70,7 @@ uv pip sync --python $python "$dev/requirements-lock.txt"
 & $python -B "$dev/acquire.py"
 & $python -B "$dev/prepare_assets.py"
 & $python -B "$dev/process.py" $batch
-$snapshot = "$corpus/Derived/quality-reports/b9414e4de6792098"
+$snapshot = "$corpus/Derived/quality-reports/ad421433296c20c9"
 $index = & $python -B "$dev/retrieve.py" build $snapshot
 if ($LASTEXITCODE -ne 0) { throw 'Index build failed' }
 & $python -B "$dev/retrieve.py" search $index 'Où un commerçant doit-il ouvrir un compte pour son activité ?' --language ar --status edition -k 3
@@ -92,7 +94,7 @@ Once the corpus snapshot exists, run from the project root:
 ```powershell
 $dev = '04-Development/Document-Processor'
 $python = "$dev/.venv/Scripts/python.exe"
-$snapshot = '07-Resources/Legal-Corpus/Derived/quality-reports/b9414e4de6792098'
+$snapshot = '07-Resources/Legal-Corpus/Derived/quality-reports/ad421433296c20c9'
 $index = & $python -B "$dev/retrieve.py" build $snapshot --keyword-only
 if ($LASTEXITCODE -ne 0) { throw 'Index build failed' }
 & $python -B "$dev/verify.py" $snapshot $index

@@ -202,18 +202,22 @@
  "4cd2410d32964ca250d67064447d61dd3ab2c2d8d06fc937ca18c7d477cf52ca": {
   "publication_date": "2009-02-23",
   "publication_reference": "BO 5711 (instrument publication in the cited edition/language)",
-  "edition_kind": "regulator reproduction of BO text"
+  "edition_kind": "regulator reproduction of BO text",
+  "effective_date": "2009-02-23",
+  "review_notes": "CNDP FAQ https://www.cndp.ma/faq/ gives historical commencement on 2009-02-23. Article 10 current applicability remains unverified."
  },
  "4b5e910545336cc9d66e0a4f9af648f1b10f1c9dfb97059e610751783d2ad7ed": {
   "publication_date": "2009-03-05",
   "publication_reference": "BO 5714 (instrument publication in the cited edition/language)",
-  "edition_kind": "regulator reproduction of BO text"
+  "edition_kind": "regulator reproduction of BO text",
+  "effective_date": "2009-02-23",
+  "review_notes": "CNDP FAQ https://www.cndp.ma/faq/ gives historical commencement on 2009-02-23, before the French gazette publication. Article 10 current applicability remains unverified."
  },
  "c3c85d0538234c2f308aa37577dfb709092f3afa6fd933e6603a497d12f690a0": {
   "publication_date": "2015-07-23",
   "publication_reference": "BO 6380, p. 6625 (instrument publication in the cited edition/language)"
  },
- "0a930a84d692c5b7e82a328970c52f10c52ee55ba75bb974918f0694a901365b": {"publication_reference":"BO 5744, p.1006","publication_date":"2009-06-18","edition_kind":"official gazette extract","review_notes":"Page 1 header visually verified. Two-column OCR interleaves articles."},
+ "0a930a84d692c5b7e82a328970c52f10c52ee55ba75bb974918f0694a901365b": {"publication_reference":"BO 5744, pp. 1006–1010","publication_date":"2009-06-18","edition_kind":"official gazette extract","review_notes":"Five pages visually checked on 2027-01-01. Pinned column crops exclude the following decree. OCR text and current applicability are unverified."},
  "eb3ad3c6993b9a1ada553fe6d01081d3a1351fa2e67e4b69dad2bca6da6a4410": {
   "edition_kind": "official consolidated edition",
   "edition_date": "2026-11-05",

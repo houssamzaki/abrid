@@ -36,11 +36,13 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 - [01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md) — Proposed Phases 0–8 and the [verified execution checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2027-01-01).
 
 ## Legal Research & Verification (`02-Research/`)
+- [Official-source inventory](02-Research/Official-Source-Inventory.md) — Authority, access, authenticity and freshness across 15 official entry points.
 - [Article 10 applicability](02-Research/Article-10-Applicability.md) — Source-graded statutory, regulator and sectoral review.
 - [02-Research/Data-Protection-Verification.md](02-Research/Data-Protection-Verification.md) — Law 09-08 & Decree 2-09-165 edition verification, SMS Article 10 review, bilingual review, abstention check, and decree OCR findings.
 - [02-Research/Law-09-08-Reviews/](02-Research/README.md) — 11 rendered PDF page-review PNGs for Law 09-08 (Arabic pp. 8–10, 15, 32; French pp. 7–9, 13, 29) backing `reviewed-passages.json`.
 
 ## Architecture & Documentation (`03-Architecture/`, `05-Documentation/`, `06-Logs/`)
+- [Legal document provenance and lifecycle](03-Architecture/Legal-Document-Lifecycle.md) — Instrument, publication, edition, lifecycle event, provision and review fields.
 - [Advertising SMS vertical-slice specification](03-Architecture/SMS-Vertical-Slice.md) — Sources, retrieval, citations, abstentions and acceptance checks.
 - [03-Architecture/README.md](03-Architecture/README.md) — Architecture docs home (open Phase 0 decisions tracked in `Decisions.md`).
 - [05-Documentation/Legal-Corpus.md](05-Documentation/Legal-Corpus.md) — End-to-end corpus ingestion, OCR, retrieval, audit (`verify.py`), and grounded SMS CLI reproduction guide.
@@ -62,12 +64,12 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 
 ## Authoritative Legal Corpus (`07-Resources/Legal-Corpus/`)
 - [Source Registry (`document-registry.csv`)](07-Resources/Legal-Corpus/Source-Registry/document-registry.csv) — Master metadata, SHA-256 hashes, dates, and legal statuses for all 47 official editions.
-- [Official Sources (`official-sources.csv`)](07-Resources/Legal-Corpus/Source-Registry/official-sources.csv) — Inventory of 12 Moroccan official publisher portals (SGG, Adala, CNDP, DGI, etc.).
+- [Official Sources (`official-sources.csv`)](07-Resources/Legal-Corpus/Source-Registry/official-sources.csv) — Inventory of 15 official access points, including both chambers and ANRT discovery sources.
 - [Edition Notes (`edition-notes.json`)](07-Resources/Legal-Corpus/Source-Registry/edition-notes.json) — Per-SHA-256 edition annotations, consolidation dates, and repeal/historical evidence.
 - [Download Targets](07-Resources/Legal-Corpus/Source-Registry/download-targets.json) & [Additional Targets](07-Resources/Legal-Corpus/Source-Registry/additional-targets.json) — Pinned URL definitions for the 47 Batch 01 PDFs.
 - [Version Searches (`version-searches.jsonl`)](07-Resources/Legal-Corpus/Source-Registry/version-searches.jsonl) — 37 instrument-group amendment/version search leads.
 - [Batch 01 (`Batch-01/README.md`)](07-Resources/Legal-Corpus/Batch-01/README.md) — 47 immutable official PDFs (35 AR, 12 FR; 5,355 pages; gitignored), 47 pinned SHA-256 JSON receipts (tracked), and 4 acquisition manifests (`manifest*.csv`).
-- **Derived artifacts (`Derived/`, gitignored)** — 48 extracted-text JSONLs, 2 extraction snapshots (`b9414e4de6792098` active; `1ab0d2f8be2576dd` historical), 9 OCR samples + `ara`/`fra.traineddata`, and pinned MiniLM ONNX model (`faf4aa42...`).
+- **Derived artifacts (`Derived/`, gitignored)** — Extracted page JSONLs, active extraction snapshot `ad421433296c20c9`, prior snapshots, quarantined OCR and pinned Tesseract data and MiniLM ONNX model.
 
 ## Brand & Visual Identity (`07-Resources/Brand/`)
 - [07-Resources/Brand/README.md](07-Resources/Brand/README.md) — Overview of logo studies, approved direction, mascot art, and generator scripts.

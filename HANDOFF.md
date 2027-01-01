@@ -23,6 +23,8 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Current checkpoint
 
+- 2027-01-01 · [ABR-009 routing follow-up](08-Experiments/Retrieval/French-Citizen-Evaluation.md#intent-routing-follow-up--2027-01-01). Both indexes returned 7/10 grounded answers, 10/10 correct refusals and 4/4 explicit freshness refusals. Prior-customer variants and independent evaluation remain open. Alwayzz `522d760` is catalogued and built locally. The two branches have a [merge-readiness checklist](05-Documentation/Merge-Readiness.md).
+
 - 2027-01-01 · ABR-012/013, commit `40c1e31`. [Deployment and cost](03-Architecture/Deployment-and-Observability.md) and [business validation](02-Research/Business-Assumptions-Validation.md) proposals. Both temporary SQLite backup copies passed corpus/index audit. Staging and citizen research remain in review.
 
 - 2027-01-01 · ABR-011 [French answer UX](05-Documentation/Answer-UX.md), ABRID commit `3718326`, nested branch `work/french-legal-ux` at `c991b2a`. Edge checks passed at 320, 390 and 1440 CSS px. The four demo tests passed. Manual accessibility and maintainer review remain open.

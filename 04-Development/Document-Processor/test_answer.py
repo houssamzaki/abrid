@@ -50,7 +50,6 @@ ABSTENTIONS = (
     ("Une boutique peut-elle m’envoyer des SMS commerciaux en France ?", "fr", "jurisdiction"),
     ("Faut-il mon accord pour recevoir des SMS de livraison ?", "fr", "unsupported"),
     ("Est-ce légal de m’envoyer de la pub par SMS et de revendre mes données ?", "fr", "unsupported"),
-    ("Une entreprise peut m’envoyer de la pub par SMS si je suis déjà client ?", "fr", "unsupported"),
     ("Est-ce que je peux porter plainte ?", "fr", "advice"),
 )
 
@@ -119,12 +118,10 @@ class AnswerTests(unittest.TestCase):
         # Synthetic regression cases, separate from independent citizen evaluation.
         questions = {
             "opt-out": (
-                "Comment arrêter les SMS publicitaires d’une entreprise ?",
                 "كيف أوقف الرسائل النصية الإعلانية؟",
                 "كيفاش نحبس مساجات الإشهار؟",
             ),
             "prior sale": (
-                "Un achat autorise toujours les SMS publicitaires, même sans accord ?",
                 "هل الشراء مرة واحدة يسمح تلقائيا بكل الرسائل الإعلانية؟",
                 "Chrit menhom marra, daba y9dro ysifto lia pub dima?",
             ),
@@ -151,6 +148,49 @@ class AnswerTests(unittest.TestCase):
                 for question in variants:
                     with self.subTest(topic=topic, question=question):
                         self.assertIn(sms.answer(None, question), refusals)
+            retrieve.assert_not_called()
+
+    def test_self_contained_marketing_intents_use_dated_evidence(self):
+        examples = (
+            ("Les textos de promotion exigent-ils de donner son accord au préalable ?", "consentement doit être exprimé"),
+            ("Can a gym use a member's cell number for advertising?", "free, specific and informed"),
+            ("Une entreprise peut m’envoyer de la pub par SMS si je suis déjà client ?", "obtenu les coordonnées légalement et directement"),
+            ("Un achat autorise toujours les SMS publicitaires, même sans accord ?", "exception limitée"),
+            ("Does a prior purchase count as permission for marketing texts?", "same seller"),
+            ("Comment arrêter les SMS publicitaires d’une entreprise ?", "vous opposer gratuitement"),
+            ("How do I unsubscribe from recurring advertising texts?", "object to direct marketing free of charge"),
+            ("Dans l’édition de 2009, quelle exception encadre les courriels publicitaires ?", "dans chaque courriel publicitaire"),
+            ("Quel article présente la prospection commerciale par SMS ?", "Consultez l’édition française"),
+            ("Quel passage de la loi 09.08 traite de la prospection électronique ?", "Consultez l’édition française"),
+            ("Un consentement au démarchage par texto doit-il être exprimé par le destinataire ?", "doit être exprimé"),
+            ("Le seul fait de remplir mon numéro pour un ticket constitue-t-il une acceptation de la pub par texto ?", "doit être exprimé"),
+            ("Quels canaux mentionne l’exception de l’article 10 après un achat, SMS ou courriel ?", "exception limitée"),
+            ("À quelles conditions une boulangerie peut-elle envoyer des offres par SMS à ses anciens clients ?", "même fournisseur"),
+            ("Does Article 10 distinguish marketing e-mail and SMS after a previous sale?", "exception for email"),
+        )
+        with readonly(self.index) as db, patch("answer.ARTICLE", self.chunk_id):
+            for question, opening in examples:
+                with self.subTest(question=question):
+                    reply = sms.answer(db, question)
+                    self.assertIn(opening, reply.split("\n\n")[0])
+                    self.assertIn(sms.LAW + "#page=9", reply)
+                    self.assertIn(sms.GUIDE + "#page=1", reply)
+                    self.assertIn(sms.GUIDE + "#page=2", reply)
+                    self.assertIn("2009", reply)
+
+    def test_marketing_keywords_cannot_override_scope(self):
+        with patch("answer.search") as retrieve:
+            for question, reason in (
+                ("Un SMS de confirmation d’un rendez-vous exige-t-il mon consentement pour faire de la publicité ?", "unsupported"),
+                ("Les mêmes conditions de désinscription valent-elles pour les SMS publicitaires et Telegram ?", "unsupported"),
+                ("Puis-je demander un dédommagement pour les SMS publicitaires d’une boutique ?", "unsupported"),
+                ("Suis-je protégé aujourd’hui si mon magasin me relance par SMS publicitaire ?", "current"),
+                ("Can I opt out of these marketing texts under the latest reform?", "current"),
+                ("Un fournisseur peut-il m’envoyer des offres sur mon numéro après une vente, par appel ou SMS ?", "unsupported"),
+                ("À qui appartient le numéro de l’ancien client ?", "unsupported"),
+            ):
+                with self.subTest(question=question):
+                    self.assertEqual(sms.answer(None, question, reply_language="fr"), sms.MESSAGES["fr"][reason])
             retrieve.assert_not_called()
 
     def test_missing_reviewed_article_abstains(self):

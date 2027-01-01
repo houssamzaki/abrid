@@ -89,6 +89,8 @@ The processor and builder print their output paths. The benchmark table above de
 
 [answer.py](../04-Development/Document-Processor/answer.py) accepts a general question in English or French about permission to use a phone number for advertising SMS. It reuses SQLite keyword retrieval with an intent check and requires the exact reviewed French Article 10 passage before it can return a prepared explanation. The answer links to the dated law edition and the CNDP brochure, identifies the limit of current applicability, and keeps the authority of each source visible. It runs locally with the existing dependencies and either index type. Calls, other channels, other legal domains and unsupported phrasings fall outside this slice. Arabic and Darija answer coverage needs evaluation and implementation.
 
+The later [intent routing follow-up](../08-Experiments/Retrieval/French-Citizen-Evaluation.md#intent-routing-follow-up--2027-01-01) adds general opposition, prior-sale and source-lookup routes within the reviewed evidence. Edition-scoped answers can explain Article 10's email language where it is relevant to the advertising question. Operator-specific actions and requests about current applicability still abstain.
+
 Once the corpus snapshot exists, run from the project root:
 
 ```powershell

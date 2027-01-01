@@ -255,6 +255,7 @@ Acceptance criteria:
 - [Synthetic regression checks](05-Documentation/Legal-Corpus.md#sms-boundary-checks) cover 15 refusal cases. Keep these out of the independent evaluation set.
 - [French demo checks](05-Documentation/Legal-Corpus.md#french-sms-demo) cover nine additional consent phrasings and four public refusal examples. Exclude these from future independent scoring.
 - [French candidate benchmark](08-Experiments/Retrieval/French-Citizen-Evaluation.md) ran 20 new, held-out questions. Keyword retrieved 9/10 expected passages at five, hybrid retrieved 8/10, and the CLI answered 0/10 expected grounded cases. Both CLI runs correctly abstained on all ten negatives. Independent collection and labelling remain open. Arabic and Darija answer evaluation is deferred for this demo.
+- [Intent routing follow-up](08-Experiments/Retrieval/French-Citizen-Evaluation.md#intent-routing-follow-up--2027-01-01) reached 7/10 grounded answers, 10/10 correct refusals and 4/4 explicit freshness refusals on both indexes. Obtain independently collected and labelled prior-customer and mixed-channel questions before extending coverage again.
 
 Acceptance criteria:
 

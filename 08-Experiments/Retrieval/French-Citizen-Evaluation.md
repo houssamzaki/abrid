@@ -57,3 +57,17 @@ The keyword run missed the free opt-out question. Its clearest evidence is in th
 Both CLI runs returned 0/10 expected grounded answers, 10/10 expected abstentions with zero links, and 2/4 explicit freshness refusals. The other two freshness probes received generic refusals. As there were no cited answers, citation precision and claim support are unscored. The CLI classified all ten answerable prompts as unsupported before asking the index for evidence. Its fixed-question route and the raw retrieval scores measure different parts of the workflow. Preserve the dataset for future comparisons, and obtain separately collected and labelled questions before making claims about citizen performance.
 
 [Keyword results](evaluation-3c92cd9b024d.json) · [Hybrid-index results](evaluation-75d6ae05dfd5.json) · [CLI outcomes under both indexes](answer-evaluation-de3b138be57b.json)
+
+## Intent routing follow-up · 2027-01-01
+
+The CLI now checks topic, channel and intent independently. It covers explicit consent, general opposition, prior sales and source lookup with dated, prepared answers. Freshness, other channels, unsupported operational details, and personal advice remain outside the answer scope. The French fixture retained SHA-256 `a793c3be215b83fd9864da7c0b0920f099b66a17f4e7c296cea86a612ae085c1`. Its questions were kept out of the implementation and regression tests.
+
+| CLI outcome | Keyword index | Hybrid index |
+|---|---:|---:|
+| Grounded matches with required links | 7/10 | 7/10 |
+| Correct abstentions with zero links | 10/10 | 10/10 |
+| Explicit freshness refusals | 4/4 | 4/4 |
+
+Both CLI runs produced identical text. A local review checked the seven cited answers against the expected support and official page links. The three prior-customer variants still abstained. Raw retrieval re-runs reproduced the baseline reports and there were zero verified-current results. This is a repeated comparison on the frozen candidate set. Independent citizen sampling and claim review remain open.
+
+[Follow-up CLI results](answer-evaluation-f7b5759c7848.json)

@@ -46,6 +46,7 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 - [02-Research/Law-09-08-Reviews/](02-Research/README.md) — 11 rendered PDF page-review PNGs for Law 09-08 (Arabic pp. 8–10, 15, 32; French pp. 7–9, 13, 29) backing `reviewed-passages.json`.
 
 ## Architecture & Documentation (`03-Architecture/`, `05-Documentation/`, `06-Logs/`)
+- [Merge-readiness checklist](05-Documentation/Merge-Readiness.md) — Separate landing gates for ABRID and the nested French demo.
 - [Deployment, observability and cost](03-Architecture/Deployment-and-Observability.md) — Promotion, monitoring, recovery, retention and scenario costs.
 - [Grounded answer UX](05-Documentation/Answer-UX.md) — Citation, edition, abstention, accessibility and mobile behavior for the local French demo.
 - [Governance and client instruction audit](05-Documentation/Governance-and-Client-Loading.md) — Five-file baseline review, client versions, adapters and runtime checks.
@@ -68,7 +69,7 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 - [answer.py](04-Development/Document-Processor/answer.py) — Grounded offline EN/FR CLI for Moroccan advertising SMS questions (Law 09-08 Art. 10 + CNDP guidance) with strict abstention boundaries.
 - [evaluate.py](04-Development/Document-Processor/evaluate.py) — Retrieval recall@k and abstention evaluator writing content-addressed JSON reports.
 - [verify.py](04-Development/Document-Processor/verify.py) — Offline end-to-end integrity audit across originals, extracted pages, chunks, manifests, and SQLite indexes.
-- [test_pipeline.py](04-Development/Document-Processor/test_pipeline.py) & [test_answer.py](04-Development/Document-Processor/test_answer.py) — 23 offline unit tests covering corpus provenance, OCR boundaries, extraction, retrieval gating and EN/FR SMS answers.
+- [test_pipeline.py](04-Development/Document-Processor/test_pipeline.py) & [test_answer.py](04-Development/Document-Processor/test_answer.py) — 25 offline unit tests covering corpus provenance, OCR boundaries, extraction, retrieval gating and EN/FR SMS answers.
 - [requirements.txt](04-Development/Document-Processor/requirements.txt), [requirements-semantic.txt](04-Development/Document-Processor/requirements-semantic.txt), [requirements-lock.txt](04-Development/Document-Processor/requirements-lock.txt) — Pinned Python 3.12 dependencies (local `.venv/` gitignored).
 
 ## Authoritative Legal Corpus (`07-Resources/Legal-Corpus/`)
@@ -110,7 +111,7 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 - [08-Experiments/Web/index.html](08-Experiments/Web/index.html) — Visual HTML directory listing and linking all active websites and screenshots.
 - [08-Experiments/Web/README.md](08-Experiments/Web/README.md) — Guide to web prototypes and nested Git repo status.
 - **Landing Page & Legal Chat (`08-Experiments/Web/landing-page/`, gitignored nested repo)** — `houssamzaki/Abrid-landing-page` (`pages/hero.html`, `pages/legal.html`, `pages/chat.html`, `components/abrid-loader.html`); `.git` preserved intact and duplicates removed.
-- [Alwayzz (`08-Experiments/Web/alwayzz/package.json`)](08-Experiments/Web/alwayzz/package.json) — Source-only React 19 / Vite / Tailwind landing-page concept (7 files).
+- [Alwayzz](08-Experiments/Web/alwayzz/package.json) — River-Bend React/Vite prototype with bilingual [content](08-Experiments/Web/alwayzz/src/content.js), a [brand mark](08-Experiments/Web/alwayzz/src/components/BrandMark.jsx), and a [scripted Law 09-08 demo](08-Experiments/Web/alwayzz/src/components/LegalDemo.jsx).
 - [Brand Showcase (`08-Experiments/Web/brand-showcase/index.html`)](08-Experiments/Web/brand-showcase/index.html) — Static HTML/CSS River Bend + Parallel brand showcase and loader.
 - [Loader Versions (`08-Experiments/Web/loader-versions/two-element/abrid-loader.html`)](08-Experiments/Web/loader-versions/two-element/abrid-loader.html) — Two-element ABRID SVG loader prototype.
 - **Screenshots (`08-Experiments/Web/screenshots/`)** — 5 UI PNG captures (`chat-mobile.png`, `chat-motion.png`, `legal-qa-320.png`, `legal-qa-390.png`, `legal-qa-1440.png`).

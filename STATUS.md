@@ -44,6 +44,8 @@ The roadmap is a proposal, not proof of implementation.
 
 ## Confirmed achievements
 
+- 2027-01-01 · [Intent routing follow-up](08-Experiments/Retrieval/French-Citizen-Evaluation.md#intent-routing-follow-up--2027-01-01) produced 7/10 grounded answers and 10/10 correct refusals on both indexes. Alwayzz at `522d760` passed the production build. [Merge-readiness checklist](05-Documentation/Merge-Readiness.md)
+
 - 2027-01-01 · [Deployment and observability](03-Architecture/Deployment-and-Observability.md) and [business validation](02-Research/Business-Assumptions-Validation.md) proposals documented. Both local SQLite backup copies passed audit. Pilot and paid-service evidence remain open.
 
 - 2027-01-01 · [French answer UX](05-Documentation/Answer-UX.md) verified in Edge at 320, 390 and 1440 CSS px. The page and script are checkpointed locally in the nested repo at `c991b2a`. The four demo tests passed.
@@ -76,7 +78,7 @@ The roadmap is a proposal, not proof of implementation.
 
 ### Verification · 2027-01-01
 
-The processor suite passed 23 tests and the local demo suite passed four after the registry update. Both audits passed and reported 47 PDFs, 5,355 pages, 11,361 candidate chunks and 28 indexed passages each. The audit CLI requires both positional arguments.
+The processor suite passed 25 tests and the local demo suite passed four. Both audits passed and reported 47 PDFs, 5,355 pages, 11,361 candidate chunks and 28 indexed passages each. The audit CLI requires both positional arguments.
 
 ```powershell
 $processor = '04-Development/Document-Processor'

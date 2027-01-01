@@ -4,7 +4,7 @@ type: documentation
 status: active
 phase: 1
 claimed_by: "unclaimed"
-updated: 2026-12-29
+updated: 2027-01-01
 tags: [abrid, legal-corpus, ocr, retrieval, evaluation]
 ---
 
@@ -103,6 +103,43 @@ if ($LASTEXITCODE -ne 0) { throw 'Index build failed' }
 Verified on 2026-12-29. Both keyword and hybrid audits accounted for 47 PDFs, 5,355 pages and 28 reviewed passages. The real CLI returned the expected result in 22/22 question cases from [test_answer.py](../04-Development/Document-Processor/test_answer.py). It gave cited answers to five supported questions and two questions with an overbroad premise, and abstained on eight unsupported questions, two personal-advice requests, one court-prediction request, two foreign-law requests and two explicit current-law requests. An older index without Article 10 abstained, and a missing index produced a CLI error. All 20 unit tests passed.
 
 The 28-passage hybrid index reproduced the previous top-five results using [evaluate.py](../04-Development/Document-Processor/evaluate.py) and the existing questions. It retrieved 8/8 articles with 3/3 expected abstentions on the [bilingual set](../08-Experiments/Retrieval/data-protection-bilingual-questions.jsonl), and 5/5 articles with 7/8 expected abstentions on the [fresh retrieval set](../08-Experiments/Retrieval/abstention-validation-questions.jsonl). The current CNDP mailing-address question still returns an unrelated passage in raw retrieval. The answer CLI abstains on it. Article 10 ranked first for the French SMS evidence query in edition scope and was absent from current-law scope. These are local regression checks on small sets.
+
+### SMS boundary checks
+
+On 2027-01-01 the unit suite above passed 21 tests. [The synthetic cases](../04-Development/Document-Processor/test_answer.py) require zero retrieval calls and a refusal for 15 out-of-scope prompts. Each topic has one French, one Arabic and one Darija example. Topics cover opting out, presumed permission after purchase, other channels, current law and individual advice. The check allows a generic refusal and does not measure fluency or correct refusal reasons.
+
+Read-only checks on both local indexes (`dce7b92658ab7dd4`, `989e821f5ea08e92`) returned no citations for all 15 prompts. Each index returned the expected wording and links to the reviewed Article 10 and CNDP guidance for all five existing supported controls. The answer path uses keyword search on both indexes.
+
+| Additional general permission probe | Observed on both indexes |
+|---|---|
+| Une entreprise peut-elle envoyer des SMS publicitaires sans mon accord ? | Cited answer |
+| هل يمكن لشركة إرسال رسائل نصية إعلانية دون موافقتي؟ | Abstained |
+| واش الشركة تقدر تصيفط ليا SMS ديال الإشهار بلا موافقتي؟ | Abstained |
+
+These are author-written examples. ABR-009 still needs independent citizen questions and language review.
+
+### French SMS demo
+
+On 2027-01-01, nine more phrasings of the same consent question received cited French answers. Matching the complete question first fixes the earlier English fallback for “boutique” with “SMS promotionnels”. The French web demo requests `--reply-language fr` for every response, including refusals. Each question stands alone.
+
+The unit command above passed 22 tests. Using `answer()` on each local index, 14 supported and two overbroad questions returned the dated article and both CNDP page links. All 21 exclusion cases returned their expected refusal and also passed with forced French output. The keyword index audit covered 47 PDFs, 5,355 pages and 28 reviewed passages.
+
+Reproduce the two response types with the variables from the command block above.
+
+```powershell
+& $python -B "$dev/answer.py" --reply-language fr -- $index "Une boutique peut-elle m'envoyer des SMS promotionnels sans mon accord ?"
+& $python -B "$dev/answer.py" --reply-language fr -- $index "Est-ce légal aujourd'hui ?"
+```
+
+Four public questions tested refusal behavior before and after the change. All four received refusals in both runs. One originally switched to English. All four now receive French replies through the web demo. The [test file](../04-Development/Document-Processor/test_answer.py) also includes two synthetic follow-ups. These examples are regression checks. Independent citizen testing is still open.
+
+| Moroccan public wording accessed 2027-01-01 | Use and verification |
+|---|---|
+| [TelQuel Impact, personal data Q&A](https://telquel.ma/sponsors/fuites-cameras-sms-chatgpt-vos-donnees-personnelles-en-10-questions-cles_2023214), partner content, 2026-12-16, question 6 | Two questions on the source and removal of phone details. Wording verified in the indexed article. |
+| [Yabiladi, public discussion on advertising SMS](https://www.yabiladi.com/forum/comment-lutter-contre-publicitaires-2-3086019.html), 2009-05-04 | Thread title about combating advertising SMS. Wording verified in the indexed title. |
+| [r/Morocco, operator advertising messages](https://www.reddit.com/r/Morocco/comments/f7g4xz), community post, 2020-02-21 | French adaptation of an English request to disable operator messages. Translation unverified. |
+
+These sources supply question wording only. The [legal review](../02-Research/Data-Protection-Verification.md#direct-marketing-by-sms--article-10) identifies the evidence for the answer.
 
 ## Next milestone
 

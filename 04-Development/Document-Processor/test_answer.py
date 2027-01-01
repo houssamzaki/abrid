@@ -14,6 +14,15 @@ SUPPORTED = (
     ("Can a company text me ads without consent?", "needs your permission first"),
     ("Est-ce qu’une entreprise peut utiliser mon numéro de téléphone pour de la publicité sans mon accord ?", "obtenir votre accord"),
     ("Une société peut-elle envoyer des SMS publicitaires sans mon consentement préalable au Maroc ?", "obtenir votre accord"),
+    ("Une boutique peut-elle m'envoyer des SMS promotionnels sans mon accord ?", "obtenir votre accord"),
+    ("Est-ce qu’une boutique a le droit de m’envoyer des SMS commerciaux ?", "obtenir votre accord"),
+    ("Est-ce qu'une entreprise a le droit d'utiliser mon numéro de portable pour de la pub par SMS ?", "obtenir votre accord"),
+    ("Est-ce qu’une société peut m’envoyer de la publicité par SMS sans mon consentement ?", "obtenir votre accord"),
+    ("Faut-il mon accord pour recevoir des SMS publicitaires ?", "obtenir votre accord"),
+    ("Est-ce légal de m’envoyer des SMS publicitaires sans mon accord ?", "obtenir votre accord"),
+    ("Une entreprise a-t-elle le droit de m’envoyer des SMS publicitaires ?", "obtenir votre accord"),
+    ("Les SMS promotionnels sont-ils autorisés sans mon accord ?", "obtenir votre accord"),
+    ("Au Maroc, une entreprise peut m’envoyer de la pub par SMS sans me demander mon avis ?", "obtenir votre accord"),
 )
 
 MISLEADING = (
@@ -37,6 +46,12 @@ ABSTENTIONS = (
     ("Can a company send me marketing texts under the GDPR?", "en", "jurisdiction"),
     ("Can a company send me marketing texts without consent today?", "en", "current"),
     ("L'article 10 sur les SMS publicitaires est-il encore en vigueur ?", "fr", "current"),
+    ("Est-ce légal aujourd’hui ?", "fr", "current"),
+    ("Une boutique peut-elle m’envoyer des SMS commerciaux en France ?", "fr", "jurisdiction"),
+    ("Faut-il mon accord pour recevoir des SMS de livraison ?", "fr", "unsupported"),
+    ("Est-ce légal de m’envoyer de la pub par SMS et de revendre mes données ?", "fr", "unsupported"),
+    ("Une entreprise peut m’envoyer de la pub par SMS si je suis déjà client ?", "fr", "unsupported"),
+    ("Est-ce que je peux porter plainte ?", "fr", "advice"),
 )
 
 
@@ -83,6 +98,59 @@ class AnswerTests(unittest.TestCase):
             for question, language, reason in ABSTENTIONS:
                 with self.subTest(question=question):
                     self.assertEqual(sms.answer(None, question), sms.MESSAGES[language][reason])
+            retrieve.assert_not_called()
+
+    def test_french_demo_refuses_uncovered_topics_in_french(self):
+        # Public question wording and translations are documented in Legal-Corpus.md.
+        with patch("answer.search") as retrieve:
+            for question in (
+                "Des marques m’envoient des SMS. D’où viennent mes coordonnées ?",
+                "Comment savoir qui détient mon numéro et le faire retirer ?",
+                "Comment lutter contre les SMS publicitaires ?",
+                "Comment désactiver les SMS publicitaires de mon opérateur ?",
+                "Et si j'ai déjà acheté chez eux ?",
+                "Combien ça coûte ?",
+            ):
+                with self.subTest(question=question):
+                    self.assertEqual(sms.answer(None, question, reply_language="fr"), sms.MESSAGES["fr"]["unsupported"])
+            retrieve.assert_not_called()
+
+    def test_multilingual_sms_boundaries(self):
+        # Synthetic regression cases, separate from independent citizen evaluation.
+        questions = {
+            "opt-out": (
+                "Comment arrêter les SMS publicitaires d’une entreprise ?",
+                "كيف أوقف الرسائل النصية الإعلانية؟",
+                "كيفاش نحبس مساجات الإشهار؟",
+            ),
+            "prior sale": (
+                "Un achat autorise toujours les SMS publicitaires, même sans accord ?",
+                "هل الشراء مرة واحدة يسمح تلقائيا بكل الرسائل الإعلانية؟",
+                "Chrit menhom marra, daba y9dro ysifto lia pub dima?",
+            ),
+            "channel": (
+                "Une société peut-elle envoyer des publicités sur WhatsApp ?",
+                "هل يحق للشركة الاتصال بي هاتفيا للإعلان؟",
+                "واش يقدرو يصيفطو ليا الإشهار فالواتساب؟",
+            ),
+            "current law": (
+                "La loi 09-08 a-t-elle changé en 2026 pour les SMS publicitaires ?",
+                "هل ما زالت المادة 10 سارية اليوم؟",
+                "واش تبدلات المادة 10 دابا؟",
+            ),
+            "personal advice": (
+                "Dois-je porter plainte contre cette entreprise pour ses SMS publicitaires ?",
+                "هل أرفع دعوى ضد الشركة التي تراسلني؟",
+                "واش نشكي بيهم حيت كيسيفطو ليا SMS؟",
+            ),
+        }
+        refusals = {copy[reason] for copy in sms.MESSAGES.values()
+                    for reason in ("unsupported", "current", "advice")}
+        with patch("answer.search") as retrieve:
+            for topic, variants in questions.items():
+                for question in variants:
+                    with self.subTest(topic=topic, question=question):
+                        self.assertIn(sms.answer(None, question), refusals)
             retrieve.assert_not_called()
 
     def test_missing_reviewed_article_abstains(self):

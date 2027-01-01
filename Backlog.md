@@ -4,7 +4,7 @@ type: backlog
 status: active
 phase: 0
 claimed_by: "ABRID maintainers"
-updated: 2026-12-29
+updated: 2027-01-01
 tags: [abrid, backlog, planning]
 ---
 
@@ -244,7 +244,9 @@ Acceptance criteria:
 - Dependencies: ABR-004, ABR-005, ABR-006
 - Related decisions: [D-003](Decisions.md#d-003--initial-product-direction), [D-005](Decisions.md#d-005--roadmap-technology-choices-remain-proposals)
 - Related research: [Answer and retrieval evaluation](05-Documentation/Legal-Corpus.md#grounded-cli-answer-for-advertising-sms)
-- Next check: Collect independent citizen questions in French, Arabic and Darija before changing the answer router. Cover scope, false premises, case-specific questions and source freshness.
+- [Synthetic regression checks](05-Documentation/Legal-Corpus.md#sms-boundary-checks) cover 15 refusal cases. Keep these out of the independent evaluation set.
+- [French demo checks](05-Documentation/Legal-Corpus.md#french-sms-demo) cover nine additional consent phrasings and four public refusal examples. Exclude these from future independent scoring.
+- Next check: Collect fresh French citizen questions with independent labels for consent, opt-out, earlier purchases, scope and source freshness. Arabic and Darija evaluation is deferred for this demo.
 
 Acceptance criteria:
 

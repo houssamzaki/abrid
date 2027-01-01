@@ -4,7 +4,7 @@ type: project-status
 status: active
 phase: 0
 claimed_by: "Houssam Zaki"
-updated: 2026-12-29
+updated: 2027-01-01
 tags: [abrid, status, project-management]
 ---
 
@@ -43,6 +43,9 @@ ABRID is a conversational Moroccan legal-information assistant for citizens. It 
 The roadmap is a proposal, not proof of implementation.
 
 ## Confirmed achievements
+
+- 2027-01-01 · [French SMS demo](05-Documentation/Legal-Corpus.md#french-sms-demo) passed 22 processor tests and 37 questions per local index. The French web client displays page-specific references and French refusals.
+- 2027-01-01 · [SMS boundary checks](05-Documentation/Legal-Corpus.md#sms-boundary-checks) passed for 15 synthetic prompts. General Arabic and Darija permission probes still received refusals.
 
 - [x] Project name selected.
 - [x] Initial folder structure created.
@@ -86,7 +89,7 @@ Objective: establish a reliable foundation before committing to expensive implem
 ## Immediate next steps
 
 1. Verify Article 10 applicability and watch draft 053.26 before considering current-law answers. [Research](02-Research/Data-Protection-Verification.md#direct-marketing-by-sms--article-10)
-2. Evaluate independently collected citizen questions in French, Arabic and Darija before expanding the [answer slice](Backlog.md#abr-008--specify-the-first-vertical-slice).
+2. Evaluate independently collected French citizen questions before expanding the [answer slice](Backlog.md#abr-008--specify-the-first-vertical-slice). Arabic and Darija are deferred for this demo.
 3. Track governance review and client instruction loading in the [foundation backlog](Backlog.md#p0--foundation).
 
 ## Open questions

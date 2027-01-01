@@ -23,6 +23,10 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Current checkpoint
 
+- 2027-01-01 · [French SMS demo](05-Documentation/Legal-Corpus.md#french-sms-demo). On `feat/french-sms-consent`, the unit command below passed 22 tests and both local indexes passed 37 questions each. The local web workspace at `Documents/ChatGPT/rag` uses `Abrid-FR.cmd` and `/legal.html`. Run `$env:PYTHONPATH = '.rag-deps'` then `python -B -m unittest -v test_rag` there. All four passed. Edge checks at 320, 390 and 1440 px covered submission, citations, editing and refusals. The web files live outside this repository.
+
+- 2027-01-01 · ABR-009 [SMS boundary checks](05-Documentation/Legal-Corpus.md#sms-boundary-checks). Ran `& './04-Development/Document-Processor/.venv/Scripts/python.exe' -B -m unittest discover -s 04-Development/Document-Processor -p 'test_*.py'` from the repository root. All 21 passed. Both local indexes passed 15 refusal checks and five supported controls. Collect independent questions next. Arabic and Darija answers remain unsupported. The [Ministry report](https://www.chambredesrepresentants.ma/system/files/documents/RapportBudgetJustice.pdf#page=82) records referral. Searches of SGG and the House of Representatives for 053.26 and 09-08 did not establish adoption or commencement. Keep the current-law restriction.
+
 - SMS answer implementation `7fd1a3e` on `feat/sms-grounded-answer`, based on `0065d1d` and the product-direction commit `163a6ab`. Use `git branch -a --contains 7fd1a3e` to confirm where the feature has landed.
 - The offline CLI answers general English and French questions about advertising SMS from the reviewed Law 09-08 Article 10 passage and cited CNDP guidance. It labels the 2009 source and applicability limit, abstains on uncovered requests, and declines case advice, court predictions and non-Moroccan law. Current-law status remains unknown. [Legal review](02-Research/Data-Protection-Verification.md#direct-marketing-by-sms--article-10)
 - Last checks on 2026-12-29 passed 20/20 unit tests and 22/22 CLI question cases, plus two missing-evidence/index checks. Both index audits covered 47 PDFs, 5,355 pages and 28 reviewed passages. Local keyword index `dce7b92658ab7dd4.sqlite` and hybrid index `989e821f5ea08e92.sqlite` are ignored artifacts. [Exact commands and retrieval results](05-Documentation/Legal-Corpus.md#grounded-cli-answer-for-advertising-sms)
@@ -43,7 +47,7 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 ## Resume here
 
 1. Resolve the Article 10 applicability gap. Check draft 053.26 against SGG and Parliament for adoption and commencement, and reconcile the statute, CNDP SMS guidance and consumer and telecom rules before opening current-law answers.
-2. Collect independent citizen questions in French, Arabic and Darija, including opt-out, channel and prior-customer variants, and evaluate abstention before expanding the answer workflow. The CLI currently uses fixed intent patterns and the two supported answer languages.
+2. Collect fresh, independently labelled French questions about consent, opt-out, channel and prior-customer variants. Keep the public regression examples out of scoring. Arabic and Darija are deferred for the demo.
 3. Continue the decree OCR page-boundary and applicability review before admitting decree passages.
 
 ## Update before handoff

@@ -12,6 +12,15 @@ ARTICLE = "caab8573a1f9b002a0746b4199ed98e9e3dea46b07aa42dde717a29bab7d348f"
 LAW = "https://www.cndp.ma/wp-content/uploads/2023/11/Loi-09-08-Fr.pdf"
 GUIDE = "https://www.cndp.ma/wp-content/uploads/2025/07/fiche_CNDP_Prospection_RT_fr.pdf"
 
+FR_SMS = r"sms (?:publicitaires|promotionnels|commerciaux)"
+FR_ADS = rf"(?:des {FR_SMS}|de la pub(?:licite)? par sms)"
+FR_CONSENT = r"(?:(?:mon|le|notre) )?(?:accord|consentement(?: prealable)?|autorisation)"
+FR_ACTION = (
+    rf"(?:m')?envoyer {FR_ADS}"
+    r"|utiliser mon numero (?:de telephone|de portable) (?:pour (?:du |le )?marketing"
+    r"|pour (?:de la )?publicite(?: par sms)?|pour (?:de la )?pub par sms|a des fins de prospection)"
+)
+
 # shortcut: closed patterns for one workflow, expand only against reviewed intent cases.
 SMS_QUESTION = {
     "en": re.compile(
@@ -23,21 +32,21 @@ SMS_QUESTION = {
         r"(?: without (?:my |your |prior )?(?:permission|consent))?(?: in morocco)?"
     ),
     "fr": re.compile(
-        r"(?:au maroc,? )?(?:(?:est-ce qu'une (?:entreprise|societe|boutique) peut"
-        r"|est-ce qu'une (?:entreprise|societe|boutique) a le droit d(?:e|')"
-        r"|une (?:entreprise|societe|boutique) peut-elle) ?(?:toujours )?"
-        r"(?:utiliser mon numero (?:de telephone|de portable) (?:pour (?:du |le )?marketing"
-        r"|pour (?:de la )?publicite(?: par sms)?|a des fins de prospection)"
-        r"|(?:m')?envoyer des sms (?:publicitaires|promotionnels|commerciaux))"
-        r"|(?:les sms publicitaires sont-ils|est-ce que les sms publicitaires sont) (?:autorises|legaux))"
-        r"(?: sans (?:mon |le |notre )?(?:accord|consentement(?: prealable)?|autorisation))?(?: au maroc)?"
+        r"(?:au maroc,? )?(?:"
+        r"(?:(?:(?:est-ce qu')?une (?:entreprise|societe|boutique) "
+        r"(?:peut(?:-elle)? |a(?:-t-elle)? le droit d(?:e |'))|est-ce legal d(?:e |'))"
+        rf"(?:toujours )?(?:{FR_ACTION})"
+        rf"|(?:les {FR_SMS} sont-ils|est-ce que les {FR_SMS} sont) (?:autorises|legaux))"
+        rf"(?: sans (?:{FR_CONSENT}|me demander mon avis))?"
+        rf"|faut-il {FR_CONSENT} pour (?:recevoir|envoyer) {FR_ADS}"
+        r")(?: au maroc)?"
     ),
 }
 
 BOUNDARIES = {
     "court": r"\b(?:will i win|chances of winning|what will the (?:judge|court)|vais-je gagner|chances de gagner|que decidera le juge)\b",
     "advice": r"\b(?:should i sue|can i sue|what should i do|my case|legal advice|dois-je (?:poursuivre|porter plainte)"
-              r"|puis-je poursuivre|que dois-je faire|dans mon cas|conseil juridique)\b",
+              r"|puis-je poursuivre|je peux porter plainte|que dois-je faire|dans mon cas|conseil juridique)\b",
     "jurisdiction": r"\b(?:gdpr|rgpd|(?:french|us|uk|european) law|loi (?:francaise|americaine|europeenne)"
                     r"|(?:in|en) (?:france|spain|espagne|algeria|algerie)|in the (?:us|uk|eu))\b",
     "current": r"\b(?:today|currently|current law|in force|as of|en vigueur|actuellement|aujourd'hui|a ce jour)\b",
@@ -62,7 +71,7 @@ MESSAGES = {
         "jurisdiction": "Cet outil couvre le droit marocain. Je n'ai pas de réponse pour cette autre juridiction.",
         "current": "Je n'ai pas vérifié quelles règles sont actuellement applicables à cette question.",
         "unsupported": "Je n'ai pas assez de sources vérifiées pour répondre. Ce prototype couvre la règle générale sur les SMS publicitaires au Maroc.",
-        "rule": "Si vous parlez de SMS publicitaires, la règle générale d'après les sources consultées est que l'entreprise doit d'abord obtenir votre accord.",
+        "rule": "D’après les sources consultées, une entreprise doit en règle générale obtenir votre accord avant de vous envoyer des SMS publicitaires.",
         "exception": "L'article 10 décrit une exception pour le courrier électronique. La CNDP l'évoque aussi pour des SMS sur des produits ou services similaires quand la même entreprise a obtenu votre numéro directement auprès de vous lors d'une vente ou d'une prestation. Vous devez pouvoir vous y opposer facilement.",
         "limit": "Cette information générale repose sur l'édition de 2009. Son applicabilité actuelle et les éventuelles règles sectorielles restent à vérifier.",
         "article": "Loi 09-08, article 10, édition française du 5 mars 2009, PDF p. 9–10",
@@ -71,15 +80,22 @@ MESSAGES = {
 }
 
 
-def answer(db, question):
+def answer(db, question, *, reply_language=None):
     query = " ".join(normalize(question).replace("’", "'").split()).rstrip("?.! ")
-    language = "fr" if re.search(r"\b(?:au maroc|sms publicitaires|entreprise|societe|puis-je|dois-je|mon numero|vais-je|en vigueur|en france|rgpd|loi|ou envoyer)\b", query) else "en"
+    matched = next((lang for lang, pattern in SMS_QUESTION.items() if pattern.fullmatch(query)), None)
+    language = reply_language or matched
+    if not language:
+        french = re.search(
+            r"\b(?:au maroc|sms publicitaires|entreprise|societe|boutique|puis-je|dois-je|mon numero|vais-je"
+            r"|en vigueur|en france|rgpd|loi|ou envoyer|faut-il|est-ce|aujourd'hui|je peux)\b", query
+        )
+        language = "fr" if french else "en"
     copy = MESSAGES[language]
     for reason, pattern in BOUNDARIES.items():
         if re.search(pattern, query):
             return copy[reason]
 
-    if not SMS_QUESTION[language].fullmatch(query):
+    if not matched:
         return copy["unsupported"]
 
     # The supported intent maps to a French retrieval query in the pinned edition.
@@ -95,7 +111,7 @@ def answer(db, question):
         guidance = copy["guidance"]
         return (
             f"{copy['rule']} {article} · [{guidance}, p. 1]({GUIDE}#page=1)\n\n"
-            f"{copy['exception']} {article} · [{guidance}, p. 1]({GUIDE}#page=1) · [p. 2]({GUIDE}#page=2)\n\n"
+            f"{copy['exception']} {article} · [{guidance}, p. 1]({GUIDE}#page=1) · [{guidance}, p. 2]({GUIDE}#page=2)\n\n"
             f"{copy['limit']}"
         )
     return copy["unsupported"]
@@ -103,11 +119,12 @@ def answer(db, question):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--reply-language", choices=MESSAGES)
     parser.add_argument("index", type=Path)
     parser.add_argument("question")
     args = parser.parse_args()
     try:
         with readonly(args.index) as db:
-            print(answer(db, args.question))
+            print(answer(db, args.question, reply_language=args.reply_language))
     except (OSError, sqlite3.Error, ValueError, KeyError, TypeError):
         parser.exit(2, "Unable to read the reviewed ABRID index.\n")

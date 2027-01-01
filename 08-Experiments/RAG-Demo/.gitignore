@@ -1,0 +1,6 @@
+.venv/
+.rag-deps/
+__pycache__/
+.env
+.env.*
+rug.sqlite3*

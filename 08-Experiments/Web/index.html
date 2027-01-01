@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ABRID — Web Prototypes Directory</title>
+  <style>
+    :root { --bg: #f4f2ec; --card: #ffffff; --ink: #111311; --forest: #193f36; --muted: #53645a; --line: #d6dcd5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 15px/1.55 system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--ink); }
+    main { max-width: 980px; margin: 0 auto; padding: 40px 24px 64px; }
+    h1 { margin: 0 0 8px; color: var(--forest); font-size: 30px; }
+    .lead { margin: 0 0 28px; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; }
+    .card h2 { margin: 0; font-size: 18px; color: var(--forest); }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .badge { display: inline-block; align-self: flex-start; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; padding: 3px 8px; border-radius: 999px; background: #eae8d4; color: var(--forest); }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 6px; }
+    a { color: var(--forest); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>ABRID — Web Prototypes</h1>
+    <p class="lead">Every website and UI prototype in <code>08-Experiments/Web/</code>. These are experimental frontends separate from the reviewed Moroccan legal CLI in <code>04-Development/Document-Processor/</code>.</p>
+
+    <section class="grid" aria-label="Websites">
+      <article class="card">
+        <span class="badge">Nested Git Repo</span>
+        <h2>Landing Page &amp; Chat UI</h2>
+        <p>Reorganized landing page, dark/light animated chat screen, and dot-to-River-Bend loader (<code>houssamzaki/Abrid-landing-page</code>).</p>
+        <div class="links">
+          <a href="landing-page/pages/hero.html">Open Hero</a>
+          <a href="landing-page/pages/chat.html">Open Chat</a>
+          <a href="landing-page/components/abrid-loader.html">Loader</a>
+          <a href="landing-page/README.md">README</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="badge">Connected to RAG-Demo</span>
+        <h2>Rug Home</h2>
+        <p>Flat editorial SaaS landing page with upload/ask RAG panel served by <code>08-Experiments/RAG-Demo/rag_app.py</code>.</p>
+        <div class="links">
+          <a href="rug-home/index.html">Open Home</a>
+          <a href="rug-home/hero.html">Hero</a>
+          <a href="rug-home/chat.html">Chat</a>
+          <a href="rug-home/README.md">README</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="badge">Static HTML/CSS</span>
+        <h2>Static Legal Info Site</h2>
+        <p>Six-page static legal-information brochure using the River Parallel v2 mark and ABRID mascot artwork.</p>
+        <div class="links">
+          <a href="static-site/index.html">Open Home</a>
+          <a href="static-site/about.html">About</a>
+          <a href="static-site/services.html">Services</a>
+          <a href="static-site/pricing.html">Pricing</a>
+          <a href="static-site/blog.html">Resources</a>
+          <a href="static-site/contact.html">Contact</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="badge">React + Vite Source</span>
+        <h2>Alwayzz Concept</h2>
+        <p>Source-only React 19 / Vite / Tailwind landing-page mockup with modal drawer (run <code>npm install &amp;&amp; npm run dev</code> in <code>alwayzz/</code>).</p>
+        <div class="links">
+          <a href="alwayzz/index.html">Source index.html</a>
+          <a href="alwayzz/package.json">package.json</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="badge">Brand Showcase</span>
+        <h2>HTML/CSS Brand Showcase</h2>
+        <p>Interactive static page demonstrating the River Bend + Parallel (Study 07) logo, colorways, symbol, and loader.</p>
+        <div class="links">
+          <a href="brand-showcase/index.html">Open Showcase</a>
+          <a href="brand-showcase/loader.html">Open Loader</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="badge">Animation Demo</span>
+        <h2>Loader Versions</h2>
+        <p>Side-by-side comparison of single-element and two-element ABRID SVG loader implementations.</p>
+        <div class="links">
+          <a href="loader-versions/index.html">Open Comparison</a>
+          <a href="loader-versions/single-element/abrid-loader.html">Single</a>
+          <a href="loader-versions/two-element/abrid-loader.html">Two-Element</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      Visual captures live in <a href="screenshots/rug-home.png">screenshots/</a> (10 PNGs) · See <a href="README.md">Web README</a> · <a href="../../START-HERE.md">START-HERE</a> · <a href="../../INDEX.md">INDEX</a>
+    </footer>
+  </main>
+</body>
+</html>

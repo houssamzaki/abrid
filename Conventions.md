@@ -4,7 +4,7 @@ type: conventions
 status: active
 phase: 0
 claimed_by: "ABRID maintainers"
-updated: 2026-12-22
+updated: 2027-01-01
 tags: [abrid, conventions, documentation, git]
 ---
 
@@ -14,11 +14,14 @@ tags: [abrid, conventions, documentation, git]
 
 ```text
 ABRID/
+├── START-HERE.md
+├── INDEX.md
 ├── AGENTS.md
 ├── STATUS.md
 ├── Decisions.md
 ├── Conventions.md
 ├── Backlog.md
+├── HANDOFF.md
 ├── 00-Overview/
 ├── 01-Roadmap/
 ├── 02-Research/
@@ -27,22 +30,30 @@ ABRID/
 ├── 05-Documentation/
 ├── 06-Logs/
 ├── 07-Resources/
-└── 08-Experiments/
+│   ├── Legal-Corpus/
+│   └── Brand/
+├── 08-Experiments/
+│   ├── Retrieval/
+│   ├── Web/
+│   └── RAG-Demo/
+└── 09-Archive/
 ```
 
-Create additional subfolders only when needed.
+Create additional subfolders only when needed. Keep at most two folder levels below a main folder where possible; do not flatten code, the legal corpus, or nested Git repositories.
 
 Folder responsibilities:
 
-- 00-Overview: identity, purpose, scope, and users.
+- 00-Overview: start pages, folder map, identity, purpose, and scope.
 - 01-Roadmap: roadmap, phases, and milestones.
-- 02-Research: source research and comparisons.
+- 02-Research: source research, verification evidence, and law page-review images.
 - 03-Architecture: technical design and architecture decisions.
-- 04-Development: implementation.
+- 04-Development: core ABRID implementation (`Document-Processor/`).
 - 05-Documentation: developer and user documentation.
-- 06-Logs: dated progress and operational logs.
-- 07-Resources: reusable references.
-- 08-Experiments: prototypes and controlled evaluations.
+- 06-Logs: dated progress, reorganization changelog, and operational logs.
+- 07-Resources: authoritative `Legal-Corpus/` and deduplicated `Brand/` identity assets.
+- 08-Experiments: `Retrieval/` evaluations, `Web/` UI prototypes, and standalone `RAG-Demo/`.
+- 09-Archive: historical drafts, governance backups, and verified Git bundles.
+- `_trash/` (gitignored): soft-deleted duplicates and retired workspace bloat.
 
 ## 2. Naming
 
@@ -64,7 +75,7 @@ type: research
 status: draft
 phase: 0
 claimed_by: "unclaimed"
-updated: 2026-12-22
+updated: 2027-01-01
 tags:
   - abrid
 ---

@@ -1,0 +1,30 @@
+.abrid-loader {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  font: 600 .875rem/1.2 system-ui, sans-serif;
+}
+.abrid-loader svg { width: 60px; height: 60px; fill: currentColor; overflow: visible; }
+.abrid-loader .abrid-dot { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .abrid-mark { animation: abrid-merge 4.5s ease-in-out infinite; }
+  .abrid-loader .abrid-dot {
+    animation: abrid-spread 4.5s ease-in-out infinite;
+  }
+  .abrid-loader .abrid-dot circle {
+    animation: abrid-wave 1.5s ease-in-out var(--delay) infinite;
+  }
+}
+@keyframes abrid-merge {
+  0%, 12%, 88%, 100% { opacity: 1; }
+  27%, 73% { opacity: 0; }
+}
+@keyframes abrid-spread {
+  0%, 12%, 88%, 100% { transform: translate(var(--x),var(--y)) scale(0); opacity: 0; }
+  21%, 79% { opacity: 1; }
+  32%, 68% { transform: translate(var(--gx),var(--gy)) scale(1); opacity: 1; }
+}
+@keyframes abrid-wave {
+  0%, 100% { transform: translateY(14.4px); }
+  50% { transform: translateY(-14.4px); }
+}

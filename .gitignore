@@ -1,5 +1,11 @@
 __pycache__/
 .venv/
+node_modules/
+dist/
+_trash/
 07-Resources/Legal-Corpus/Batch-*/originals/
 07-Resources/Legal-Corpus/Derived/
 08-Experiments/Retrieval/indexes/
+08-Experiments/Web/landing-page/
+08-Experiments/RAG-Demo/.rag-deps/
+08-Experiments/RAG-Demo/rug.sqlite3*

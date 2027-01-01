@@ -262,6 +262,7 @@ When a change affects project state:
 - Record durable decisions in Decisions.md.
 - Update stable conventions in Conventions.md.
 - Add unfinished work to Backlog.md.
+- Update navigation indexes (`INDEX.md`, `START-HERE.md` when daily entry points change, the owning folder's `README.md`, and `08-Experiments/Web/index.html` for web prototypes) whenever files or projects are added, moved, renamed, or removed.
 - Link backlog tasks to relevant decisions and research.
 - Split unrelated work into independently trackable tasks.
 - Preserve task IDs, completion dates, and evidence.

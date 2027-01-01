@@ -4,7 +4,7 @@ type: handoff
 status: active
 phase: 1
 claimed_by: "unclaimed"
-updated: 2026-12-29
+updated: 2027-01-01
 tags: [abrid, handoff]
 ---
 
@@ -31,11 +31,14 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 - The data-protection review established historical commencement evidence for Law 09-08 and ran column OCR on all five pages of the French decree. Its supplemental evaluation found 3/5 expected articles and abstained on 2/2 queries. All three data-protection editions remain `unknown` for current-law retrieval. [Review and exact commands](02-Research/Data-Protection-Verification.md)
 - In the prior 27-passage index, the cosine cutoff and case-reference rule improved hybrid abstention to 3/3 on the bilingual set and 7/8 on fresh questions. Both sets retained all expected articles at five. The remaining false return is a current CNDP mailing-address question. Current-law status verification remains open. [Retrieval abstention check](02-Research/Data-Protection-Verification.md#retrieval-abstention-check)
 - The local search demo was retired and its servers stopped. The roadmap records the confirmed first audience, workflow and legal domain. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2026-12-29)
-- The existing `_governance-backups/` directory is user work outside this change. Preserve it and stage by explicit path.
+- The historical governance drafts were moved from `_governance-backups/` to [09-Archive/Governance-Backups/](09-Archive/Governance-Backups/).
 
-## Website workspace prototype
+## Vault reorganization & prototypes
 
-A copy of the separate website and RAG experiments is in [Website-Workspace](08-Experiments/Website-Workspace/README.md). The connected home page is `outputs/abrid`; the changes made to its home page were reverted after the intended website was unclear. Its two offline Python tests passed after copying using the original workspace dependencies. The React concept built in the original workspace. These prototypes are not integrated with the reviewed legal-answer CLI. Browser profiles, dependencies, builds, local databases, environment files and nested Git metadata were excluded; the original remains in place.
+- Reorganized the workspace on branch `chore/reorg-workspace` (see [06-Logs/CHANGELOG_REORG.md](06-Logs/CHANGELOG_REORG.md) and [INDEX.md](INDEX.md)). Daily entry point is [START-HERE.md](START-HERE.md).
+- Web prototypes live under [08-Experiments/Web/](08-Experiments/Web/README.md) (visual index: [08-Experiments/Web/index.html](08-Experiments/Web/index.html)). The nested landing-page repository (`houssamzaki/Abrid-landing-page`) was moved whole with its `.git` to `08-Experiments/Web/landing-page/` (gitignored by the main repo) and backed up as a verified bundle in `09-Archive/Bundles/landing-page.bundle`.
+- The standalone Rug RAG prototype lives in [08-Experiments/RAG-Demo/](08-Experiments/RAG-Demo/README.md) serving `08-Experiments/Web/rug-home/` (not integrated with the Moroccan legal-answer CLI).
+- Brand identity studies, mascot artwork, and generator scripts were deduplicated into [07-Resources/Brand/](07-Resources/Brand/README.md), and the 11 Law 09-08 PDF page-review renders live in [02-Research/Law-09-08-Reviews/](02-Research/Law-09-08-Reviews/).
 
 ## Resume here
 

@@ -1,0 +1,6 @@
+# 02-Research
+
+Official legal source verification notes and visual page-review evidence.
+
+- [Data-Protection-Verification.md](Data-Protection-Verification.md) — Law 09-08 & Decree 2-09-165 edition verification, Article 10 SMS review, bilingual passage checks, and decree OCR results.
+- `Law-09-08-Reviews/` — 11 rendered PDF page-review PNGs for Law 09-08 (Arabic pp. 8–10, 15, 32; French pp. 7–9, 13, 29) backing [reviewed-passages.json](../08-Experiments/Retrieval/reviewed-passages.json).

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abrid Chat</title>
+  <link rel="stylesheet" href="chat.css">
+  <script src="chat.js" defer></script>
+</head>
+<body>
+  <div class="chat-backdrop" aria-hidden="true">
+    <canvas width="192" height="108"></canvas>
+  </div>
+  <header class="chat-nav">
+    <a class="brand" href="index.html" aria-label="Abrid home">
+      <img src="assets/abali-logo.svg" width="126" height="41" alt="">
+    </a>
+    <div class="nav-actions">
+      <button class="theme-toggle" type="button" aria-pressed="false">Light mode</button>
+      <button class="motion-toggle" type="button">Pause background</button>
+      <div class="app-menu">
+        <button class="app-trigger" type="button">Get App</button>
+        <div class="app-popover">
+          <strong>Get Abrid</strong>
+          <p>Scan to bring Abrid with you</p>
+          <div class="qr-row">
+            <div class="qr">
+              <span class="qr-art" aria-hidden="true">
+                <span class="finder finder-one"></span><span class="finder finder-two"></span><span class="finder finder-three"></span>
+                <span class="qr-mark">a</span>
+              </span>
+              <strong>App Store</strong>
+              <span>Scan to download</span>
+            </div>
+            <div class="qr">
+              <span class="qr-art" aria-hidden="true">
+                <span class="finder finder-one"></span><span class="finder finder-two"></span><span class="finder finder-three"></span>
+                <span class="qr-mark">a</span>
+              </span>
+              <strong>Google Play</strong>
+              <span>Scan to download</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="chat-home">
+    <h1>What can I help you with?</h1>
+    <form class="composer" id="chat-form">
+      <textarea id="prompt" rows="3" placeholder="Ask anything" aria-label="Message Abrid"></textarea>
+      <div class="composer-footer">
+        <button type="button" class="tool" aria-pressed="true"><span class="think-icon" aria-hidden="true"></span>DeepThink</button>
+        <button class="send" type="submit" aria-label="Send message"><span aria-hidden="true"></span></button>
+      </div>
+    </form>
+    <div class="suggestions">
+      <button type="button">Summarize a document</button>
+      <button type="button">Find something in my sources</button>
+    </div>
+    <section class="response" id="chat" aria-live="polite">
+      <p class="response-label">Conversation</p>
+      <div id="response-copy"></div>
+    </section>
+  </main>
+</body>
+</html>

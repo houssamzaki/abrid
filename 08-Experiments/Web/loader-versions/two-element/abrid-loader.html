@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ABRID loading indicator</title>
+  <link rel="stylesheet" href="abrid-loader.css">
+  <style>
+    body { margin: 0; background: #f4f2ec; color: #193f36; font-family: system-ui, sans-serif; }
+    main { max-width: 960px; margin: auto; padding: 48px 24px; }
+    h1 { font-size: clamp(1.5rem, 4vw, 2.5rem); letter-spacing: -.04em; }
+    .examples { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,230px),1fr)); gap: 16px; }
+    .panel { display: grid; place-items: center; min-height: 260px; border-radius: 16px; background: #eae8d4; }
+    .dark { background: #193f36; color: #eae8d4; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>ABRID loading indicator</h1>
+    <div class="examples">
+      <div class="panel">
+      <div class="abrid-loader" role="status">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <g class="abrid-mark"><path d="M17 94C18 68 32 57 55 50C76 44 86 38 87 23C88 13 104 14 104 25C103 50 87 62 63 69C43 75 34 81 33 97C32 108 16 106 17 94Z"/><circle cx="25" cy="24" r="9"/><path d="M42.020 93.446C43.878 84.828 48.565 82.205 65.442 77.142C85.806 71.203 103.224 60.640 109.718 41.197" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></g>
+          <g class="abrid-dot" style="--x:109px;--y:43px;--gx:61.9px;--gy:66.8px;--delay:-720ms"><circle r="5.64" opacity="0.94"/></g>
+          <g class="abrid-dot" style="--x:92px;--y:65px;--gx:39.6px;--gy:73.0px;--delay:-600ms"><circle r="5.76" opacity="0.96"/></g>
+          <g class="abrid-dot" style="--x:66px;--y:77px;--gx:17.4px;--gy:79.1px;--delay:-480ms"><circle r="5.88" opacity="0.98"/></g>
+          <g class="abrid-dot" style="--x:42px;--y:93px;--gx:-4.1px;--gy:86.0px;--delay:-360ms"><circle r="6" opacity="1"/></g>
+          <g class="abrid-dot" style="--x:96px;--y:24px;--gx:48.5px;--gy:56.1px;--delay:-600ms"><circle r="5.4" opacity="0.9"/></g>
+          <g class="abrid-dot" style="--x:83px;--y:48px;--gx:27.4px;--gy:62.2px;--delay:-480ms"><circle r="5.52" opacity="0.92"/></g>
+          <g class="abrid-dot" style="--x:59px;--y:59px;--gx:5.1px;--gy:68.4px;--delay:-360ms"><circle r="5.64" opacity="0.94"/></g>
+          <g class="abrid-dot" style="--x:25px;--y:95px;--gx:-16.4px;--gy:74.5px;--delay:-240ms"><circle r="5.76" opacity="0.96"/></g>
+          <g class="abrid-dot" style="--x:93px;--y:36px;--gx:35.7px;--gy:44.6px;--delay:-480ms"><circle r="5.16" opacity="0.86"/></g>
+          <g class="abrid-dot" style="--x:71px;--y:55px;--gx:14.3px;--gy:51.1px;--delay:-360ms"><circle r="5.28" opacity="0.88"/></g>
+          <g class="abrid-dot" style="--x:44px;--y:65px;--gx:-7.7px;--gy:57.6px;--delay:-240ms"><circle r="5.4" opacity="0.9"/></g>
+          <g class="abrid-dot" style="--x:28px;--y:82px;--gx:-29.7px;--gy:63.2px;--delay:-120ms"><circle r="5.52" opacity="0.92"/></g>
+          <g class="abrid-dot" style="--x:89px;--y:43px;--gx:23.5px;--gy:34.0px;--delay:-360ms"><circle r="4.92" opacity="0.82"/></g>
+          <g class="abrid-dot" style="--x:52px;--y:61px;--gx:2.0px;--gy:40.1px;--delay:-240ms"><circle r="5.04" opacity="0.84"/></g>
+          <g class="abrid-dot" style="--x:25px;--y:24px;--gx:-20.3px;--gy:46.9px;--delay:-120ms"><circle r="5.16" opacity="0.86"/></g>
+          <g class="abrid-dot" style="--x:34px;--y:73px;--gx:-41.8px;--gy:53.0px;--delay:0ms"><circle r="5.28" opacity="0.88"/></g>
+        </svg>
+        <span>Thinking</span>
+      </div>
+      </div>
+      <div class="panel dark">
+      <div class="abrid-loader" role="status">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <g class="abrid-mark"><path d="M17 94C18 68 32 57 55 50C76 44 86 38 87 23C88 13 104 14 104 25C103 50 87 62 63 69C43 75 34 81 33 97C32 108 16 106 17 94Z"/><circle cx="25" cy="24" r="9"/><path d="M42.020 93.446C43.878 84.828 48.565 82.205 65.442 77.142C85.806 71.203 103.224 60.640 109.718 41.197" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></g>
+          <g class="abrid-dot" style="--x:109px;--y:43px;--gx:61.9px;--gy:66.8px;--delay:-720ms"><circle r="5.64" opacity="0.94"/></g>
+          <g class="abrid-dot" style="--x:92px;--y:65px;--gx:39.6px;--gy:73.0px;--delay:-600ms"><circle r="5.76" opacity="0.96"/></g>
+          <g class="abrid-dot" style="--x:66px;--y:77px;--gx:17.4px;--gy:79.1px;--delay:-480ms"><circle r="5.88" opacity="0.98"/></g>
+          <g class="abrid-dot" style="--x:42px;--y:93px;--gx:-4.1px;--gy:86.0px;--delay:-360ms"><circle r="6" opacity="1"/></g>
+          <g class="abrid-dot" style="--x:96px;--y:24px;--gx:48.5px;--gy:56.1px;--delay:-600ms"><circle r="5.4" opacity="0.9"/></g>
+          <g class="abrid-dot" style="--x:83px;--y:48px;--gx:27.4px;--gy:62.2px;--delay:-480ms"><circle r="5.52" opacity="0.92"/></g>
+          <g class="abrid-dot" style="--x:59px;--y:59px;--gx:5.1px;--gy:68.4px;--delay:-360ms"><circle r="5.64" opacity="0.94"/></g>
+          <g class="abrid-dot" style="--x:25px;--y:95px;--gx:-16.4px;--gy:74.5px;--delay:-240ms"><circle r="5.76" opacity="0.96"/></g>
+          <g class="abrid-dot" style="--x:93px;--y:36px;--gx:35.7px;--gy:44.6px;--delay:-480ms"><circle r="5.16" opacity="0.86"/></g>
+          <g class="abrid-dot" style="--x:71px;--y:55px;--gx:14.3px;--gy:51.1px;--delay:-360ms"><circle r="5.28" opacity="0.88"/></g>
+          <g class="abrid-dot" style="--x:44px;--y:65px;--gx:-7.7px;--gy:57.6px;--delay:-240ms"><circle r="5.4" opacity="0.9"/></g>
+          <g class="abrid-dot" style="--x:28px;--y:82px;--gx:-29.7px;--gy:63.2px;--delay:-120ms"><circle r="5.52" opacity="0.92"/></g>
+          <g class="abrid-dot" style="--x:89px;--y:43px;--gx:23.5px;--gy:34.0px;--delay:-360ms"><circle r="4.92" opacity="0.82"/></g>
+          <g class="abrid-dot" style="--x:52px;--y:61px;--gx:2.0px;--gy:40.1px;--delay:-240ms"><circle r="5.04" opacity="0.84"/></g>
+          <g class="abrid-dot" style="--x:25px;--y:24px;--gx:-20.3px;--gy:46.9px;--delay:-120ms"><circle r="5.16" opacity="0.86"/></g>
+          <g class="abrid-dot" style="--x:34px;--y:73px;--gx:-41.8px;--gy:53.0px;--delay:0ms"><circle r="5.28" opacity="0.88"/></g>
+        </svg>
+        <span>Thinking</span>
+      </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

@@ -6,4 +6,5 @@ Official legal source verification notes and visual page-review evidence.
 - [Article-10-Applicability.md](Article-10-Applicability.md) — Source-graded SMS applicability matrix and qualified-review questions.
 - [Official-Source-Inventory.md](Official-Source-Inventory.md) — Authority, acquisition, freshness and reuse checkpoints across 15 entry points.
 - [Privacy-Assessment.md](Privacy-Assessment.md) — CLI and web data flow, minimization, retention and qualified-review questions.
+- [Legal-Obligations-and-Source-Rights.md](Legal-Obligations-and-Source-Rights.md) — Moroccan legal obligations and terms review for the 12 original catalogue entries.
 - `Law-09-08-Reviews/` — 11 rendered PDF page-review PNGs for Law 09-08 (Arabic pp. 8–10, 15, 32; French pp. 7–9, 13, 29) backing [reviewed-passages.json](../08-Experiments/Retrieval/reviewed-passages.json).

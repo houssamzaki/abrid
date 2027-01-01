@@ -198,12 +198,13 @@ Acceptance criteria:
 ## ABR-015 — Assess legal obligations and source rights
 
 - Priority: P0
-- Status: not-started
+- Status: in-review
 - Owner: unclaimed
 - Phase: 0
 - Dependency: ABR-005
 - Related decisions: [D-003](Decisions.md#d-003--initial-product-direction), [D-004](Decisions.md#d-004--information-not-legal-representation)
-- Related research: Pending
+- Related research: [Legal obligations and publisher rights register](02-Research/Legal-Obligations-and-Source-Rights.md)
+- Review needed: Counsel approval of legal-information positioning, commercial terms, official-text versus compilation rights, and source-by-source reuse clearance.
 
 Acceptance criteria:
 

@@ -23,7 +23,9 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Current checkpoint
 
-- 2027-01-01 · ABR-014 [threat model and local checks](03-Architecture/Security-Threat-Model.md#local-verification--2027-01-01). Removed provider routing from legal questions, moved legal question input to stdin and moved Gemini credentials to headers. Tests 23/23 and 4/4, plus both index audits and two live local CLI smoke cases.
+- 2027-01-01 · ABR-015 [legal obligations and source rights](02-Research/Legal-Obligations-and-Source-Rights.md). Terms and evidence gaps recorded for all 12 baseline entries. Qualified Moroccan review and per-edition permission decisions are pending.
+
+- 2027-01-01 · ABR-014 [threat model and local checks](03-Architecture/Security-Threat-Model.md#local-verification--2027-01-01), commit `a2408fb`. Removed provider routing from legal questions, moved legal question input to stdin and moved Gemini credentials to headers. Tests 23/23 and 4/4, plus both index audits and two live local CLI smoke cases.
 
 - 2027-01-01 · ABR-007 [privacy assessment](02-Research/Privacy-Assessment.md), commit `21d1670`. Baseline data flows and qualified-review questions recorded.
 
@@ -58,7 +60,7 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Resume here
 
-1. Complete the [ABR-015 source-rights and legal obligations register](Backlog.md#abr-015--assess-legal-obligations-and-source-rights). Start with `Import-Csv 07-Resources/Legal-Corpus/Source-Registry/official-sources.csv`.
+1. Compare architecture against [ABR-010](Backlog.md#abr-010--compare-architecture-options). Start with `Get-Content Decisions.md` and the [French benchmark](08-Experiments/Retrieval/French-Citizen-Evaluation.md).
 2. The qualified reviewer can use the [Article 10 review packet](02-Research/Article-10-Applicability.md#qualified-review-packet). Adding decree passages requires reviewed OCR transcriptions and replayable admission.
 
 ## Update before handoff

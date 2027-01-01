@@ -44,6 +44,8 @@ The roadmap is a proposal, not proof of implementation.
 
 ## Confirmed achievements
 
+- 2027-01-01 · [Legal obligations and rights register](02-Research/Legal-Obligations-and-Source-Rights.md) covers every baseline portal, Law 66.23, official-text rights and the planned paid-offer boundary. Qualified review and edition-level reuse clearance remain open.
+
 - 2027-01-01 · [Security threat model](03-Architecture/Security-Threat-Model.md) and defensive fixes. The legal endpoint uses only local retrieval even with provider keys. The processor suite passed 23 tests, the demo suite passed four and both corpus/index audits passed.
 - 2027-01-01 · [Privacy assessment](02-Research/Privacy-Assessment.md) documents the observed CLI and demo data flows, provider boundary and outstanding retention and rights decisions. ABR-007 is in review.
 - 2027-01-01 · [Source inventory](02-Research/Official-Source-Inventory.md) and [lifecycle specification](03-Architecture/Legal-Document-Lifecycle.md) now cover 15 access points and discrete legal events. Regenerated snapshot `ad421433296c20c9` with three metadata updates and byte-identical candidate chunks. Both indexes audited successfully against it.

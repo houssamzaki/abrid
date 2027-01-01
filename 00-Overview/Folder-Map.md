@@ -22,10 +22,10 @@ tags: [abrid, folder-map, conventions]
 | `04-Development/` | Core ABRID code (`Document-Processor/` + local `.venv/`). |
 | `05-Documentation/` | Workflow, setup, and reproduction guides (`Legal-Corpus.md`). |
 | `06-Logs/` | Operational logs and `CHANGELOG_REORG.md`. |
-| `07-Resources/` | Immutable `Legal-Corpus/` (47 official PDFs, registries, receipts, derived artifacts) and deduplicated `Brand/` assets. |
-| `08-Experiments/` | `Retrieval/` benchmarks & indexes, `Web/` UI prototypes (indexed in `Web/index.html`), and standalone `RAG-Demo/`. |
-| `09-Archive/` | Historical governance backups, archived prototype zips, and verified Git bundles. |
-| `_trash/` | Gitignored soft-deleted duplicates, vendor caches, and retired junk (reversible; never permanently deleted automatically). |
+| `07-Resources/` | Immutable `Legal-Corpus/` (47 official PDFs, registries, receipts, derived artifacts), deduplicated `Brand/` assets, and `Presentations/` slide decks. |
+| `08-Experiments/` | `Retrieval/` benchmarks & indexes, `Web/` UI prototypes (indexed in `Web/index.html`), and `RAG-Demo/` (French legal Q&A + document upload server). |
+| `09-Archive/` | Historical governance backups, archived prototype zips, retired workspace handoffs, and verified Git bundles. |
+| `graphify-out/` | Graphify knowledge graph (`graph.json`, `GRAPH_REPORT.md`, `graph.html`, and `obsidian/` vault) for fast AI-agent and Obsidian navigation. |
 
 ## Placement & Naming Rules
 

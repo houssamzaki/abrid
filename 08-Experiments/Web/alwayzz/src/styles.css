@@ -53,7 +53,13 @@ button { cursor: pointer; }
 
 .site {
   min-height: 100svh;
-  background: linear-gradient(90deg, rgba(114, 224, 255, 0.28) 0%, rgba(110, 178, 255, 0.2) 14%, #fff 34% 66%, rgba(110, 178, 255, 0.2) 86%, rgba(114, 224, 255, 0.28) 100%);
+  background:
+    radial-gradient(ellipse 24% 48% at 0% 0%, rgb(114 224 255 / 55%), transparent),
+    radial-gradient(ellipse 24% 48% at 100% 0%, rgb(114 224 255 / 55%), transparent),
+    radial-gradient(ellipse 25% 65% at 0% 50%, rgb(110 178 255 / 50%), transparent),
+    radial-gradient(ellipse 25% 65% at 100% 50%, rgb(110 178 255 / 50%), transparent),
+    #fff;
+  background-attachment: fixed;
 }
 
 .navbar {
@@ -106,44 +112,7 @@ button { cursor: pointer; }
   min-height: 850px;
   overflow: hidden;
   padding: 160px 36px;
-  background: #fff;
-}
-
-.hero::before {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  background-image: url('https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260626_041422_4a459e05-abce-4150-9fb7-4ededc423cd1.png&w=1280&q=85'), linear-gradient(90deg, rgba(114, 224, 255, 0.55) 0%, rgba(110, 178, 255, 0.5) 18%, rgba(255, 255, 255, 0) 42% 58%, rgba(110, 178, 255, 0.5) 82%, rgba(114, 224, 255, 0.55) 100%), linear-gradient(180deg, transparent 0%, transparent 48%, rgba(165, 168, 255, 0.35) 100%);
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  mask-image: linear-gradient(to bottom, #000 0%, #000 58%, rgba(0, 0, 0, 0.82) 72%, transparent 100%);
-  content: "";
-  animation: hero-glow-wave 0.6s ease-in-out infinite alternate;
-}
-
-@keyframes hero-glow-wave {
-  from { background-position: 46% 50%; }
-  to { background-position: 54% 50%; }
-}
-
-.hero::after,
-.hero-blur {
-  position: absolute;
-  inset: auto 0 0;
-  height: 260px;
-  pointer-events: none;
-}
-
-.hero::after {
-  background: linear-gradient(transparent 0%, rgb(255 255 255 / 6%) 55%, rgb(255 255 255 / 12%) 100%);
-  content: "";
-}
-
-.hero-blur {
-  backdrop-filter: blur(14px);
-  mask-image: linear-gradient(transparent, black);
+  background: transparent;
 }
 
 .hero-content {
@@ -264,14 +233,6 @@ html:has(.drawer[open]) { overflow: hidden; }
   .navbar { padding-inline: 20px; }
   .hero { min-height: 760px; padding: 120px 24px 96px; }
 
-  .hero::before {
-    top: 50%;
-    left: 50%;
-    width: 100vh;
-    height: 100vw;
-    transform: translate(-50%, -50%) rotate(90deg);
-  }
-
   .hero h1 { font-size: clamp(44px, 13vw, 52px); }
   .hero-actions { flex-direction: column; width: min(100%, 320px); }
   .hero-actions > * { width: 100%; }
@@ -320,5 +281,4 @@ html:has(.drawer[open]) { overflow: hidden; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .hero::before { animation: none; }
 }

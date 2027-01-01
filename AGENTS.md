@@ -306,3 +306,12 @@ Work is complete only when:
 - Remaining risks and limitations are reported.
 
 Generated code or a confident agent summary is not proof of completion.
+
+## 15. Graphify knowledge graph
+
+This repository maintains a Graphify knowledge graph in `graphify-out/` for fast, low-token agent navigation across ABRID code, docs, and architecture:
+
+- **Query before raw search:** When `graphify-out/graph.json` exists, consult [graphify-out/GRAPH_REPORT.md](graphify-out/GRAPH_REPORT.md) and run `graphify query "<question>"`, `graphify def <NAME>`, `graphify callers <NAME>`, `graphify callees <NAME>`, `graphify chain <FROM> <TO>`, or `graphify outline <FILE>` before grepping or reading many files.
+- **Obsidian visual map:** A Graphify Obsidian canvas export is maintained at [graphify-out/obsidian/graph.canvas](graphify-out/obsidian/graph.canvas) alongside the interactive HTML graph at [graphify-out/graph.html](graphify-out/graph.html).
+- **Keep current:** After structural code or documentation changes, refresh the graph via `graphify update` (or `/graphify . --update --obsidian`) from the ABRID repository root.
+- **Respect corpus boundaries:** `.graphifyignore` excludes `.venv/`, `.rag-deps/`, `node_modules/`, `07-Resources/Legal-Corpus/Batch-*/originals/`, `07-Resources/Legal-Corpus/Derived/`, binary images/videos, and `09-Archive/` so the graph stays focused on ABRID code, governance, research, and documentation.

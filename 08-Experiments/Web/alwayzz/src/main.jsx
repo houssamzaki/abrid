@@ -47,7 +47,6 @@ function App() {
 
       <main>
         <section className="hero" aria-labelledby="hero-title">
-          <div className="hero-blur" aria-hidden="true" />
           <div className="hero-content">
             <h1 id="hero-title">
               Your knowledge, ready to work.

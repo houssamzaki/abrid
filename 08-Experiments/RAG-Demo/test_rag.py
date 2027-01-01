@@ -15,6 +15,64 @@ import rag_app
 
 
 class RagTest(unittest.TestCase):
+    def test_legal_chat_uses_reviewed_local_index(self):
+        with (
+            tempfile.TemporaryDirectory() as directory,
+            patch.dict("os.environ", {"ABRID_REPO": directory}),
+            patch("rag_app.subprocess.run") as run,
+            TestClient(rag_app.app, base_url="http://localhost") as client,
+        ):
+            self.assertIn('href="legal.html"', client.get("/").text)
+            self.assertIn('lang="fr"', client.get("/legal.html").text)
+            self.assertEqual(client.get("/scripts/legal.js").status_code, 200)
+            question = "Une entreprise peut-elle envoyer des SMS publicitaires sans mon accord ?"
+            payload = {"question": question}
+            self.assertEqual(client.post("/api/legal/ask", json=payload).status_code, 503)
+            self.assertEqual(client.post("/api/legal/ask", json={"question": " "}).status_code, 422)
+            run.assert_not_called()
+            index = Path(directory) / "08-Experiments/Retrieval/indexes/dce7b92658ab7dd4.sqlite"
+            index.parent.mkdir(parents=True)
+            index.touch()
+            run.return_value.stdout = "D’après l’édition de 2009.\n"
+            response = client.post("/api/legal/ask", json=payload)
+            self.assertEqual(response.status_code, 200)
+            self.assertEqual(response.json(), {"answer": "D’après l’édition de 2009."})
+            self.assertEqual(run.call_args.args[0][-5:], ["--reply-language", "fr", "--", str(index.resolve()), question])
+            self.assertEqual(run.call_args.kwargs["timeout"], 10)
+
+    def test_gemini_flow(self):
+        request = httpx.Request("POST", "https://generativelanguage.googleapis.com")
+
+        def gemini(url, *, params, json, **kwargs):
+            self.assertIn(params, ({"key": "embedding-mock"}, {"key": "generation-mock"}))
+            if ":batchEmbedContents" in url:
+                return httpx.Response(200, request=request, json={
+                    "embeddings": [{"values": [1] + [0] * 1535} for _ in json["requests"]]
+                })
+            self.assertIn(":generateContent", url)
+            self.assertIn("five days", json["contents"][0]["parts"][0]["text"])
+            return httpx.Response(200, request=request, json={
+                "candidates": [{"content": {"parts": [{"text": "Five days [S1]."}]}}]
+            })
+
+        with (
+            tempfile.TemporaryDirectory() as directory,
+            patch.object(rag_app, "DB", Path(directory) / "test.sqlite3"),
+            patch.dict("os.environ", {
+                "GEMINI_EMBEDDING_API_KEY": "embedding-mock",
+                "GEMINI_GENERATION_API_KEY": "generation-mock",
+            }, clear=True),
+            patch("rag_app.httpx.post", side_effect=gemini),
+            TestClient(rag_app.app, base_url="http://localhost") as client,
+        ):
+            response = client.post("/api/sources", params={"filename": "loans.md"},
+                                   content=b"The recorder loan lasts five days.",
+                                   headers={"Content-Type": "application/octet-stream"})
+            self.assertEqual(response.status_code, 200, response.text)
+            response = client.post("/api/ask", json={"question": "How long can I borrow a recorder?"})
+            self.assertEqual(response.status_code, 200, response.text)
+            self.assertEqual(response.json()["answer"], "Five days [S1].")
+
     def test_local_flow(self):
         request = httpx.Request("POST", "https://example.test")
         answer = "The loan lasts five days [S1]."
@@ -48,10 +106,13 @@ class RagTest(unittest.TestCase):
             patch("rag_app.httpx.stream", side_effect=hive),
             TestClient(rag_app.app, base_url="http://localhost") as client,
         ):
-            page = client.get("/")
-            self.assertIn('id="rag-ask"', page.text)
-            self.assertEqual(client.get("/rag.js").status_code, 200)
-            self.assertEqual(client.get("/rag.css").status_code, 200)
+            self.assertIn('href="chat.html"', client.get("/").text)
+            page = client.get("/chat.html")
+            for form in ("rag-upload", "rag-ask"):
+                self.assertIn(f'id="{form}"', page.text)
+            for path in ("/hero.html", "/scripts/hero.js", "/scripts/chat.js", "/scripts/rag.js",
+                         "/styles/hero.css", "/styles/chat.css", "/assets/abali-logo.svg"):
+                self.assertEqual(client.get(path).status_code, 200, path)
             self.assertEqual(client.get("/rag_app.py").status_code, 404)
 
             def upload(name, contents):
@@ -64,6 +125,10 @@ class RagTest(unittest.TestCase):
                 return response.json()
 
             self.assertEqual(ask()["citations"], [])
+            with patch.dict("os.environ", {}, clear=True):
+                missing = upload("loans.md", b"Recorder loan")
+                self.assertEqual(missing.status_code, 503)
+                self.assertIn("OPENAI_API_KEY", missing.json()["detail"])
             self.assertEqual(upload("bad.pdf", b"broken").status_code, 422)
             self.assertEqual(upload("..\\bad.md", b"unsafe name").status_code, 422)
             self.assertEqual(upload("other.txt", b"The lab is painted green.").status_code, 200)

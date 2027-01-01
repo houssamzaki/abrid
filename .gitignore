@@ -9,3 +9,7 @@ _trash/
 08-Experiments/Web/landing-page/
 08-Experiments/RAG-Demo/.rag-deps/
 08-Experiments/RAG-Demo/rug.sqlite3*
+07-Resources/Presentations/deck-build/candidate.pptx
+07-Resources/Presentations/deck-build/edge-profile*/
+graphify-out/cache/
+graphify-out/.graphify_*

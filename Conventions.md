@@ -31,12 +31,14 @@ ABRID/
 ├── 06-Logs/
 ├── 07-Resources/
 │   ├── Legal-Corpus/
-│   └── Brand/
+│   ├── Brand/
+│   └── Presentations/
 ├── 08-Experiments/
 │   ├── Retrieval/
 │   ├── Web/
 │   └── RAG-Demo/
-└── 09-Archive/
+├── 09-Archive/
+└── graphify-out/
 ```
 
 Create additional subfolders only when needed. Keep at most two folder levels below a main folder where possible; do not flatten code, the legal corpus, or nested Git repositories.
@@ -50,10 +52,10 @@ Folder responsibilities:
 - 04-Development: core ABRID implementation (`Document-Processor/`).
 - 05-Documentation: developer and user documentation.
 - 06-Logs: dated progress, reorganization changelog, and operational logs.
-- 07-Resources: authoritative `Legal-Corpus/` and deduplicated `Brand/` identity assets.
-- 08-Experiments: `Retrieval/` evaluations, `Web/` UI prototypes, and standalone `RAG-Demo/`.
-- 09-Archive: historical drafts, governance backups, and verified Git bundles.
-- `_trash/` (gitignored): soft-deleted duplicates and retired workspace bloat.
+- 07-Resources: authoritative `Legal-Corpus/`, deduplicated `Brand/` identity assets, and `Presentations/` slide decks.
+- 08-Experiments: `Retrieval/` evaluations, `Web/` UI prototypes, and `RAG-Demo/` local web server.
+- 09-Archive: historical drafts, governance backups, retired workspace handoffs, and verified Git bundles.
+- `graphify-out/`: Graphify knowledge graph (`graph.json`, `GRAPH_REPORT.md`, `graph.html`, and `obsidian/` vault) for AI agents and visual exploration.
 
 ## 2. Naming
 

@@ -84,3 +84,26 @@ Records every action performed during Stage 2 of [REORG_PLAN.md](../REORG_PLAN.m
 - `AGENTS.md`: added rule to update navigation indexes when files/projects are added, moved, renamed, or removed.
 - `Conventions.md` & `HANDOFF.md`: updated repository structure and prototype references.
 - Created `START-HERE.md`, `INDEX.md`, `00-Overview/Folder-Map.md`, `08-Experiments/Web/index.html`, and short `README.md` files in every main folder.
+
+## 5. Consolidation, Deduplication & Graphify Integration (`2027-01-01`)
+Consolidated `Projects/rag-workspace` and `Projects/rag-graphify` into `Projects/Abrid` so `Abrid` is the single directory under `C:\Users\Houssam\SecondBrain\Projects\`, removed all duplicate files/folders, and built a fresh Graphify knowledge graph in `graphify-out/`.
+
+### Consolidated Unique Assets into `Abrid`
+- `rag-workspace/{rag_app.py,test_rag.py,Abrid-FR.cmd,README.md}` -> `08-Experiments/RAG-Demo/` (upgraded to Gemini/OpenAI/Hive + `/api/legal/ask`, fixed line 333 newline `SyntaxError`, pointed `WEB` to `08-Experiments/Web/landing-page` and `repo` to `Abrid`).
+- `rag-workspace/outputs/abrid/` -> merged `pages/legal.html`, `scripts/legal.js`, `components/abrid-loader.html`, updated `scripts/rag.js`, `README.md`, and merged `pages/hero.html`, `pages/chat.html`, `scripts/chat.js`, `styles/chat.css` into `08-Experiments/Web/landing-page/` (preserving both `#legal-notice`/`.legal-footer` from `ca1b07a` and French legal / RAG upload UI; no Git commit/reset/checkout/clean run inside `landing-page/`).
+- `rag-workspace/legal-qa-{320,390,1440}.png` -> `08-Experiments/Web/screenshots/`.
+- `rag-workspace/outputs/{ABRID-presentation,ABRID-simple}` + `abrid-deck-build/` (excluding duplicate `candidate.pptx` and Edge profiles) + `abrideck-private/capture.mjs` + 10 unique `abrid-deck-assets/` -> `07-Resources/Presentations/` (updated `.mjs` build scripts to reference canonical `07-Resources/Brand/` and `08-Experiments/Web/screenshots/` directly).
+- `rag-workspace/HANDOFF.md` -> `09-Archive/rag-workspace-HANDOFF.md`.
+- Created and verified complete `--all` Git bundles `09-Archive/Bundles/landing-page.bundle` (updated to `ca1b07a`) and `09-Archive/Bundles/rag-workspace-abrid-2027-01-01.bundle` (6 refs).
+
+### Duplicates & Retired Folders Deleted (Per User Authorization)
+- Deleted `Projects/rag-graphify/` (100% duplicate stale Graphify Obsidian export; replaced by `Abrid/graphify-out/obsidian/`).
+- Deleted `Projects/rag-workspace/` (all unique assets consolidated into `Abrid`; original backup remains at `C:\Users\Houssam\Documents\ChatGPT\rag`).
+- Deleted `Abrid/_trash/` (56,404 verified duplicate/junk files, ~1.72 GB).
+- Removed tracked duplicate `08-Experiments/Web/mascot/` (12 files, 100% identical to `07-Resources/Brand/Mascot/`).
+- Removed duplicate copies inside `08-Experiments/Web/landing-page/` (`mascot/`, `assets/mascot/`, `alwayzz/`, `brand-showcase/`, `loader-versions/`, `screenshots/`, `index.html`).
+
+### Graphify Architecture & Agent Access
+- Added `.graphifyignore` excluding `.venv/`, `.rag-deps/`, `node_modules/`, binary legal PDFs/derived artifacts, images, videos, and archives.
+- Built fresh Graphify knowledge graph in `graphify-out/` (`graph.json`, `GRAPH_REPORT.md`, `graph.html`, and `obsidian/` vault with `graph.canvas`).
+- Added Section 15 (`Graphify knowledge graph`) to `AGENTS.md` and updated `START-HERE.md`, `INDEX.md`, `Conventions.md`, `00-Overview/Folder-Map.md`, `08-Experiments/Web/index.html`, and folder `README.md`s.

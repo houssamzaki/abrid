@@ -2,7 +2,7 @@
 title: "ABRID Agent Handoff"
 type: handoff
 status: active
-phase: 1
+phase: 0
 claimed_by: "unclaimed"
 updated: 2027-01-01
 tags: [abrid, handoff]
@@ -23,7 +23,8 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Current checkpoint
 
-- 2027-01-01 · [French SMS demo](05-Documentation/Legal-Corpus.md#french-sms-demo). On `feat/french-sms-consent`, the unit command below passed 22 tests and both local indexes passed 37 questions each. The local web workspace at `Documents/ChatGPT/rag` uses `Abrid-FR.cmd` and `/legal.html`. Run `$env:PYTHONPATH = '.rag-deps'` then `python -B -m unittest -v test_rag` there. All four passed. Edge checks at 320, 390 and 1440 px covered submission, citations, editing and refusals. The web files live outside this repository.
+- 2027-01-01 · ABR-003 [roadmap reconciliation](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2027-01-01). From consolidated baseline `c4f83cb`, the processor suite passed 22 tests, the local RAG suite passed four, and both index audits passed. Each audit covered 47 PDFs, 5,355 pages and 28 reviewed passages. [Commands](STATUS.md#verification--2027-01-01)
+- [French SMS demo](05-Documentation/Legal-Corpus.md#french-sms-demo). Launch [Abrid-FR.cmd](08-Experiments/RAG-Demo/Abrid-FR.cmd) from the consolidated workspace. It serves [the French legal page](08-Experiments/Web/landing-page/pages/legal.html) from the nested landing-page repository at `/legal.html`. Historical Edge checks at 320, 390 and 1440 px covered submission, citations, editing and refusals. Historical CLI checks passed 37 questions on each index.
 
 - 2027-01-01 · ABR-009 [SMS boundary checks](05-Documentation/Legal-Corpus.md#sms-boundary-checks). Ran `& './04-Development/Document-Processor/.venv/Scripts/python.exe' -B -m unittest discover -s 04-Development/Document-Processor -p 'test_*.py'` from the repository root. All 21 passed. Both local indexes passed 15 refusal checks and five supported controls. Collect independent questions next. Arabic and Darija answers remain unsupported. The [Ministry report](https://www.chambredesrepresentants.ma/system/files/documents/RapportBudgetJustice.pdf#page=82) records referral. Searches of SGG and the House of Representatives for 053.26 and 09-08 did not establish adoption or commencement. Keep the current-law restriction.
 
@@ -34,14 +35,14 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 - Corpus baseline `67659c7` contains 47 pinned official PDF receipts, 5,355 pages and a processor with 13 passing tests. The original index had 17 reviewed passages. Originals, virtual environment, model weights, OCR output and databases are ignored by Git. [Reproduction guide](05-Documentation/Legal-Corpus.md)
 - The data-protection review established historical commencement evidence for Law 09-08 and ran column OCR on all five pages of the French decree. Its supplemental evaluation found 3/5 expected articles and abstained on 2/2 queries. All three data-protection editions remain `unknown` for current-law retrieval. [Review and exact commands](02-Research/Data-Protection-Verification.md)
 - In the prior 27-passage index, the cosine cutoff and case-reference rule improved hybrid abstention to 3/3 on the bilingual set and 7/8 on fresh questions. Both sets retained all expected articles at five. The remaining false return is a current CNDP mailing-address question. Current-law status verification remains open. [Retrieval abstention check](02-Research/Data-Protection-Verification.md#retrieval-abstention-check)
-- The local search demo was retired and its servers stopped. The roadmap records the confirmed first audience, workflow and legal domain. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2026-12-29)
+- The earlier local search demo was retired. The current prototype serves the French SMS workflow. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2027-01-01)
 - The historical governance drafts were moved from `_governance-backups/` to [09-Archive/Governance-Backups/](09-Archive/Governance-Backups/).
 
 ## Vault reorganization & prototypes
 
 - Reorganized the workspace on branch `chore/reorg-workspace` (see [06-Logs/CHANGELOG_REORG.md](06-Logs/CHANGELOG_REORG.md) and [INDEX.md](INDEX.md)). Daily entry point is [START-HERE.md](START-HERE.md).
 - Web prototypes live under [08-Experiments/Web/](08-Experiments/Web/README.md) (visual index: [08-Experiments/Web/index.html](08-Experiments/Web/index.html)). The nested landing-page repository (`houssamzaki/Abrid-landing-page`) was moved whole with its `.git` to `08-Experiments/Web/landing-page/` (gitignored by the main repo) and backed up as a verified bundle in `09-Archive/Bundles/landing-page.bundle`.
-- The standalone Rug RAG prototype lives in [08-Experiments/RAG-Demo/](08-Experiments/RAG-Demo/README.md) serving `08-Experiments/Web/rug-home/` (not integrated with the Moroccan legal-answer CLI).
+- [RAG-Demo](08-Experiments/RAG-Demo/README.md) serves the nested landing page. `/legal.html` uses the offline Moroccan legal-answer CLI. `/chat.html` uses the separate document-upload workflow.
 - Brand identity studies, mascot artwork, and generator scripts were deduplicated into [07-Resources/Brand/](07-Resources/Brand/README.md), and the 11 Law 09-08 PDF page-review renders live in [02-Research/Law-09-08-Reviews/](02-Research/Law-09-08-Reviews/).
 
 ## Resume here

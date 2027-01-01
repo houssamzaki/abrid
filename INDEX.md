@@ -33,7 +33,7 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 ## Overview & Roadmap (`00-Overview/`, `01-Roadmap/`)
 - [00-Overview/README.md](00-Overview/README.md) — Quick vault orientation and daily links.
 - [00-Overview/Folder-Map.md](00-Overview/Folder-Map.md) — Visual folder map, type-to-home table, and naming rules.
-- [01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md) — Full proposed product, architecture, evaluation, and delivery roadmap (Phases 0–8).
+- [01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md) — Proposed Phases 0–8 and the [verified execution checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2027-01-01).
 
 ## Legal Research & Verification (`02-Research/`)
 - [02-Research/Data-Protection-Verification.md](02-Research/Data-Protection-Verification.md) — Law 09-08 & Decree 2-09-165 edition verification, SMS Article 10 review, bilingual review, abstention check, and decree OCR findings.

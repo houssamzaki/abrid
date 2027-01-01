@@ -30,7 +30,7 @@ The corpus and experiment were audited on 2026-12-29. Batch 01 has 47 official P
 
 The follow-up verified historical data-protection dates against CNDP and SGG, ran two-column OCR on five decree pages, and evaluated seven supplemental questions. The unknown-status editions still require an amendment and applicability review. [Data-protection verification](02-Research/Data-Protection-Verification.md)
 
-The local search demo was retired. The roadmap is the active plan. The maintainer confirmed Moroccan citizens and personal data protection, starting with a question about using a phone number for marketing. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2026-12-29)
+The earlier local search demo was retired. The current loopback prototype serves the cited French SMS workflow. The maintainer confirmed Moroccan citizens and personal data protection, starting with a question about using a phone number for marketing. The roadmap reconciles evidence and open milestones for Phases 0–8 against D-001 through D-008. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2027-01-01)
 
 The prior 27-passage index used cosine-gated hybrid retrieval. It retrieved all expected articles at five on the bilingual and fresh validation sets. Correct abstentions improved to 3/3 and 7/8 respectively. The remaining false return asks for a current CNDP mailing address. The 15 remaining corpus and retrieval tests passed after the website was retired. [Retrieval abstention check](02-Research/Data-Protection-Verification.md#retrieval-abstention-check)
 
@@ -56,6 +56,24 @@ The roadmap is a proposal, not proof of implementation.
 - [x] Initial roadmap committed.
 - [x] Initial push completed successfully.
 - [x] Parent SecondBrain repository locally excludes Projects/Abrid.
+
+### Verification · 2027-01-01
+
+The processor suite passed 22 tests and the local demo suite passed four. Both audits passed and reported 47 PDFs, 5,355 pages, 11,361 candidate chunks and 28 indexed passages each. The audit CLI requires both positional arguments.
+
+```powershell
+$processor = '04-Development/Document-Processor'
+$processorPython = "$processor/.venv/Scripts/python.exe"
+$snapshot = '07-Resources/Legal-Corpus/Derived/quality-reports/b9414e4de6792098'
+$indexes = '08-Experiments/Retrieval/indexes'
+& $processorPython -B -m unittest discover -s $processor -p 'test_*.py' -v
+& $processorPython -B "$processor/verify.py" $snapshot "$indexes/dce7b92658ab7dd4.sqlite"
+& $processorPython -B "$processor/verify.py" $snapshot "$indexes/989e821f5ea08e92.sqlite"
+Push-Location 08-Experiments/RAG-Demo
+$env:PYTHONPATH = '.rag-deps'
+python -B -m unittest -v test_rag
+Pop-Location
+```
 
 ## Current milestone
 

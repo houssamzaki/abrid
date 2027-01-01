@@ -78,12 +78,13 @@ Do not assume every client automatically reads AGENTS.md.
 ## ABR-003 — Reconcile roadmap and project status
 
 - Priority: P0
-- Status: in-review
+- Status: done
 - Owner: unclaimed
 - Phase: 0
 - Dependency: ABR-001
 - Related decisions: [D-005](Decisions.md#d-005--roadmap-technology-choices-remain-proposals)
-- Related research: Pending
+- Related research: [Reconciled roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2027-01-01)
+- Completed: 2027-01-01. The execution review checked Phases 0–8 against [verified status](STATUS.md#verification--2027-01-01) and D-001 through D-008. Formal adoption of the governance baseline remains tracked in ABR-001.
 
 Acceptance criteria:
 
@@ -347,7 +348,7 @@ Acceptance criteria:
 
 Data-protection follow-up for ABR-005, ABR-006 and ABR-009 records historical dates, the French decree’s OCR boundary, and seven supplemental cases. Articles 19 and 67 passed full-page review and are indexed for edition lookup. Amendment and applicability review remains open. [Data-protection verification](02-Research/Data-Protection-Verification.md)
 
-The roadmap checkpoint records verified corpus and retrieval progress, the confirmed ABR-004 product decision, and the tested ABR-008 CLI slice. The local search website was retired. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2026-12-29)
+The roadmap checkpoint records verified corpus and retrieval progress, the confirmed ABR-004 product decision, and the tested ABR-008 CLI slice. The earlier local search website was retired. [Roadmap checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2027-01-01)
 
 # Backlog maintenance
 

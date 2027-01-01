@@ -4,7 +4,7 @@ type: roadmap
 status: proposed
 phase: 0
 claimed_by: Houssam Zaki
-updated: 2026-12-29
+updated: 2027-01-01
 tags:
   - abrid
   - rag
@@ -775,7 +775,7 @@ The following is a proposed sequence for a focused solo-founder build. Timing is
 **Goal:** Turn the concept into a buildable, testable project.
 
 Tasks:
-- [ ] Create the ABRID repository and project structure.
+- [x] Create the ABRID repository and project structure.
 - [ ] Write a concise product requirements document.
 - [ ] Define the V0 user and top five use cases.
 - [x] Confirm personal data protection and privacy as the first legal domain.
@@ -1240,17 +1240,23 @@ At the end of these sessions, the expected output is a tested retrieval prototyp
 
 ## 21. Immediate next actions
 
-### Execution checkpoint · 2026-12-29
+### Execution checkpoint · 2027-01-01
 
-| Roadmap phase | Verified evidence and open work |
-|---|---|
-| 0 · Product definition | The maintainer confirmed Moroccan citizens, short conversational replies and personal data protection as the first domain. [ABR-004](../Backlog.md#abr-004--define-first-target-user-and-workflow) |
-| 1 · Official sources | The source registry and reproducible acquisition pipeline cover 47 PDFs. The current review list has 28 article passages, including the French Article 10 of Law 09-08. Source reuse and provision-level applicability remain open. [Corpus inventory and provenance](../05-Documentation/Legal-Corpus.md) |
-| 2 · Retrieval | The local SQLite experiment measures article retrieval and abstention in Arabic, French, and Darija. On the fresh set, it finds 5/5 target articles and abstains on 7/8 unanswered questions. The 28-passage build reproduced those results. Production storage and ranking choices remain open. [Evaluation](../02-Research/Data-Protection-Verification.md#retrieval-abstention-check) |
-| 3 · Grounded answers | The local SMS workflow gives short English and French answers from the reviewed Article 10 and CNDP guidance, with claim citations, edition dates and abstention. Next verify applicability and validate more citizen questions before expanding. [CLI checks](../05-Documentation/Legal-Corpus.md#grounded-cli-answer-for-advertising-sms) |
-| 4 · Web application | The local search demo was retired. The web application remains the planned delivery phase after the grounded-answer engine. |
+[Project status](../STATUS.md) records Phase 0 as active. The phase tasks, architecture, release gates and session sequence above are planning proposals. Prototypes provide evidence toward later phases while their exit criteria remain open.
 
-The first workflow is a cited answer about using a phone number for marketing. The local answer prototype covers SMS. Broader privacy workflows and usability with Moroccan citizens still need validation. [Project status](../STATUS.md)
+| Roadmap phase | Verified local evidence | Remaining milestone |
+|---|---|---|
+| 0 · Foundation | Independent ABRID repo, initial governance files and maintainer-approved citizen workflow. | Governance adoption, client loading, source and lifecycle review, architecture comparison, benchmark and legal/privacy/security review. |
+| 1 · Sources and ingestion | Reproducible Batch 01 acquisition and page-level PDF extraction with review flags. Both index audits reconcile 47 PDFs, 5,355 pages, 11,361 candidate chunks and 28 reviewed passages. [Corpus guide](../05-Documentation/Legal-Corpus.md) | Source rights, provision-level applicability, quarantined OCR and broader HTML coverage. |
+| 2 · Retrieval | Local FTS5 plus pinned MiniLM hybrid search. A prior small fresh set achieved 5/5 article hits at five and 7/8 expected abstentions on the 28-passage build. [Evaluation](../02-Research/Data-Protection-Verification.md#retrieval-abstention-check) | Representative independent evaluation and production architecture choice. |
+| 3 · Grounded answers | Dated English and French SMS answers cite Article 10 and distinguish CNDP guidance. The current-law scope is closed. Processor baseline passed 22/22 tests. [CLI checks](../05-Documentation/Legal-Corpus.md#grounded-cli-answer-for-advertising-sms) | Applicability, independently labelled questions and broader answer coverage. |
+| 4 · Web and private alpha | Loopback French SMS demo. The release baseline passed four local server tests. [Demo instructions](../08-Experiments/RAG-Demo/README.md) | Alpha participants, accessibility evaluation, accounts, monitoring and support. |
+| 5 · Quality, safety and legal review | Local regression and provenance checks. | Release benchmark, legal and privacy review, and production security validation. |
+| 6 · Public beta and pricing | Pricing hypotheses documented above. | User research, repeat-use evidence, pricing tests and real operating costs. |
+| 7 · Production launch | Product remains local. | Deployment, payments, support, incident handling, backup and restore validation. |
+| 8 · Expansion | Candidate areas documented above. | Evidence and review for each expansion after the first workflow meets its gates. |
+
+[Decisions](../Decisions.md) governs the commitments currently in force. D-001 establishes repository independence, D-002 names ABRID, D-003 bounds it to Moroccan legal information, D-004 sets the legal-information boundary, D-005 leaves roadmap technologies open, D-006 makes AGENTS.md canonical, and D-008 sets the approved audience, first domain and workflow. D-007 records the implemented local SQLite experiment and leaves the production decision open. The PostgreSQL/Qdrant sequence, providers, hosting, billing and public launch remain proposals.
 
 ### Planned sequence
 

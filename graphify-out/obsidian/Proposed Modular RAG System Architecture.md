@@ -1,12 +1,12 @@
 ---
 source_file: "01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md"
 type: "concept"
-community: "Roadmap, Legal Research & Vault Structure"
+community: "Governance, Decisions & Backlog"
 location: "L137-L225"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Roadmap_Legal_Research__Vault_Structure
+  - community/Governance_Decisions__Backlog
 ---
 
 # Proposed Modular RAG System Architecture
@@ -16,4 +16,4 @@ tags:
 - [[ABRID Product & Engineering Roadmap]] - `references` [EXTRACTED]
 - [[Relational Data Model (18 Tables) & REST API v1 Outline]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Roadmap_Legal_Research__Vault_Structure
+#graphify/concept #graphify/EXTRACTED #community/Governance_Decisions__Backlog

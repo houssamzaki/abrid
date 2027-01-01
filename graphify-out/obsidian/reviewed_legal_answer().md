@@ -2,7 +2,7 @@
 source_file: "08-Experiments/RAG-Demo/rag_app.py"
 type: "code"
 community: "Local RAG Server & Hybrid Mark Scripts"
-location: "L264"
+location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # reviewed_legal_answer()
 
 ## Connections
+- [[Offline Legal API Question Boundary]] - `references` [EXTRACTED]
 - [[ask_legal()]] - `calls` [EXTRACTED]
 - [[os]] - `calls` [EXTRACTED]
 - [[rag_app.py]] - `contains` [EXTRACTED]

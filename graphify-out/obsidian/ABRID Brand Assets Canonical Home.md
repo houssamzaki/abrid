@@ -13,7 +13,10 @@ tags:
 
 ## Connections
 - [[07-Resources Hub (Legal-Corpus, Brand, Presentations)]] - `references` [EXTRACTED]
+- [[ABRID Agent Handoff (HANDOFF.md)]] - `references` [EXTRACTED]
 - [[ABRID Mascot Artwork (12 Unique PNGs + 1 Animation MP4)]] - `references` [EXTRACTED]
+- [[ABRID Master Vault Index (INDEX.md)]] - `references` [EXTRACTED]
+- [[ABRID Start Here Entry Point (START-HERE.md)]] - `references` [EXTRACTED]
 - [[Brand Generator Scripts (abrid-build.py, abrid-hybrid.py, abrid-hybrid-v2.py, abrid-lock.py, abrid-render.mjs) & Najma 212 Glyphs]] - `references` [EXTRACTED]
 - [[Identity Study 01-06 (Initial LogoWordmark Studies & OFL.txt)]] - `references` [EXTRACTED]
 - [[Presentations Deck-Build Pipeline (build.mjs, simple.mjs, finalize.mjs, capture.mjs)]] - `shares_data_with` [EXTRACTED]

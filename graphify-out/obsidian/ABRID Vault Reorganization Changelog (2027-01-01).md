@@ -13,6 +13,10 @@ tags:
 
 ## Connections
 - [[06-Logs Index]] - `references` [EXTRACTED]
+- [[ABRID Agent Handoff (HANDOFF.md)]] - `references` [EXTRACTED]
+- [[ABRID Master Vault Index (INDEX.md)]] - `references` [EXTRACTED]
+- [[ABRID Start Here Entry Point (START-HERE.md)]] - `references` [EXTRACTED]
+- [[ABRID Vault Reorganization Plan (REORG_PLAN.md)]] - `references` [EXTRACTED]
 - [[Authorized Duplicate & Retired Folder Deletion]] - `references` [EXTRACTED]
 - [[Graphify Knowledge Graph Integration & Agent Access]] - `references` [EXTRACTED]
 - [[Pre-Reorg Safety Verification & Git Bundle Backups]] - `references` [EXTRACTED]

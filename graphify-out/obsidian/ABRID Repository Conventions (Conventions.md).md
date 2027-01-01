@@ -13,9 +13,11 @@ tags:
 
 ## Connections
 - [[ABRID Master Vault Index (INDEX.md)]] - `references` [EXTRACTED]
+- [[ABRID Start Here Entry Point (START-HERE.md)]] - `references` [EXTRACTED]
 - [[Canonical Repository Folder Structure (00-Overview to 09-Archive + graphify-out)]] - `references` [EXTRACTED]
 - [[Engineering, Privacy, Security & Git Conventions]] - `references` [EXTRACTED]
 - [[Governance File Roles, Backlog Task IDs & Link Maintenance]] - `references` [EXTRACTED]
+- [[Governance-and-Client-Loading]] - `references` [EXTRACTED]
 - [[Instruction Priority Hierarchy]] - `references` [EXTRACTED]
 - [[Naming & YAML Frontmatter Schema]] - `references` [EXTRACTED]
 - [[Research Provenance & Architecture Document Templates]] - `references` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # abrid-lock-render.ps1
 
 ## Connections
-- [[brushFor()_1]] - `contains` [EXTRACTED]
-- [[drawNode()_1]] - `contains` [EXTRACTED]
+- [[brushFor()]] - `contains` [EXTRACTED]
+- [[drawNode()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Brand_Lockup_PowerShell_Renderer

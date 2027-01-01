@@ -1,12 +1,10 @@
 ---
 type: community
-cohesion: 0.39
 members: 9
 ---
 
 # SMS Answer Grounding Tests
 
-**Cohesion:** 0.39 - loosely connected
 **Members:** 9 nodes
 
 ## Members
@@ -29,9 +27,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY_Document Processor & Legal Retrieval Pipeline]]
+- 2 edges to [[_COMMUNITY_Backlog]]
 
 ## Top bridge nodes
-- [[answer()]] - degree 13, connects to 1 community
+- [[answer()]] - degree 15, connects to 2 communities
 - [[AnswerTests]] - degree 9, connects to 1 community
 - [[dot-test_missing_reviewed_article_abstains()]] - degree 4, connects to 1 community
 - [[dot-test_misleading_premises_keep_rule_and_narrow_exception()]] - degree 3, connects to 1 community

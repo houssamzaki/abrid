@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[ABRID Legal Corpus and Retrieval Guide]] - `references` [EXTRACTED]
-- [[Execution Checkpoint (2026-12-29) & First Vertical Slice]] - `references` [EXTRACTED]
+- [[Execution Checkpoint (2027-01-01) and Verified Phase Evidence]] - `references` [EXTRACTED]
 - [[Immutable Legal Provenance Rule]] - `rationale_for` [INFERRED]
 - [[Multi-Domain Legal Edition & Repeal Verification Leads]] - `references` [EXTRACTED]
 - [[PDF Extraction & Quality Report (11,361 Candidate Chunks)]] - `shares_data_with` [EXTRACTED]

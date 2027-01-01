@@ -1,13 +1,11 @@
 ---
 type: community
-cohesion: 0.07
-members: 54
+members: 56
 ---
 
 # Local RAG Server & Hybrid Mark Scripts
 
-**Cohesion:** 0.07 - loosely connected
-**Members:** 54 nodes
+**Members:** 56 nodes
 
 ## Members
 - [[dot-test_gemini_flow()]] - code - 08-Experiments/RAG-Demo/test_rag.py
@@ -16,6 +14,7 @@ members: 54
 - [[dot-test_pdf_pages_and_chunk_overlap()]] - code - 08-Experiments/RAG-Demo/test_rag.py
 - [[BaseModel]] - code
 - [[LegalQuestion]] - code - 08-Experiments/RAG-Demo/rag_app.py
+- [[Offline Legal API Question Boundary]] - concept - 03-Architecture/Security-Threat-Model.md
 - [[Question]] - code - 08-Experiments/RAG-Demo/rag_app.py
 - [[RagTest]] - code - 08-Experiments/RAG-Demo/test_rag.py
 - [[Request]] - code
@@ -59,6 +58,7 @@ members: 54
 - [[segment()]] - code - 07-Resources/Brand/Scripts/abrid-hybrid-v2.py
 - [[starlette_concurrency]] - concept
 - [[starlette_middleware_trustedhost]] - concept
+- [[subprocess]] - concept
 - [[tangent()]] - code - 07-Resources/Brand/Scripts/abrid-hybrid-v2.py
 - [[test_rag.py]] - code - 08-Experiments/RAG-Demo/test_rag.py
 - [[typing]] - concept
@@ -73,11 +73,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Document Processor & Legal Retrieval Pipeline]]
+- 25 edges to [[_COMMUNITY_Document Processor & Legal Retrieval Pipeline]]
+- 2 edges to [[_COMMUNITY_Backlog]]
+- 1 edge to [[_COMMUNITY_Governance, Decisions & Backlog]]
+- 1 edge to [[_COMMUNITY_Corpus Docs, Brand & Web Experiments]]
 
 ## Top bridge nodes
+- [[Offline Legal API Question Boundary]] - degree 6, connects to 3 communities
 - [[rag_app.py]] - degree 38, connects to 1 community
 - [[test_rag.py]] - degree 13, connects to 1 community
 - [[ask()]] - degree 10, connects to 1 community
-- [[os]] - degree 9, connects to 1 community
-- [[ask_legal()]] - degree 7, connects to 1 community
+- [[os]] - degree 8, connects to 1 community

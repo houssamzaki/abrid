@@ -11,6 +11,7 @@ tags:
 # pymupdf
 
 ## Connections
+- [[column_regions()]] - `calls` [EXTRACTED]
 - [[column_text()]] - `calls` [EXTRACTED]
 - [[corpus.py]] - `imports` [EXTRACTED]
 - [[extract()]] - `calls` [EXTRACTED]

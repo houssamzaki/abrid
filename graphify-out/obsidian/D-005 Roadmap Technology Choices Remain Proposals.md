@@ -1,12 +1,12 @@
 ---
 source_file: "Decisions.md"
 type: "concept"
-community: "Governance, Decisions & Backlog"
-location: "L92-L100"
+community: "Backlog"
+location: "L92-L102"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Governance_Decisions__Backlog
+  - community/Backlog
 ---
 
 # D-005: Roadmap Technology Choices Remain Proposals
@@ -19,4 +19,4 @@ tags:
 - [[ABR-011  ABR-012  ABR-013 Answer UX, Deployment & Business Validation (P2)]] - `references` [EXTRACTED]
 - [[ABRID Decision Log (Decisions.md)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Governance_Decisions__Backlog
+#graphify/concept #graphify/EXTRACTED #community/Backlog

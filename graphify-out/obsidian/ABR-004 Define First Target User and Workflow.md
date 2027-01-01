@@ -1,12 +1,12 @@
 ---
 source_file: "Backlog.md"
 type: "concept"
-community: "Governance, Decisions & Backlog"
-location: "L95-L114"
+community: "Backlog"
+location: "L98-L117"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Governance_Decisions__Backlog
+  - community/Backlog
 ---
 
 # ABR-004: Define First Target User and Workflow
@@ -20,4 +20,4 @@ tags:
 - [[ABRID Backlog (Backlog.md)]] - `references` [EXTRACTED]
 - [[D-008 First Audience, Domain and Answer Experience]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Governance_Decisions__Backlog
+#graphify/concept #graphify/EXTRACTED #community/Backlog

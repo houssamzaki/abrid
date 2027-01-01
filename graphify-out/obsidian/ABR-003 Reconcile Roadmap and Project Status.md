@@ -1,12 +1,12 @@
 ---
 source_file: "Backlog.md"
 type: "concept"
-community: "Governance, Decisions & Backlog"
-location: "L78-L94"
+community: "Backlog"
+location: "L80-L97"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Governance_Decisions__Backlog
+  - community/Backlog
 ---
 
 # ABR-003: Reconcile Roadmap and Project Status
@@ -17,4 +17,4 @@ tags:
 - [[ABRID Backlog (Backlog.md)]] - `references` [EXTRACTED]
 - [[D-005 Roadmap Technology Choices Remain Proposals]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Governance_Decisions__Backlog
+#graphify/concept #graphify/EXTRACTED #community/Backlog

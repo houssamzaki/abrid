@@ -1,12 +1,12 @@
 ---
 source_file: "Backlog.md"
 type: "concept"
-community: "Governance, Decisions & Backlog"
-location: "L261-L278"
+community: "Backlog"
+location: "L269-L289"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Governance_Decisions__Backlog
+  - community/Backlog
 ---
 
 # ABR-010: Compare Architecture Options
@@ -18,5 +18,6 @@ tags:
 - [[ABRID Backlog (Backlog.md)]] - `references` [EXTRACTED]
 - [[D-005 Roadmap Technology Choices Remain Proposals]] - `references` [EXTRACTED]
 - [[D-007 Local Retrieval Experiment (SQLite FTS5 + MiniLM ONNX)]] - `references` [EXTRACTED]
+- [[Production Architecture Selection Gates]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Governance_Decisions__Backlog
+#graphify/concept #graphify/EXTRACTED #community/Backlog

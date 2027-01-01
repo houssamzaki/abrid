@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[ABRID Master Vault Index (INDEX.md)]] - `references` [EXTRACTED]
+- [[ABRID Vault Reorganization Changelog (2027-01-01)]] - `references` [EXTRACTED]
 - [[Soft-Delete Deduplication Plan (_trash, ~56,670 Files)]] - `references` [EXTRACTED]
 - [[Stage 1 Read-Only Audit Baseline (60,934 Files, 2,408 MB, 47 PDFs)]] - `references` [EXTRACTED]
 - [[Stage 2 Execution & Post-Reorg Verification Protocol]] - `references` [EXTRACTED]

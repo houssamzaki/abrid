@@ -2,7 +2,7 @@
 source_file: "04-Development/Document-Processor/answer.py"
 type: "code"
 community: "SMS Answer Grounding Tests"
-location: "L83"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -19,6 +19,8 @@ tags:
 - [[dot-test_multilingual_sms_boundaries()]] - `calls` [EXTRACTED]
 - [[dot-test_supported_questions_require_citations_and_date()]] - `calls` [EXTRACTED]
 - [[dot-test_text_or_source_change_abstains()]] - `calls` [EXTRACTED]
+- [[Edition-Scoped SMS Citation and Abstention Contract]] - `references` [EXTRACTED]
+- [[French Candidate Retrieval and Answer Results]] - `references` [EXTRACTED]
 - [[answer.py]] - `contains` [EXTRACTED]
 - [[digest()]] - `calls` [EXTRACTED]
 - [[jsontext()]] - `calls` [EXTRACTED]

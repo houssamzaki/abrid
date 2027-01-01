@@ -2,7 +2,7 @@
 source_file: "STATUS.md"
 type: "concept"
 community: "Governance, Decisions & Backlog"
-location: "L89-L102"
+location: "L124-L137"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
@@ -16,6 +16,6 @@ tags:
 - [[ABR-002 Verify AI Client Instruction Loading]] - `conceptually_related_to` [INFERRED]
 - [[ABR-008 Specify the First Vertical Slice]] - `references` [EXTRACTED]
 - [[ABRID Project Status (STATUS.md)]] - `references` [EXTRACTED]
-- [[Handoff Resume Actions (Art. 10 Gap, Independent FR Questions, Decree OCR)]] - `semantically_similar_to` [INFERRED]
+- [[Handoff Resume Actions and Qualified Review]] - `semantically_similar_to` [INFERRED]
 
 #graphify/concept #graphify/EXTRACTED #community/Governance_Decisions__Backlog

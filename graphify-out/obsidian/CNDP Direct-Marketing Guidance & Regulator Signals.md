@@ -14,5 +14,6 @@ tags:
 ## Connections
 - [[Grounded CLI Answer Workflow for Advertising SMS (answer.py)]] - `cites` [EXTRACTED]
 - [[Law 09-08 Article 10 (Direct Marketing & Prior Consent)]] - `cites` [EXTRACTED]
+- [[Qualified Moroccan Article 10 Review]] - `cites` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Roadmap_Legal_Research__Vault_Structure

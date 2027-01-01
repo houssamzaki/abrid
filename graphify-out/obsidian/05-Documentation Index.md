@@ -1,17 +1,19 @@
 ---
 source_file: "05-Documentation/README.md"
 type: "document"
-community: "Roadmap, Legal Research & Vault Structure"
+community: "Governance, Decisions & Backlog"
 location: "L1-L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Roadmap_Legal_Research__Vault_Structure
+  - community/Governance_Decisions__Backlog
 ---
 
 # 05-Documentation Index
 
 ## Connections
 - [[ABRID Legal Corpus and Retrieval Guide]] - `references` [EXTRACTED]
+- [[Answer-UX]] - `references` [EXTRACTED]
+- [[Governance-and-Client-Loading]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Roadmap_Legal_Research__Vault_Structure
+#graphify/document #graphify/EXTRACTED #community/Governance_Decisions__Backlog

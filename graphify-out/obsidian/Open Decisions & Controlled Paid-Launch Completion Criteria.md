@@ -2,7 +2,7 @@
 source_file: "01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md"
 type: "concept"
 community: "Roadmap, Legal Research & Vault Structure"
-location: "L1274-L1329"
+location: "L1280-L1318"
 tags:
   - graphify/concept
   - graphify/EXTRACTED

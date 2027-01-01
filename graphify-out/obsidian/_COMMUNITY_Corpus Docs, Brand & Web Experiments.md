@@ -1,13 +1,11 @@
 ---
 type: community
-cohesion: 0.07
-members: 42
+members: 41
 ---
 
 # Corpus Docs, Brand & Web Experiments
 
-**Cohesion:** 0.07 - loosely connected
-**Members:** 42 nodes
+**Members:** 41 nodes
 
 ## Members
 - [[04-Development Core Legal Processing Directory]] - document - 04-Development/README.md
@@ -16,7 +14,6 @@ members: 42
 - [[08-Experiments Web Prototypes Overview]] - document - 08-Experiments/Web/README.md
 - [[ABRID Brand Assets Canonical Home]] - document - 07-Resources/Brand/README.md
 - [[ABRID Mascot Artwork (12 Unique PNGs + 1 Animation MP4)]] - image - 07-Resources/Brand/README.md
-- [[ABRID Project Journey Slide Decks (15-Slide Full & 6-Slide Simple .pptx)]] - document - 07-Resources/Presentations/README.md
 - [[ABRID Web Prototypes Visual HTML Directory (08-ExperimentsWebindex.html)]] - code - 08-Experiments/Web/index.html
 - [[Abrid Landing Page Nested Repo (houssamzakiAbrid-landing-page hero.html, legal.html, chat.html, abrid-loader.html)]] - code - 08-Experiments/Web/README.md
 - [[Abrid RAG Prototype Server (rag_app.py, Abrid-FR.cmd, test_rag.py)]] - code - 08-Experiments/RAG-Demo/README.md
@@ -28,14 +25,14 @@ members: 42
 - [[Brand Showcase Static Page (River Bend + Parallel Study 07, styles.css, ForestIvory Colorways)]] - code - 08-Experiments/Web/brand-showcase/index.html
 - [[Document Upload RAG Demo (chat.html, Gemini EmbeddingsGeneration, Hive deepseek-v4.1-flash-1214, rug.sqlite3)]] - concept - 08-Experiments/RAG-Demo/README.md
 - [[Document-Processor Core Dependency Stack (PyMuPDF==1.26.7)]] - code - 04-Development/Document-Processor/requirements.txt
-- [[Document-Processor Pinned Lock Stack (31 packages PyMuPDF, fastembed, onnxruntime, numpy, huggingface_hub, httpx==0.29.0, tokenizers, PyYAML)]] - code - 04-Development/Document-Processor/requirements-lock.txt
+- [[Document-Processor Pinned Lock Stack (31 packages PyMuPDF, fastembed, onnxruntime, numpy, huggingface_hub, httpx==0.29.0, t_29f69d59]] - code - 04-Development/Document-Processor/requirements-lock.txt
 - [[Document-Processor Pipeline (acquire, process, ocr_sample, retrieve, evaluate, verify, answer)]] - code - 04-Development/README.md
 - [[Document-Processor Semantic Dependency Stack (fastembed==0.7.4)]] - code - 04-Development/Document-Processor/requirements-semantic.txt
 - [[Document-Processor Unit Test Suite (20 tests test_pipeline.py, test_answer.py)]] - code - 04-Development/README.md
-- [[Edition-Scoped Retrieval Benchmarks (4 Question Sets, 10 Evaluation Runs)]] - document - 08-Experiments/Retrieval/README.md
+- [[Edition-Scoped Retrieval Benchmarks and Local Indexes]] - document - 08-Experiments/Retrieval/README.md
+- [[French Legal Answer Browser Verification]] - concept - 05-Documentation/Answer-UX.md
 - [[French SMS Legal Demo (legal.html - apilegalask, 2009 Article 10 & CNDP Guidance, Current-Law Refusal)]] - concept - 08-Experiments/RAG-Demo/README.md
 - [[Identity Study 01-06 (Initial LogoWordmark Studies & OFL.txt)]] - concept - 07-Resources/Brand/README.md
-- [[Immutable Moroccan Legal Corpus Policy (Never Edit Official Sources)]] - rationale - 07-Resources/README.md
 - [[Juniper Lab Equipment Loans Sample Fixture (5-Day Field Recorder Loan)]] - document - 08-Experiments/RAG-Demo/sample-source.md
 - [[Legal Corpus Batch 01 (47 PDF Editions 35 Arabic, 12 French; 5,355 Pages)]] - document - 07-Resources/Legal-Corpus/Batch-01/README.md
 - [[Legal-Corpus Setup & Reproduction Guide (05-DocumentationLegal-Corpus.md)]] - document - 04-Development/README.md
@@ -59,3 +56,15 @@ members: 42
 TABLE source_file, type FROM #community/Corpus_Docs_Brand__Web_Experiments
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 8 edges to [[_COMMUNITY_Governance, Decisions & Backlog]]
+- 2 edges to [[_COMMUNITY_Backlog]]
+- 1 edge to [[_COMMUNITY_Local RAG Server & Hybrid Mark Scripts]]
+
+## Top bridge nodes
+- [[French Legal Answer Browser Verification]] - degree 3, connects to 2 communities
+- [[ABRID Brand Assets Canonical Home]] - degree 11, connects to 1 community
+- [[08-Experiments Web Prototypes Overview]] - degree 10, connects to 1 community
+- [[Legal Corpus Batch 01 (47 PDF Editions 35 Arabic, 12 French; 5,355 Pages)]] - degree 7, connects to 1 community
+- [[Presentations Deck-Build Pipeline (build.mjs, simple.mjs, finalize.mjs, capture.mjs)]] - degree 4, connects to 1 community

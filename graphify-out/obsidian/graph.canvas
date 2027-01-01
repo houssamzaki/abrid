@@ -128,10 +128,19 @@
       "height": 60
     },
     {
+      "id": "n_04_development_document_processor_test_pipeline_corpustests_test_pinned_decree_columns_exclude_next_instrument",
+      "type": "file",
+      "file": "dot-test_pinned_decree_columns_exclude_next_instrument().md",
+      "x": 620,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
       "id": "n_04_development_document_processor_test_pipeline_corpustests_test_quality",
       "type": "file",
       "file": "dot-test_quality().md",
-      "x": 620,
+      "x": 820,
       "y": 160,
       "width": 180,
       "height": 60
@@ -140,7 +149,7 @@
       "id": "n_04_development_document_processor_test_pipeline_corpustests_test_repealed_and_unreviewed_never_enter_index",
       "type": "file",
       "file": "dot-test_repealed_and_unreviewed_never_enter_index().md",
-      "x": 820,
+      "x": 1020,
       "y": 160,
       "width": 180,
       "height": 60
@@ -149,7 +158,7 @@
       "id": "n_04_development_document_processor_test_pipeline_corpustests_test_restore_missing_original_from_pinned_receipt",
       "type": "file",
       "file": "dot-test_restore_missing_original_from_pinned_receipt().md",
-      "x": 1020,
+      "x": 1220,
       "y": 160,
       "width": 180,
       "height": 60
@@ -158,7 +167,7 @@
       "id": "n_04_development_document_processor_test_pipeline_corpustests_test_retrieval_filters_conflicting_editions_and_provenance",
       "type": "file",
       "file": "dot-test_retrieval_filters_conflicting_editions_and_provenance().md",
-      "x": 1220,
+      "x": 1420,
       "y": 160,
       "width": 180,
       "height": 60
@@ -167,7 +176,7 @@
       "id": "n_04_development_document_processor_test_pipeline_corpustests_test_trust_boundaries",
       "type": "file",
       "file": "dot-test_trust_boundaries().md",
-      "x": 1420,
+      "x": 1620,
       "y": 160,
       "width": 180,
       "height": 60
@@ -176,7 +185,7 @@
       "id": "n_04_development_document_processor_test_pipeline_corpustests",
       "type": "file",
       "file": "CorpusTests.md",
-      "x": 1620,
+      "x": 1820,
       "y": 160,
       "width": 180,
       "height": 60
@@ -185,8 +194,8 @@
       "id": "n_04_development_document_processor_evaluate_rationale_1",
       "type": "file",
       "file": "Evaluate edition lookup and abstentions separately. One expected article per\u2026.md",
-      "x": 1820,
-      "y": 160,
+      "x": 20,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -194,7 +203,7 @@
       "id": "n_04_development_document_processor_process_rationale_1",
       "type": "file",
       "file": "Extract immutable edition snapshots. Only individually reviewed passages enter\u2026.md",
-      "x": 20,
+      "x": 220,
       "y": 240,
       "width": 180,
       "height": 60
@@ -203,7 +212,7 @@
       "id": "n_04_development_document_processor_acquire_rationale_1",
       "type": "file",
       "file": "Fetch official PDFs, preserving per-file receipts for offline resumption..md",
-      "x": 220,
+      "x": 420,
       "y": 240,
       "width": 180,
       "height": 60
@@ -212,7 +221,7 @@
       "id": "n_httpredirecthandler",
       "type": "file",
       "file": "HTTPRedirectHandler.md",
-      "x": 420,
+      "x": 620,
       "y": 240,
       "width": 180,
       "height": 60
@@ -221,7 +230,7 @@
       "id": "n_04_development_document_processor_acquire_officialredirect",
       "type": "file",
       "file": "OfficialRedirect.md",
-      "x": 620,
+      "x": 820,
       "y": 240,
       "width": 180,
       "height": 60
@@ -230,7 +239,7 @@
       "id": "n_04_development_document_processor_verify_rationale_1",
       "type": "file",
       "file": "Offline final integrity audit of originals, extracted pages, chunks and the\u2026.md",
-      "x": 820,
+      "x": 1020,
       "y": 240,
       "width": 180,
       "height": 60
@@ -239,7 +248,7 @@
       "id": "n_04_development_document_processor_answer_rationale_1",
       "type": "file",
       "file": "Offline, edition-scoped answers for the first ABRID citizen workflow..md",
-      "x": 1020,
+      "x": 1220,
       "y": 240,
       "width": 180,
       "height": 60
@@ -248,7 +257,7 @@
       "id": "n_04_development_document_processor_retrieve_rationale_1",
       "type": "file",
       "file": "Offline, version-filtered passage retrieval over an explicitly reviewed sample..md",
-      "x": 1220,
+      "x": 1420,
       "y": 240,
       "width": 180,
       "height": 60
@@ -257,16 +266,16 @@
       "id": "n_04_development_document_processor_corpus_rationale_30",
       "type": "file",
       "file": "Publish complete bytes exclusively, including on concurrent retries..md",
-      "x": 1420,
+      "x": 1620,
       "y": 240,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_04_development_document_processor_ocr_sample_rationale_12",
+      "id": "n_04_development_document_processor_ocr_sample_rationale_33",
       "type": "file",
       "file": "Read the explicitly selected French, left-to-right two-column layout..md",
-      "x": 1620,
+      "x": 1820,
       "y": 240,
       "width": 180,
       "height": 60
@@ -275,8 +284,8 @@
       "id": "n_04_development_document_processor_ocr_sample_rationale_1",
       "type": "file",
       "file": "Run edition-scoped OCR on explicit 1-based PDF pages. Results stay quarantined..md",
-      "x": 1820,
-      "y": 240,
+      "x": 20,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -284,7 +293,7 @@
       "id": "n_04_development_document_processor_corpus_rationale_1",
       "type": "file",
       "file": "Shared ABRID paths, immutable outputs and manifest validation..md",
-      "x": 20,
+      "x": 220,
       "y": 320,
       "width": 180,
       "height": 60
@@ -293,7 +302,16 @@
       "id": "n_04_development_document_processor_prepare_assets_rationale_1",
       "type": "file",
       "file": "Verify or fetch pinned model assets for the optional offline experiments..md",
-      "x": 220,
+      "x": 420,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_07_resources_brand_scripts_abrid_hybrid",
+      "type": "file",
+      "file": "abrid-hybrid.py.md",
+      "x": 620,
       "y": 320,
       "width": 180,
       "height": 60
@@ -302,7 +320,7 @@
       "id": "n_07_resources_brand_scripts_abrid_lock",
       "type": "file",
       "file": "abrid-lock.py.md",
-      "x": 420,
+      "x": 820,
       "y": 320,
       "width": 180,
       "height": 60
@@ -311,7 +329,7 @@
       "id": "n_04_development_document_processor_acquire_acquire",
       "type": "file",
       "file": "acquire().md",
-      "x": 620,
+      "x": 1020,
       "y": 320,
       "width": 180,
       "height": 60
@@ -320,7 +338,7 @@
       "id": "n_04_development_document_processor_acquire",
       "type": "file",
       "file": "acquire.py.md",
-      "x": 820,
+      "x": 1220,
       "y": 320,
       "width": 180,
       "height": 60
@@ -329,7 +347,7 @@
       "id": "n_04_development_document_processor_answer",
       "type": "file",
       "file": "answer.py.md",
-      "x": 1020,
+      "x": 1420,
       "y": 320,
       "width": 180,
       "height": 60
@@ -338,7 +356,7 @@
       "id": "n_argparse",
       "type": "file",
       "file": "argparse.md",
-      "x": 1220,
+      "x": 1620,
       "y": 320,
       "width": 180,
       "height": 60
@@ -347,7 +365,7 @@
       "id": "n_04_development_document_processor_verify_audit",
       "type": "file",
       "file": "audit().md",
-      "x": 1420,
+      "x": 1820,
       "y": 320,
       "width": 180,
       "height": 60
@@ -356,8 +374,8 @@
       "id": "n_04_development_document_processor_retrieve_build",
       "type": "file",
       "file": "build().md",
-      "x": 1620,
-      "y": 320,
+      "x": 20,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -365,8 +383,8 @@
       "id": "n_04_development_document_processor_process_chunks",
       "type": "file",
       "file": "chunks().md",
-      "x": 1820,
-      "y": 320,
+      "x": 220,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -374,7 +392,16 @@
       "id": "n_collections",
       "type": "file",
       "file": "collections.md",
-      "x": 20,
+      "x": 420,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_04_development_document_processor_ocr_sample_column_regions",
+      "type": "file",
+      "file": "column_regions().md",
+      "x": 620,
       "y": 400,
       "width": 180,
       "height": 60
@@ -383,7 +410,7 @@
       "id": "n_04_development_document_processor_ocr_sample_column_text",
       "type": "file",
       "file": "column_text().md",
-      "x": 220,
+      "x": 820,
       "y": 400,
       "width": 180,
       "height": 60
@@ -392,7 +419,7 @@
       "id": "n_concurrent_futures",
       "type": "file",
       "file": "concurrent_futures.md",
-      "x": 420,
+      "x": 1020,
       "y": 400,
       "width": 180,
       "height": 60
@@ -401,7 +428,7 @@
       "id": "n_04_development_document_processor_corpus",
       "type": "file",
       "file": "corpus.py.md",
-      "x": 620,
+      "x": 1220,
       "y": 400,
       "width": 180,
       "height": 60
@@ -410,7 +437,7 @@
       "id": "n_csv",
       "type": "file",
       "file": "csv.md",
-      "x": 820,
+      "x": 1420,
       "y": 400,
       "width": 180,
       "height": 60
@@ -419,7 +446,7 @@
       "id": "n_04_development_document_processor_corpus_csvtext",
       "type": "file",
       "file": "csvtext().md",
-      "x": 1020,
+      "x": 1620,
       "y": 400,
       "width": 180,
       "height": 60
@@ -428,7 +455,7 @@
       "id": "n_datetime",
       "type": "file",
       "file": "datetime.md",
-      "x": 1220,
+      "x": 1820,
       "y": 400,
       "width": 180,
       "height": 60
@@ -437,8 +464,8 @@
       "id": "n_04_development_document_processor_corpus_digest",
       "type": "file",
       "file": "digest().md",
-      "x": 1420,
-      "y": 400,
+      "x": 20,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -446,8 +473,8 @@
       "id": "n_04_development_document_processor_retrieve_encoder",
       "type": "file",
       "file": "encoder().md",
-      "x": 1620,
-      "y": 400,
+      "x": 220,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -455,8 +482,8 @@
       "id": "n_04_development_document_processor_evaluate_evaluate",
       "type": "file",
       "file": "evaluate().md",
-      "x": 1820,
-      "y": 400,
+      "x": 420,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -464,7 +491,7 @@
       "id": "n_04_development_document_processor_evaluate",
       "type": "file",
       "file": "evaluate.py.md",
-      "x": 20,
+      "x": 620,
       "y": 480,
       "width": 180,
       "height": 60
@@ -473,7 +500,7 @@
       "id": "n_04_development_document_processor_process_extract",
       "type": "file",
       "file": "extract().md",
-      "x": 220,
+      "x": 820,
       "y": 480,
       "width": 180,
       "height": 60
@@ -482,7 +509,7 @@
       "id": "n_04_development_document_processor_process_chunks_flush",
       "type": "file",
       "file": "flush().md",
-      "x": 420,
+      "x": 1020,
       "y": 480,
       "width": 180,
       "height": 60
@@ -491,7 +518,7 @@
       "id": "n_04_development_document_processor_corpus_freeze",
       "type": "file",
       "file": "freeze().md",
-      "x": 620,
+      "x": 1220,
       "y": 480,
       "width": 180,
       "height": 60
@@ -500,7 +527,7 @@
       "id": "n_functools",
       "type": "file",
       "file": "functools.md",
-      "x": 820,
+      "x": 1420,
       "y": 480,
       "width": 180,
       "height": 60
@@ -509,7 +536,7 @@
       "id": "n_hashlib",
       "type": "file",
       "file": "hashlib.md",
-      "x": 1020,
+      "x": 1620,
       "y": 480,
       "width": 180,
       "height": 60
@@ -518,7 +545,7 @@
       "id": "n_04_development_document_processor_corpus_inspect_pdf",
       "type": "file",
       "file": "inspect_pdf().md",
-      "x": 1220,
+      "x": 1820,
       "y": 480,
       "width": 180,
       "height": 60
@@ -527,8 +554,8 @@
       "id": "n_json",
       "type": "file",
       "file": "json.md",
-      "x": 1420,
-      "y": 480,
+      "x": 20,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -536,8 +563,8 @@
       "id": "n_04_development_document_processor_process_jsonlines",
       "type": "file",
       "file": "jsonlines().md",
-      "x": 1620,
-      "y": 480,
+      "x": 220,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -545,8 +572,8 @@
       "id": "n_04_development_document_processor_corpus_jsontext",
       "type": "file",
       "file": "jsontext().md",
-      "x": 1820,
-      "y": 480,
+      "x": 420,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -554,7 +581,7 @@
       "id": "n_04_development_document_processor_acquire_main",
       "type": "file",
       "file": "main().md",
-      "x": 20,
+      "x": 620,
       "y": 560,
       "width": 180,
       "height": 60
@@ -563,7 +590,7 @@
       "id": "n_04_development_document_processor_retrieve_normalize",
       "type": "file",
       "file": "normalize().md",
-      "x": 220,
+      "x": 820,
       "y": 560,
       "width": 180,
       "height": 60
@@ -572,7 +599,7 @@
       "id": "n_04_development_document_processor_ocr_sample",
       "type": "file",
       "file": "ocr_sample.py.md",
-      "x": 420,
+      "x": 1020,
       "y": 560,
       "width": 180,
       "height": 60
@@ -581,7 +608,7 @@
       "id": "n_04_development_document_processor_corpus_official",
       "type": "file",
       "file": "official().md",
-      "x": 620,
+      "x": 1220,
       "y": 560,
       "width": 180,
       "height": 60
@@ -590,7 +617,7 @@
       "id": "n_pathlib",
       "type": "file",
       "file": "pathlib.md",
-      "x": 820,
+      "x": 1420,
       "y": 560,
       "width": 180,
       "height": 60
@@ -599,7 +626,7 @@
       "id": "n_04_development_document_processor_corpus_pdf_path",
       "type": "file",
       "file": "pdf_path().md",
-      "x": 1020,
+      "x": 1620,
       "y": 560,
       "width": 180,
       "height": 60
@@ -608,7 +635,7 @@
       "id": "n_04_development_document_processor_prepare_assets",
       "type": "file",
       "file": "prepare_assets.py.md",
-      "x": 1220,
+      "x": 1820,
       "y": 560,
       "width": 180,
       "height": 60
@@ -617,8 +644,8 @@
       "id": "n_04_development_document_processor_process_process",
       "type": "file",
       "file": "process().md",
-      "x": 1420,
-      "y": 560,
+      "x": 20,
+      "y": 640,
       "width": 180,
       "height": 60
     },
@@ -626,8 +653,8 @@
       "id": "n_04_development_document_processor_process",
       "type": "file",
       "file": "process.py.md",
-      "x": 1620,
-      "y": 560,
+      "x": 220,
+      "y": 640,
       "width": 180,
       "height": 60
     },
@@ -635,8 +662,8 @@
       "id": "n_pymupdf",
       "type": "file",
       "file": "pymupdf.md",
-      "x": 1820,
-      "y": 560,
+      "x": 420,
+      "y": 640,
       "width": 180,
       "height": 60
     },
@@ -644,7 +671,7 @@
       "id": "n_04_development_document_processor_process_quality",
       "type": "file",
       "file": "quality().md",
-      "x": 20,
+      "x": 620,
       "y": 640,
       "width": 180,
       "height": 60
@@ -653,7 +680,7 @@
       "id": "n_re",
       "type": "file",
       "file": "re.md",
-      "x": 220,
+      "x": 820,
       "y": 640,
       "width": 180,
       "height": 60
@@ -662,7 +689,7 @@
       "id": "n_04_development_document_processor_corpus_read_manifest",
       "type": "file",
       "file": "read_manifest().md",
-      "x": 420,
+      "x": 1020,
       "y": 640,
       "width": 180,
       "height": 60
@@ -671,7 +698,7 @@
       "id": "n_04_development_document_processor_retrieve_readonly",
       "type": "file",
       "file": "readonly().md",
-      "x": 620,
+      "x": 1220,
       "y": 640,
       "width": 180,
       "height": 60
@@ -680,7 +707,7 @@
       "id": "n_04_development_document_processor_verify_require",
       "type": "file",
       "file": "require().md",
-      "x": 820,
+      "x": 1420,
       "y": 640,
       "width": 180,
       "height": 60
@@ -689,7 +716,7 @@
       "id": "n_04_development_document_processor_retrieve",
       "type": "file",
       "file": "retrieve.py.md",
-      "x": 1020,
+      "x": 1620,
       "y": 640,
       "width": 180,
       "height": 60
@@ -698,7 +725,7 @@
       "id": "n_04_development_document_processor_ocr_sample_sample",
       "type": "file",
       "file": "sample().md",
-      "x": 1220,
+      "x": 1820,
       "y": 640,
       "width": 180,
       "height": 60
@@ -707,8 +734,8 @@
       "id": "n_04_development_document_processor_retrieve_search",
       "type": "file",
       "file": "search().md",
-      "x": 1420,
-      "y": 640,
+      "x": 20,
+      "y": 720,
       "width": 180,
       "height": 60
     },
@@ -716,8 +743,8 @@
       "id": "n_shutil",
       "type": "file",
       "file": "shutil.md",
-      "x": 1620,
-      "y": 640,
+      "x": 220,
+      "y": 720,
       "width": 180,
       "height": 60
     },
@@ -725,8 +752,8 @@
       "id": "n_sqlite3",
       "type": "file",
       "file": "sqlite3.md",
-      "x": 1820,
-      "y": 640,
+      "x": 420,
+      "y": 720,
       "width": 180,
       "height": 60
     },
@@ -734,16 +761,16 @@
       "id": "n_struct",
       "type": "file",
       "file": "struct.md",
-      "x": 20,
+      "x": 620,
       "y": 720,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_subprocess",
+      "id": "n_07_resources_brand_scripts_abrid_hybrid_symbol",
       "type": "file",
-      "file": "subprocess.md",
-      "x": 220,
+      "file": "symbol().md",
+      "x": 820,
       "y": 720,
       "width": 180,
       "height": 60
@@ -752,7 +779,7 @@
       "id": "n_sys",
       "type": "file",
       "file": "sys.md",
-      "x": 420,
+      "x": 1020,
       "y": 720,
       "width": 180,
       "height": 60
@@ -761,7 +788,7 @@
       "id": "n_tempfile",
       "type": "file",
       "file": "tempfile.md",
-      "x": 620,
+      "x": 1220,
       "y": 720,
       "width": 180,
       "height": 60
@@ -770,7 +797,7 @@
       "id": "n_04_development_document_processor_retrieve_terms",
       "type": "file",
       "file": "terms().md",
-      "x": 820,
+      "x": 1420,
       "y": 720,
       "width": 180,
       "height": 60
@@ -779,7 +806,7 @@
       "id": "n_04_development_document_processor_test_answer",
       "type": "file",
       "file": "test_answer.py.md",
-      "x": 1020,
+      "x": 1620,
       "y": 720,
       "width": 180,
       "height": 60
@@ -788,7 +815,7 @@
       "id": "n_04_development_document_processor_test_pipeline",
       "type": "file",
       "file": "test_pipeline.py.md",
-      "x": 1220,
+      "x": 1820,
       "y": 720,
       "width": 180,
       "height": 60
@@ -797,8 +824,8 @@
       "id": "n_unicodedata",
       "type": "file",
       "file": "unicodedata.md",
-      "x": 1420,
-      "y": 720,
+      "x": 20,
+      "y": 800,
       "width": 180,
       "height": 60
     },
@@ -806,8 +833,8 @@
       "id": "n_unittest",
       "type": "file",
       "file": "unittest.md",
-      "x": 1620,
-      "y": 720,
+      "x": 220,
+      "y": 800,
       "width": 180,
       "height": 60
     },
@@ -815,8 +842,8 @@
       "id": "n_unittest_mock",
       "type": "file",
       "file": "unittest_mock.md",
-      "x": 1820,
-      "y": 720,
+      "x": 420,
+      "y": 800,
       "width": 180,
       "height": 60
     },
@@ -824,7 +851,7 @@
       "id": "n_urllib_parse",
       "type": "file",
       "file": "urllib_parse.md",
-      "x": 20,
+      "x": 620,
       "y": 800,
       "width": 180,
       "height": 60
@@ -833,7 +860,7 @@
       "id": "n_urllib_request",
       "type": "file",
       "file": "urllib_request.md",
-      "x": 220,
+      "x": 820,
       "y": 800,
       "width": 180,
       "height": 60
@@ -842,7 +869,7 @@
       "id": "n_04_development_document_processor_corpus_validate",
       "type": "file",
       "file": "validate().md",
-      "x": 420,
+      "x": 1020,
       "y": 800,
       "width": 180,
       "height": 60
@@ -851,7 +878,7 @@
       "id": "n_04_development_document_processor_verify",
       "type": "file",
       "file": "verify.py.md",
-      "x": 620,
+      "x": 1220,
       "y": 800,
       "width": 180,
       "height": 60
@@ -862,15 +889,60 @@
       "label": "Governance, Decisions & Backlog",
       "x": 2280,
       "y": 0,
-      "width": 1760,
-      "height": 920,
+      "width": 1980,
+      "height": 1020,
       "color": "2"
+    },
+    {
+      "id": "n_00_overview_readme_doc",
+      "type": "file",
+      "file": "00-Overview Index.md",
+      "x": 2300,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_readme_doc",
+      "type": "file",
+      "file": "01-Roadmap Index.md",
+      "x": 2500,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_readme_doc",
+      "type": "file",
+      "file": "02-Research Index.md",
+      "x": 2700,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_readme_doc",
+      "type": "file",
+      "file": "03-Architecture Index.md",
+      "x": 2900,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_readme_doc",
+      "type": "file",
+      "file": "05-Documentation Index.md",
+      "x": 3100,
+      "y": 80,
+      "width": 180,
+      "height": 60
     },
     {
       "id": "n_backlog_abr_001",
       "type": "file",
       "file": "ABR-001 Review and Adopt Governance Baseline.md",
-      "x": 2300,
+      "x": 3300,
       "y": 80,
       "width": 180,
       "height": 60
@@ -879,89 +951,8 @@
       "id": "n_backlog_abr_002",
       "type": "file",
       "file": "ABR-002 Verify AI Client Instruction Loading.md",
-      "x": 2500,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_backlog_abr_003",
-      "type": "file",
-      "file": "ABR-003 Reconcile Roadmap and Project Status.md",
-      "x": 2700,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_backlog_abr_004",
-      "type": "file",
-      "file": "ABR-004 Define First Target User and Workflow.md",
-      "x": 2900,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_backlog_abr_005",
-      "type": "file",
-      "file": "ABR-005 Inventory Authoritative Moroccan Legal Sources.md",
-      "x": 3100,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_backlog_abr_006",
-      "type": "file",
-      "file": "ABR-006 Define Legal Document Provenance and Lifecycle.md",
-      "x": 3300,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_backlog_abr_007_014_015",
-      "type": "file",
-      "file": "ABR-007  ABR-014  ABR-015 Privacy, Security Threat Model & Legal Rights.md",
       "x": 3500,
       "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_backlog_abr_008",
-      "type": "file",
-      "file": "ABR-008 Specify the First Vertical Slice.md",
-      "x": 3700,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_backlog_abr_009",
-      "type": "file",
-      "file": "ABR-009 Build the Initial Evaluation Set.md",
-      "x": 2300,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_backlog_abr_010",
-      "type": "file",
-      "file": "ABR-010 Compare Architecture Options.md",
-      "x": 2500,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_backlog_p2_tasks",
-      "type": "file",
-      "file": "ABR-011  ABR-012  ABR-013 Answer UX, Deployment & Business Validation (P2).md",
-      "x": 2700,
-      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -969,8 +960,8 @@
       "id": "n_handoff_doc",
       "type": "file",
       "file": "ABRID Agent Handoff (HANDOFF.md).md",
-      "x": 2900,
-      "y": 160,
+      "x": 3700,
+      "y": 80,
       "width": 180,
       "height": 60
     },
@@ -978,8 +969,8 @@
       "id": "n_agents_policy_doc",
       "type": "file",
       "file": "ABRID Agent Instructions (AGENTS.md).md",
-      "x": 3100,
-      "y": 160,
+      "x": 3900,
+      "y": 80,
       "width": 180,
       "height": 60
     },
@@ -987,7 +978,7 @@
       "id": "n_backlog_doc",
       "type": "file",
       "file": "ABRID Backlog (Backlog.md).md",
-      "x": 3300,
+      "x": 2300,
       "y": 160,
       "width": 180,
       "height": 60
@@ -996,7 +987,16 @@
       "id": "n_decisions_log_doc",
       "type": "file",
       "file": "ABRID Decision Log (Decisions.md).md",
-      "x": 3500,
+      "x": 2500,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_legal_corpus_doc",
+      "type": "file",
+      "file": "ABRID Legal Corpus and Retrieval Guide.md",
+      "x": 2700,
       "y": 160,
       "width": 180,
       "height": 60
@@ -1005,17 +1005,26 @@
       "id": "n_index_doc",
       "type": "file",
       "file": "ABRID Master Vault Index (INDEX.md).md",
-      "x": 3700,
+      "x": 2900,
       "y": 160,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_agents_mission_boundary",
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_doc",
       "type": "file",
-      "file": "ABRID Mission & Legal-Information Boundary.md",
-      "x": 2300,
-      "y": 240,
+      "file": "ABRID Product & Engineering Roadmap.md",
+      "x": 3100,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_07_resources_presentations_readme_decks",
+      "type": "file",
+      "file": "ABRID Project Journey Slide Decks (15-Slide Full & 6-Slide Simple .pptx).md",
+      "x": 3300,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -1023,8 +1032,8 @@
       "id": "n_status_doc",
       "type": "file",
       "file": "ABRID Project Status (STATUS.md).md",
-      "x": 2500,
-      "y": 240,
+      "x": 3500,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -1032,8 +1041,8 @@
       "id": "n_conventions_doc",
       "type": "file",
       "file": "ABRID Repository Conventions (Conventions.md).md",
-      "x": 2700,
-      "y": 240,
+      "x": 3700,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -1041,8 +1050,8 @@
       "id": "n_start_here_doc",
       "type": "file",
       "file": "ABRID Start Here Entry Point (START-HERE.md).md",
-      "x": 2900,
-      "y": 240,
+      "x": 3900,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -1050,7 +1059,25 @@
       "id": "n_reorg_plan_doc",
       "type": "file",
       "file": "ABRID Vault Reorganization Plan (REORG_PLAN.md).md",
-      "x": 3100,
+      "x": 2300,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_answer_ux",
+      "type": "file",
+      "file": "Answer-UX.md",
+      "x": 2500,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_article_10_applicability",
+      "type": "file",
+      "file": "Article-10-Applicability.md",
+      "x": 2700,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1059,7 +1086,7 @@
       "id": "n_index_legal_corpus",
       "type": "file",
       "file": "Authoritative Legal Corpus & Source Registry (07-ResourcesLegal-Corpus).md",
-      "x": 3300,
+      "x": 2900,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1068,7 +1095,34 @@
       "id": "n_index_brand_presentations",
       "type": "file",
       "file": "Brand Visual Identity & Presentations (07-ResourcesBrand, Presentations).md",
+      "x": 3100,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_business_assumptions_validation_business_assumptions_and_validation_framework",
+      "type": "file",
+      "file": "Business assumptions and validation framework.md",
+      "x": 3300,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_business_assumptions_validation",
+      "type": "file",
+      "file": "Business-Assumptions-Validation.md",
       "x": 3500,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_claude",
+      "type": "file",
+      "file": "CLAUDE.md",
+      "x": 3700,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1077,7 +1131,7 @@
       "id": "n_conventions_repo_structure",
       "type": "file",
       "file": "Canonical Repository Folder Structure (00-Overview to 09-Archive + graphify-out).md",
-      "x": 3700,
+      "x": 3900,
       "y": 240,
       "width": 180,
       "height": 60
@@ -1110,46 +1164,10 @@
       "height": 60
     },
     {
-      "id": "n_decisions_d_003",
-      "type": "file",
-      "file": "D-003 Initial Product Direction (Morocco-First).md",
-      "x": 2900,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_decisions_d_004",
-      "type": "file",
-      "file": "D-004 Information, Not Legal Representation.md",
-      "x": 3100,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_decisions_d_005",
-      "type": "file",
-      "file": "D-005 Roadmap Technology Choices Remain Proposals.md",
-      "x": 3300,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
       "id": "n_decisions_d_006",
       "type": "file",
       "file": "D-006 AGENTS.md Is the Canonical Agent Policy.md",
-      "x": 3500,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_decisions_d_007",
-      "type": "file",
-      "file": "D-007 Local Retrieval Experiment (SQLite FTS5 + MiniLM ONNX).md",
-      "x": 3700,
+      "x": 2900,
       "y": 320,
       "width": 180,
       "height": 60
@@ -1158,8 +1176,26 @@
       "id": "n_decisions_d_008",
       "type": "file",
       "file": "D-008 First Audience, Domain and Answer Experience.md",
-      "x": 2300,
-      "y": 400,
+      "x": 3100,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_data_protection_verification_doc",
+      "type": "file",
+      "file": "Data-Protection Edition Verification.md",
+      "x": 3300,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_deployment_and_observability",
+      "type": "file",
+      "file": "Deployment-and-Observability.md",
+      "x": 3500,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -1167,7 +1203,25 @@
       "id": "n_conventions_engineering_security_git",
       "type": "file",
       "file": "Engineering, Privacy, Security & Git Conventions.md",
-      "x": 2500,
+      "x": 3700,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_business_assumptions_validation_evidence_and_pending_decisions",
+      "type": "file",
+      "file": "Evidence and pending decisions.md",
+      "x": 3900,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_governance_and_client_loading_five_file_governance_adoption_review",
+      "type": "file",
+      "file": "Five-File Governance Adoption Review.md",
+      "x": 2300,
       "y": 400,
       "width": 180,
       "height": 60
@@ -1176,7 +1230,7 @@
       "id": "n_handoff_french_sms_demo",
       "type": "file",
       "file": "French & Bilingual Advertising SMS CLIWeb Demo Checkpoint.md",
-      "x": 2700,
+      "x": 2500,
       "y": 400,
       "width": 180,
       "height": 60
@@ -1185,6 +1239,15 @@
       "id": "n_status_french_sms_milestone",
       "type": "file",
       "file": "French SMS Demo & Boundary Checks Achievement (2027-01-01).md",
+      "x": 2700,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_08_experiments_retrieval_french_citizen_evaluation",
+      "type": "file",
+      "file": "French-Citizen-Evaluation.md",
       "x": 2900,
       "y": 400,
       "width": 180,
@@ -1200,10 +1263,19 @@
       "height": 60
     },
     {
+      "id": "n_05_documentation_governance_and_client_loading",
+      "type": "file",
+      "file": "Governance-and-Client-Loading.md",
+      "x": 3300,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
       "id": "n_index_knowledge_graph_assets",
       "type": "file",
       "file": "Graphify Knowledge Graph Artifacts (graphify-out).md",
-      "x": 3300,
+      "x": 3500,
       "y": 400,
       "width": 180,
       "height": 60
@@ -1212,7 +1284,7 @@
       "id": "n_agents_graphify_knowledge_graph",
       "type": "file",
       "file": "Graphify Knowledge Graph Policy.md",
-      "x": 3500,
+      "x": 3700,
       "y": 400,
       "width": 180,
       "height": 60
@@ -1220,8 +1292,8 @@
     {
       "id": "n_handoff_resume_actions",
       "type": "file",
-      "file": "Handoff Resume Actions (Art. 10 Gap, Independent FR Questions, Decree OCR).md",
-      "x": 3700,
+      "file": "Handoff Resume Actions and Qualified Review.md",
+      "x": 3900,
       "y": 400,
       "width": 180,
       "height": 60
@@ -1254,10 +1326,28 @@
       "height": 60
     },
     {
+      "id": "n_03_architecture_legal_document_lifecycle",
+      "type": "file",
+      "file": "Legal-Document-Lifecycle.md",
+      "x": 2900,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_legal_obligations_and_source_rights",
+      "type": "file",
+      "file": "Legal-Obligations-and-Source-Rights.md",
+      "x": 3100,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
       "id": "n_status_milestone_m0",
       "type": "file",
       "file": "M0 Milestone Governance and Project Foundation.md",
-      "x": 2900,
+      "x": 3300,
       "y": 480,
       "width": 180,
       "height": 60
@@ -1266,7 +1356,7 @@
       "id": "n_agents_mandatory_onboarding",
       "type": "file",
       "file": "Mandatory Onboarding & Handoff Protocol.md",
-      "x": 3100,
+      "x": 3500,
       "y": 480,
       "width": 180,
       "height": 60
@@ -1275,7 +1365,7 @@
       "id": "n_agents_subagent_governance",
       "type": "file",
       "file": "Multi-Agent & Subagent Policy.md",
-      "x": 3300,
+      "x": 3700,
       "y": 480,
       "width": 180,
       "height": 60
@@ -1284,7 +1374,7 @@
       "id": "n_conventions_naming_frontmatter",
       "type": "file",
       "file": "Naming & YAML Frontmatter Schema.md",
-      "x": 3500,
+      "x": 3900,
       "y": 480,
       "width": 180,
       "height": 60
@@ -1293,8 +1383,17 @@
       "id": "n_start_here_rag_traceability_principle",
       "type": "file",
       "file": "Official Moroccan Source Traceability Principle.md",
-      "x": 3700,
-      "y": 480,
+      "x": 2300,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_official_source_inventory",
+      "type": "file",
+      "file": "Official-Source-Inventory.md",
+      "x": 2500,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -1302,602 +1401,25 @@
       "id": "n_status_phase_0_exit_criteria",
       "type": "file",
       "file": "Phase 0 Exit Criteria.md",
-      "x": 2300,
-      "y": 560,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_decisions_open_decisions",
-      "type": "file",
-      "file": "Phase 0 Open Decisions List (11 Unresolved Areas).md",
-      "x": 2500,
-      "y": 560,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_conventions_research_architecture_templates",
-      "type": "file",
-      "file": "Research Provenance & Architecture Document Templates.md",
       "x": 2700,
       "y": 560,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_agents_retrieval_answer_quality",
+      "id": "n_03_architecture_phase_0_architecture_comparison",
       "type": "file",
-      "file": "Retrieval & Grounded Answer Quality Rules.md",
+      "file": "Phase-0-Architecture-Comparison.md",
       "x": 2900,
       "y": 560,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_index_retrieval_evals",
+      "id": "n_02_research_privacy_assessment",
       "type": "file",
-      "file": "Retrieval Benchmarks, Reviewed Passages & SQLite Indexes (08-ExperimentsRetrieval).md",
+      "file": "Privacy-Assessment.md",
       "x": 3100,
-      "y": 560,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_handoff_sms_boundary_draft_053_26",
-      "type": "file",
-      "file": "SMS Refusal Boundary Checks & Draft 053.26 Current-Law Restriction.md",
-      "x": 3300,
-      "y": 560,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_agents_security_git_workflow",
-      "type": "file",
-      "file": "Security, Engineering & Independent Git Rules.md",
-      "x": 3500,
-      "y": 560,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_reorg_plan_trash_dedup",
-      "type": "file",
-      "file": "Soft-Delete Deduplication Plan (_trash, ~56,670 Files).md",
-      "x": 3700,
-      "y": 560,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_reorg_plan_audit_baseline",
-      "type": "file",
-      "file": "Stage 1 Read-Only Audit Baseline (60,934 Files, 2,408 MB, 47 PDFs).md",
-      "x": 2300,
-      "y": 640,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_reorg_plan_stage2_verification",
-      "type": "file",
-      "file": "Stage 2 Execution & Post-Reorg Verification Protocol.md",
-      "x": 2500,
-      "y": 640,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_reorg_plan_exceptions_e1_e7",
-      "type": "file",
-      "file": "Structural Exceptions E-1 through E-7.md",
-      "x": 2700,
-      "y": 640,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_start_here_navigation_hub",
-      "type": "file",
-      "file": "Task-Oriented Daily Navigation Hub ('I want to...').md",
-      "x": 2900,
-      "y": 640,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_reorg_plan_type_home_mapping",
-      "type": "file",
-      "file": "Type-to-Home Folder Mapping & Proposed Vault Tree.md",
-      "x": 3100,
-      "y": 640,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_handoff_reorg_prototypes",
-      "type": "file",
-      "file": "Vault Reorganization & WebRAG Prototypes State.md",
-      "x": 3300,
-      "y": 640,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_status_corpus_experiment_metrics",
-      "type": "file",
-      "file": "Verified Corpus & Retrieval Metrics (47 PDFs, 5,355 Pages, 28 Passages).md",
-      "x": 3500,
-      "y": 640,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_index_web_rag_archive",
-      "type": "file",
-      "file": "Web Prototypes, RAG-Demo FastAPI Server & Archive (08-ExperimentsWeb, RAG-Demo, 09-Archive).md",
-      "x": 3700,
-      "y": 640,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "g2",
-      "type": "group",
-      "label": "Roadmap, Legal Research & Vault Structure",
-      "x": 4120,
-      "y": 0,
-      "width": 1760,
-      "height": 920,
-      "color": "3"
-    },
-    {
-      "id": "n_00_overview_readme_doc",
-      "type": "file",
-      "file": "00-Overview Index.md",
-      "x": 4140,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_readme_doc",
-      "type": "file",
-      "file": "01-Roadmap Index.md",
-      "x": 4340,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_02_research_readme_doc",
-      "type": "file",
-      "file": "02-Research Index.md",
-      "x": 4540,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_03_architecture_readme_doc",
-      "type": "file",
-      "file": "03-Architecture Index.md",
-      "x": 4740,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_05_documentation_readme_doc",
-      "type": "file",
-      "file": "05-Documentation Index.md",
-      "x": 4940,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_06_logs_readme_doc",
-      "type": "file",
-      "file": "06-Logs Index.md",
-      "x": 5140,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_eval_benchmark",
-      "type": "file",
-      "file": "200-Question Evaluation Benchmark & Release Gates.md",
-      "x": 5340,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_00_overview_folder_map_doc",
-      "type": "file",
-      "file": "ABRID Folder Map & Naming Rules.md",
-      "x": 5540,
-      "y": 80,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_05_documentation_legal_corpus_doc",
-      "type": "file",
-      "file": "ABRID Legal Corpus and Retrieval Guide.md",
-      "x": 4140,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_doc",
-      "type": "file",
-      "file": "ABRID Product & Engineering Roadmap.md",
-      "x": 4340,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_06_logs_changelog_reorg_doc",
-      "type": "file",
-      "file": "ABRID Vault Reorganization Changelog (2027-01-01).md",
-      "x": 4540,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_06_logs_changelog_reorg_dedup_cleanup",
-      "type": "file",
-      "file": "Authorized Duplicate & Retired Folder Deletion.md",
-      "x": 4740,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_05_documentation_legal_corpus_batch_01_inventory",
-      "type": "file",
-      "file": "Batch 01 Official Legal Corpus (47 PDFs, 5,355 Pages).md",
-      "x": 4940,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_02_research_data_protection_verification_bilingual_source_review",
-      "type": "file",
-      "file": "Bilingual Source Review (Law 09-08 Articles 7, 8, 9, 17, 19, 67).md",
-      "x": 5140,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_02_research_data_protection_verification_cndp_guidance",
-      "type": "file",
-      "file": "CNDP Direct-Marketing Guidance & Regulator Signals.md",
-      "x": 5340,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_02_research_data_protection_verification_doc",
-      "type": "file",
-      "file": "Data-Protection Edition Verification.md",
-      "x": 5540,
-      "y": 160,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_02_research_data_protection_verification_draft_053_26",
-      "type": "file",
-      "file": "Draft 053.26 & Parliamentary Proposals (272, 334) Amending Law 09-08.md",
-      "x": 4140,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_checkpoint_2026_12_29",
-      "type": "file",
-      "file": "Execution Checkpoint (2026-12-29) & First Vertical Slice.md",
-      "x": 4340,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_sms_use_case",
-      "type": "file",
-      "file": "First Citizen Workflow Advertising SMS Marketing Consent.md",
-      "x": 4540,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_02_research_data_protection_verification_french_decree_ocr",
-      "type": "file",
-      "file": "French Decree 2-09-165 Two-Column OCR Verification.md",
-      "x": 4740,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_05_documentation_legal_corpus_french_sms_demo",
-      "type": "file",
-      "file": "French SMS Web Demo & Public Wording Regression Checks.md",
-      "x": 4940,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_06_logs_changelog_reorg_graphify_integration",
-      "type": "file",
-      "file": "Graphify Knowledge Graph Integration & Agent Access.md",
-      "x": 5140,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_05_documentation_legal_corpus_grounded_sms_cli",
-      "type": "file",
-      "file": "Grounded CLI Answer Workflow for Advertising SMS (answer.py).md",
-      "x": 5340,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_hybrid_retrieval",
-      "type": "file",
-      "file": "Hybrid Retrieval, Structured Evidence Pack & Citation Validation.md",
-      "x": 5540,
-      "y": 240,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_00_overview_folder_map_immutable_legal_provenance",
-      "type": "file",
-      "file": "Immutable Legal Provenance Rule.md",
-      "x": 4140,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_02_research_data_protection_verification_decree_2_09_165",
-      "type": "file",
-      "file": "Implementing Decree 2-09-165 (21 May 2009, BO 5744).md",
-      "x": 4340,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_02_research_data_protection_verification_jury_supplemental_checks",
-      "type": "file",
-      "file": "Jury Prototype Review & Supplemental Retrieval Check.md",
-      "x": 4540,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_02_research_data_protection_verification_law_09_08",
-      "type": "file",
-      "file": "Law 09-08 (Dahir 1-09-15 of 18 Feb 2009).md",
-      "x": 4740,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_02_research_data_protection_verification_law_09_08_art_10",
-      "type": "file",
-      "file": "Law 09-08 Article 10 (Direct Marketing & Prior Consent).md",
-      "x": 4940,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_02_research_data_protection_verification_law_31_08_art_23_24",
-      "type": "file",
-      "file": "Law 31-08 Articles 23\u201324 (Consumer Advertising & Electronic Opt-Out).md",
-      "x": 5140,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_02_research_readme_law_09_08_reviews",
-      "type": "file",
-      "file": "Law-09-08-Reviews Visual Page-Review Evidence (11 PNGs).md",
-      "x": 5340,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_model_cost_routing",
-      "type": "file",
-      "file": "Model Provider Abstraction & Cost-Control Routing.md",
-      "x": 5540,
-      "y": 320,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_05_documentation_legal_corpus_edition_version_leads",
-      "type": "file",
-      "file": "Multi-Domain Legal Edition & Repeal Verification Leads.md",
-      "x": 4140,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_multilingual_strategy",
-      "type": "file",
-      "file": "Multilingual & Darija Query Strategy.md",
-      "x": 4340,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_05_documentation_legal_corpus_ocr_pipeline",
-      "type": "file",
-      "file": "OCR Pipeline Assessment (287 Pages Across 5 PDFs).md",
-      "x": 4540,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_ingestion_pipeline",
-      "type": "file",
-      "file": "Official-Source Strategy, Document Versioning & Article Segmentation Pipeline.md",
-      "x": 4740,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_05_documentation_legal_corpus_sqlite_retrieval_eval",
-      "type": "file",
-      "file": "Offline SQLite FTS5 + Multilingual MiniLM Hybrid Retrieval Experiment.md",
-      "x": 4940,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_open_decisions_completion",
-      "type": "file",
-      "file": "Open Decisions & Controlled Paid-Launch Completion Criteria.md",
-      "x": 5140,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_05_documentation_legal_corpus_extraction_quality",
-      "type": "file",
-      "file": "PDF Extraction & Quality Report (11,361 Candidate Chunks).md",
-      "x": 5340,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_phase_0",
-      "type": "file",
-      "file": "Phase 0 Product Definition and Project Foundation.md",
-      "x": 5540,
-      "y": 400,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_phase_1",
-      "type": "file",
-      "file": "Phase 1 Official-Source Discovery and Ingestion Foundation.md",
-      "x": 4140,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_phase_2",
-      "type": "file",
-      "file": "Phase 2 Retrieval Prototype.md",
-      "x": 4340,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_phase_3",
-      "type": "file",
-      "file": "Phase 3 Grounded Answer Generation.md",
-      "x": 4540,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_phase_4",
-      "type": "file",
-      "file": "Phase 4 Web Application and Private Alpha.md",
-      "x": 4740,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_phase_5",
-      "type": "file",
-      "file": "Phase 5 Quality, Safety, and Legal Review.md",
-      "x": 4940,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_phase_6_7_8",
-      "type": "file",
-      "file": "Phases 6\u20138 Public Beta, Production Launch & Evidence-Based Expansion.md",
-      "x": 5140,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_05_documentation_legal_corpus_repro_pipeline",
-      "type": "file",
-      "file": "PowerShell End-to-End Reproduction Pipeline (Python 3.12).md",
-      "x": 5340,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_06_logs_changelog_reorg_safety_git_prep",
-      "type": "file",
-      "file": "Pre-Reorg Safety Verification & Git Bundle Backups.md",
-      "x": 5540,
-      "y": 480,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_product_ux_billing",
-      "type": "file",
-      "file": "Product Interface, Feedback Review Queue & Subscription Hypotheses.md",
-      "x": 4140,
-      "y": 560,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_product_principles",
-      "type": "file",
-      "file": "Product Principles, V0 Scope & Explicit Non-Goals.md",
-      "x": 4340,
       "y": 560,
       "width": 180,
       "height": 60
@@ -1906,7 +1428,7 @@
       "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_system_architecture",
       "type": "file",
       "file": "Proposed Modular RAG System Architecture.md",
-      "x": 4540,
+      "x": 3300,
       "y": 560,
       "width": 180,
       "height": 60
@@ -1915,8 +1437,585 @@
       "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_data_api_model",
       "type": "file",
       "file": "Relational Data Model (18 Tables) & REST API v1 Outline.md",
-      "x": 4740,
+      "x": 3500,
       "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_conventions_research_architecture_templates",
+      "type": "file",
+      "file": "Research Provenance & Architecture Document Templates.md",
+      "x": 3700,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_retrieval_answer_quality",
+      "type": "file",
+      "file": "Retrieval & Grounded Answer Quality Rules.md",
+      "x": 3900,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_index_retrieval_evals",
+      "type": "file",
+      "file": "Retrieval Benchmarks, Reviewed Passages & SQLite Indexes (08-ExperimentsRetrieval).md",
+      "x": 2300,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_sms_vertical_slice",
+      "type": "file",
+      "file": "SMS-Vertical-Slice.md",
+      "x": 2500,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_security_git_workflow",
+      "type": "file",
+      "file": "Security, Engineering & Independent Git Rules.md",
+      "x": 2700,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_security_threat_model",
+      "type": "file",
+      "file": "Security-Threat-Model.md",
+      "x": 2900,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_reorg_plan_trash_dedup",
+      "type": "file",
+      "file": "Soft-Delete Deduplication Plan (_trash, ~56,670 Files).md",
+      "x": 3100,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_reorg_plan_audit_baseline",
+      "type": "file",
+      "file": "Stage 1 Read-Only Audit Baseline (60,934 Files, 2,408 MB, 47 PDFs).md",
+      "x": 3300,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_reorg_plan_stage2_verification",
+      "type": "file",
+      "file": "Stage 2 Execution & Post-Reorg Verification Protocol.md",
+      "x": 3500,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_reorg_plan_exceptions_e1_e7",
+      "type": "file",
+      "file": "Structural Exceptions E-1 through E-7.md",
+      "x": 3700,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_start_here_navigation_hub",
+      "type": "file",
+      "file": "Task-Oriented Daily Navigation Hub ('I want to...').md",
+      "x": 3900,
+      "y": 640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_governance_and_client_loading_three_installed_coding_client_instruction_paths",
+      "type": "file",
+      "file": "Three Installed Coding Client Instruction Paths.md",
+      "x": 2300,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_reorg_plan_type_home_mapping",
+      "type": "file",
+      "file": "Type-to-Home Folder Mapping & Proposed Vault Tree.md",
+      "x": 2500,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_handoff_reorg_prototypes",
+      "type": "file",
+      "file": "Vault Reorganization & WebRAG Prototypes State.md",
+      "x": 2700,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_status_corpus_experiment_metrics",
+      "type": "file",
+      "file": "Verified Corpus & Retrieval Metrics (47 PDFs, 5,355 Pages, 28 Passages).md",
+      "x": 2900,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_index_web_rag_archive",
+      "type": "file",
+      "file": "Web Prototypes, RAG-Demo FastAPI Server & Archive (08-ExperimentsWeb, RAG-Demo, 09-Archive).md",
+      "x": 3100,
+      "y": 720,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g2",
+      "type": "group",
+      "label": "Roadmap, Legal Research & Vault Structure",
+      "x": 4340,
+      "y": 0,
+      "width": 1760,
+      "height": 920,
+      "color": "3"
+    },
+    {
+      "id": "n_06_logs_readme_doc",
+      "type": "file",
+      "file": "06-Logs Index.md",
+      "x": 4360,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_eval_benchmark",
+      "type": "file",
+      "file": "200-Question Evaluation Benchmark & Release Gates.md",
+      "x": 4560,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_00_overview_folder_map_doc",
+      "type": "file",
+      "file": "ABRID Folder Map & Naming Rules.md",
+      "x": 4760,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_06_logs_changelog_reorg_doc",
+      "type": "file",
+      "file": "ABRID Vault Reorganization Changelog (2027-01-01).md",
+      "x": 4960,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_06_logs_changelog_reorg_dedup_cleanup",
+      "type": "file",
+      "file": "Authorized Duplicate & Retired Folder Deletion.md",
+      "x": 5160,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_legal_corpus_batch_01_inventory",
+      "type": "file",
+      "file": "Batch 01 Official Legal Corpus (47 PDFs, 5,355 Pages).md",
+      "x": 5360,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_data_protection_verification_bilingual_source_review",
+      "type": "file",
+      "file": "Bilingual Source Review (Law 09-08 Articles 7, 8, 9, 17, 19, 67).md",
+      "x": 5560,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_data_protection_verification_cndp_guidance",
+      "type": "file",
+      "file": "CNDP Direct-Marketing Guidance & Regulator Signals.md",
+      "x": 5760,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_article_10_applicability_consumer_and_telecom_sms_scope",
+      "type": "file",
+      "file": "Consumer and Telecom SMS Scope.md",
+      "x": 4360,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_data_protection_verification_draft_053_26",
+      "type": "file",
+      "file": "Draft 053.26 & Parliamentary Proposals (272, 334) Amending Law 09-08.md",
+      "x": 4560,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_article_10_applicability_draft_053_26_referral_evidence",
+      "type": "file",
+      "file": "Draft 053.26 Referral Evidence.md",
+      "x": 4760,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_checkpoint_2026_12_29",
+      "type": "file",
+      "file": "Execution Checkpoint (2027-01-01) and Verified Phase Evidence.md",
+      "x": 4960,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_sms_use_case",
+      "type": "file",
+      "file": "First Citizen Workflow Advertising SMS Marketing Consent.md",
+      "x": 5160,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_data_protection_verification_french_decree_ocr",
+      "type": "file",
+      "file": "French Decree 2-09-165 Two-Column OCR Verification.md",
+      "x": 5360,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_legal_corpus_french_sms_demo",
+      "type": "file",
+      "file": "French SMS Web Demo & Public Wording Regression Checks.md",
+      "x": 5560,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_06_logs_changelog_reorg_graphify_integration",
+      "type": "file",
+      "file": "Graphify Knowledge Graph Integration & Agent Access.md",
+      "x": 5760,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_legal_corpus_grounded_sms_cli",
+      "type": "file",
+      "file": "Grounded CLI Answer Workflow for Advertising SMS (answer.py).md",
+      "x": 4360,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_hybrid_retrieval",
+      "type": "file",
+      "file": "Hybrid Retrieval, Structured Evidence Pack & Citation Validation.md",
+      "x": 4560,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_legal_document_lifecycle_immutable_legal_edition_identity",
+      "type": "file",
+      "file": "Immutable Legal Edition Identity.md",
+      "x": 4760,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_00_overview_folder_map_immutable_legal_provenance",
+      "type": "file",
+      "file": "Immutable Legal Provenance Rule.md",
+      "x": 4960,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_data_protection_verification_decree_2_09_165",
+      "type": "file",
+      "file": "Implementing Decree 2-09-165 (21 May 2009, BO 5744).md",
+      "x": 5160,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_data_protection_verification_jury_supplemental_checks",
+      "type": "file",
+      "file": "Jury Prototype Review & Supplemental Retrieval Check.md",
+      "x": 5360,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_data_protection_verification_law_09_08",
+      "type": "file",
+      "file": "Law 09-08 (Dahir 1-09-15 of 18 Feb 2009).md",
+      "x": 5560,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_data_protection_verification_law_09_08_art_10",
+      "type": "file",
+      "file": "Law 09-08 Article 10 (Direct Marketing & Prior Consent).md",
+      "x": 5760,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_data_protection_verification_law_31_08_art_23_24",
+      "type": "file",
+      "file": "Law 31-08 Articles 23\u201324 (Consumer Advertising & Electronic Opt-Out).md",
+      "x": 4360,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_readme_law_09_08_reviews",
+      "type": "file",
+      "file": "Law-09-08-Reviews Visual Page-Review Evidence (11 PNGs).md",
+      "x": 4560,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_model_cost_routing",
+      "type": "file",
+      "file": "Model Provider Abstraction & Cost-Control Routing.md",
+      "x": 4760,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_legal_corpus_edition_version_leads",
+      "type": "file",
+      "file": "Multi-Domain Legal Edition & Repeal Verification Leads.md",
+      "x": 4960,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_multilingual_strategy",
+      "type": "file",
+      "file": "Multilingual & Darija Query Strategy.md",
+      "x": 5160,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_legal_corpus_ocr_pipeline",
+      "type": "file",
+      "file": "OCR Pipeline Assessment (287 Pages Across 5 PDFs).md",
+      "x": 5360,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_ingestion_pipeline",
+      "type": "file",
+      "file": "Official-Source Strategy, Document Versioning & Article Segmentation Pipeline.md",
+      "x": 5560,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_legal_corpus_sqlite_retrieval_eval",
+      "type": "file",
+      "file": "Offline SQLite FTS5 + Multilingual MiniLM Hybrid Retrieval Experiment.md",
+      "x": 5760,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_open_decisions_completion",
+      "type": "file",
+      "file": "Open Decisions & Controlled Paid-Launch Completion Criteria.md",
+      "x": 4360,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_legal_corpus_extraction_quality",
+      "type": "file",
+      "file": "PDF Extraction & Quality Report (11,361 Candidate Chunks).md",
+      "x": 4560,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_phase_0",
+      "type": "file",
+      "file": "Phase 0 Product Definition and Project Foundation.md",
+      "x": 4760,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_phase_1",
+      "type": "file",
+      "file": "Phase 1 Official-Source Discovery and Ingestion Foundation.md",
+      "x": 4960,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_phase_2",
+      "type": "file",
+      "file": "Phase 2 Retrieval Prototype.md",
+      "x": 5160,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_phase_3",
+      "type": "file",
+      "file": "Phase 3 Grounded Answer Generation.md",
+      "x": 5360,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_phase_4",
+      "type": "file",
+      "file": "Phase 4 Web Application and Private Alpha.md",
+      "x": 5560,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_phase_5",
+      "type": "file",
+      "file": "Phase 5 Quality, Safety, and Legal Review.md",
+      "x": 5760,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_phase_6_7_8",
+      "type": "file",
+      "file": "Phases 6\u20138 Public Beta, Production Launch & Evidence-Based Expansion.md",
+      "x": 4360,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_legal_corpus_repro_pipeline",
+      "type": "file",
+      "file": "PowerShell End-to-End Reproduction Pipeline (Python 3.12).md",
+      "x": 4560,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_06_logs_changelog_reorg_safety_git_prep",
+      "type": "file",
+      "file": "Pre-Reorg Safety Verification & Git Bundle Backups.md",
+      "x": 4760,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_product_ux_billing",
+      "type": "file",
+      "file": "Product Interface, Feedback Review Queue & Subscription Hypotheses.md",
+      "x": 4960,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_product_principles",
+      "type": "file",
+      "file": "Product Principles, V0 Scope & Explicit Non-Goals.md",
+      "x": 5160,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_legal_document_lifecycle_provision_level_legal_lifecycle_events",
+      "type": "file",
+      "file": "Provision-Level Legal Lifecycle Events.md",
+      "x": 5360,
+      "y": 480,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_article_10_applicability_qualified_moroccan_article_10_review",
+      "type": "file",
+      "file": "Qualified Moroccan Article 10 Review.md",
+      "x": 5560,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -1924,8 +2023,8 @@
       "id": "n_06_logs_changelog_reorg_research_brand_moves",
       "type": "file",
       "file": "Research Review PNGs & Brand Asset Reorganization.md",
-      "x": 4940,
-      "y": 560,
+      "x": 5760,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -1933,7 +2032,7 @@
       "id": "n_02_research_data_protection_verification_retrieval_abstention_check",
       "type": "file",
       "file": "Retrieval Abstention Check (Cosine 0.35 Cutoff).md",
-      "x": 5140,
+      "x": 4360,
       "y": 560,
       "width": 180,
       "height": 60
@@ -1942,7 +2041,7 @@
       "id": "n_05_documentation_legal_corpus_sms_boundary_checks",
       "type": "file",
       "file": "SMS Boundary & Out-of-Scope Refusal Checks (2027-01-01).md",
-      "x": 5340,
+      "x": 4560,
       "y": 560,
       "width": 180,
       "height": 60
@@ -1951,7 +2050,7 @@
       "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_compliance_workstream",
       "type": "file",
       "file": "Security, Privacy & Legal Compliance Workstream (Law 09-08, Law 66-23, Law 31-08).md",
-      "x": 5540,
+      "x": 4760,
       "y": 560,
       "width": 180,
       "height": 60
@@ -1960,8 +2059,8 @@
       "id": "n_06_logs_changelog_reorg_soft_delete_and_path_fixes",
       "type": "file",
       "file": "Soft-Deletion to _trash & PathDocumentation Updates.md",
-      "x": 4140,
-      "y": 640,
+      "x": 4960,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -1969,8 +2068,8 @@
       "id": "n_01_roadmap_abrid_product_and_engineering_roadmap_testing_observability",
       "type": "file",
       "file": "Testing Strategy, Observability Metrics & Risk Mitigations.md",
-      "x": 4340,
-      "y": 640,
+      "x": 5160,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -1978,8 +2077,8 @@
       "id": "n_00_overview_folder_map_top_level_structure",
       "type": "file",
       "file": "Top-Level Vault Folder Structure (00-Overview to 09-Archive & graphify-out).md",
-      "x": 4540,
-      "y": 640,
+      "x": 5360,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -1987,8 +2086,8 @@
       "id": "n_00_overview_folder_map_placement_naming_rules",
       "type": "file",
       "file": "Vault Placement & Naming Rules.md",
-      "x": 4740,
-      "y": 640,
+      "x": 5560,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -1996,8 +2095,8 @@
       "id": "n_06_logs_changelog_reorg_web_rag_archive_moves",
       "type": "file",
       "file": "Web Prototypes, RAG-Demo & Archive Relocation.md",
-      "x": 4940,
-      "y": 640,
+      "x": 5760,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -2005,7 +2104,7 @@
       "id": "n_06_logs_changelog_reorg_workspace_consolidation",
       "type": "file",
       "file": "Workspace Consolidation (rag-workspace & rag-graphify into Abrid).md",
-      "x": 5140,
+      "x": 4360,
       "y": 640,
       "width": 180,
       "height": 60
@@ -2014,7 +2113,7 @@
       "id": "g3",
       "type": "group",
       "label": "Local RAG Server & Hybrid Mark Scripts",
-      "x": 5960,
+      "x": 6180,
       "y": 0,
       "width": 1760,
       "height": 820,
@@ -2024,7 +2123,7 @@
       "id": "n_08_experiments_rag_demo_test_rag_ragtest_test_gemini_flow",
       "type": "file",
       "file": "dot-test_gemini_flow().md",
-      "x": 5980,
+      "x": 6200,
       "y": 80,
       "width": 180,
       "height": 60
@@ -2033,7 +2132,7 @@
       "id": "n_08_experiments_rag_demo_test_rag_ragtest_test_legal_chat_uses_reviewed_local_index",
       "type": "file",
       "file": "dot-test_legal_chat_uses_reviewed_local_index().md",
-      "x": 6180,
+      "x": 6400,
       "y": 80,
       "width": 180,
       "height": 60
@@ -2042,7 +2141,7 @@
       "id": "n_08_experiments_rag_demo_test_rag_ragtest_test_local_flow",
       "type": "file",
       "file": "dot-test_local_flow().md",
-      "x": 6380,
+      "x": 6600,
       "y": 80,
       "width": 180,
       "height": 60
@@ -2051,7 +2150,7 @@
       "id": "n_08_experiments_rag_demo_test_rag_ragtest_test_pdf_pages_and_chunk_overlap",
       "type": "file",
       "file": "dot-test_pdf_pages_and_chunk_overlap().md",
-      "x": 6580,
+      "x": 6800,
       "y": 80,
       "width": 180,
       "height": 60
@@ -2060,7 +2159,7 @@
       "id": "n_basemodel",
       "type": "file",
       "file": "BaseModel.md",
-      "x": 6780,
+      "x": 7000,
       "y": 80,
       "width": 180,
       "height": 60
@@ -2069,7 +2168,16 @@
       "id": "n_08_experiments_rag_demo_rag_app_legalquestion",
       "type": "file",
       "file": "LegalQuestion.md",
-      "x": 6980,
+      "x": 7200,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_security_threat_model_offline_legal_api_question_boundary",
+      "type": "file",
+      "file": "Offline Legal API Question Boundary.md",
+      "x": 7400,
       "y": 80,
       "width": 180,
       "height": 60
@@ -2078,7 +2186,7 @@
       "id": "n_08_experiments_rag_demo_rag_app_question",
       "type": "file",
       "file": "Question.md",
-      "x": 7180,
+      "x": 7600,
       "y": 80,
       "width": 180,
       "height": 60
@@ -2087,8 +2195,8 @@
       "id": "n_08_experiments_rag_demo_test_rag_ragtest",
       "type": "file",
       "file": "RagTest.md",
-      "x": 7380,
-      "y": 80,
+      "x": 6200,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -2096,7 +2204,7 @@
       "id": "n_request",
       "type": "file",
       "file": "Request.md",
-      "x": 5980,
+      "x": 6400,
       "y": 160,
       "width": 180,
       "height": 60
@@ -2105,7 +2213,7 @@
       "id": "n_07_resources_brand_scripts_abrid_hybrid_v2",
       "type": "file",
       "file": "abrid-hybrid-v2.py.md",
-      "x": 6180,
+      "x": 6600,
       "y": 160,
       "width": 180,
       "height": 60
@@ -2114,7 +2222,7 @@
       "id": "n_08_experiments_rag_demo_rag_app_ask",
       "type": "file",
       "file": "ask().md",
-      "x": 6380,
+      "x": 6800,
       "y": 160,
       "width": 180,
       "height": 60
@@ -2123,7 +2231,7 @@
       "id": "n_08_experiments_rag_demo_test_rag_ragtest_test_local_flow_ask",
       "type": "file",
       "file": "ask()_1.md",
-      "x": 6580,
+      "x": 7000,
       "y": 160,
       "width": 180,
       "height": 60
@@ -2132,7 +2240,7 @@
       "id": "n_08_experiments_rag_demo_rag_app_ask_legal",
       "type": "file",
       "file": "ask_legal().md",
-      "x": 6780,
+      "x": 7200,
       "y": 160,
       "width": 180,
       "height": 60
@@ -2141,7 +2249,7 @@
       "id": "n_08_experiments_rag_demo_rag_app_chat",
       "type": "file",
       "file": "chat().md",
-      "x": 6980,
+      "x": 7400,
       "y": 160,
       "width": 180,
       "height": 60
@@ -2150,7 +2258,7 @@
       "id": "n_08_experiments_rag_demo_rag_app_connect",
       "type": "file",
       "file": "connect().md",
-      "x": 7180,
+      "x": 7600,
       "y": 160,
       "width": 180,
       "height": 60
@@ -2159,8 +2267,8 @@
       "id": "n_contextlib",
       "type": "file",
       "file": "contextlib.md",
-      "x": 7380,
-      "y": 160,
+      "x": 6200,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -2168,7 +2276,7 @@
       "id": "n_08_experiments_rag_demo_rag_app_embed",
       "type": "file",
       "file": "embed().md",
-      "x": 5980,
+      "x": 6400,
       "y": 240,
       "width": 180,
       "height": 60
@@ -2177,7 +2285,7 @@
       "id": "n_08_experiments_rag_demo_test_rag_ragtest_test_local_flow_embeddings",
       "type": "file",
       "file": "embeddings().md",
-      "x": 6180,
+      "x": 6600,
       "y": 240,
       "width": 180,
       "height": 60
@@ -2186,7 +2294,7 @@
       "id": "n_08_experiments_rag_demo_rag_app_extract",
       "type": "file",
       "file": "extract()_1.md",
-      "x": 6380,
+      "x": 6800,
       "y": 240,
       "width": 180,
       "height": 60
@@ -2195,7 +2303,7 @@
       "id": "n_fastapi",
       "type": "file",
       "file": "fastapi.md",
-      "x": 6580,
+      "x": 7000,
       "y": 240,
       "width": 180,
       "height": 60
@@ -2204,7 +2312,7 @@
       "id": "n_fastapi_responses",
       "type": "file",
       "file": "fastapi_responses.md",
-      "x": 6780,
+      "x": 7200,
       "y": 240,
       "width": 180,
       "height": 60
@@ -2213,7 +2321,7 @@
       "id": "n_fastapi_staticfiles",
       "type": "file",
       "file": "fastapi_staticfiles.md",
-      "x": 6980,
+      "x": 7400,
       "y": 240,
       "width": 180,
       "height": 60
@@ -2222,7 +2330,7 @@
       "id": "n_fastapi_testclient",
       "type": "file",
       "file": "fastapi_testclient.md",
-      "x": 7180,
+      "x": 7600,
       "y": 240,
       "width": 180,
       "height": 60
@@ -2231,8 +2339,8 @@
       "id": "n_08_experiments_rag_demo_test_rag_ragtest_test_gemini_flow_gemini",
       "type": "file",
       "file": "gemini().md",
-      "x": 7380,
-      "y": 240,
+      "x": 6200,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -2240,7 +2348,7 @@
       "id": "n_08_experiments_rag_demo_rag_app_gemini_embed",
       "type": "file",
       "file": "gemini_embed().md",
-      "x": 5980,
+      "x": 6400,
       "y": 320,
       "width": 180,
       "height": 60
@@ -2249,7 +2357,7 @@
       "id": "n_08_experiments_rag_demo_rag_app_gemini_request",
       "type": "file",
       "file": "gemini_request().md",
-      "x": 6180,
+      "x": 6600,
       "y": 320,
       "width": 180,
       "height": 60
@@ -2258,7 +2366,7 @@
       "id": "n_08_experiments_rag_demo_rag_app_generate",
       "type": "file",
       "file": "generate().md",
-      "x": 6380,
+      "x": 6800,
       "y": 320,
       "width": 180,
       "height": 60
@@ -2267,7 +2375,7 @@
       "id": "n_get",
       "type": "file",
       "file": "get.md",
-      "x": 6580,
+      "x": 7000,
       "y": 320,
       "width": 180,
       "height": 60
@@ -2276,7 +2384,7 @@
       "id": "n_08_experiments_rag_demo_test_rag_ragtest_test_local_flow_hive",
       "type": "file",
       "file": "hive().md",
-      "x": 6780,
+      "x": 7200,
       "y": 320,
       "width": 180,
       "height": 60
@@ -2285,7 +2393,7 @@
       "id": "n_08_experiments_rag_demo_rag_app_home",
       "type": "file",
       "file": "home().md",
-      "x": 6980,
+      "x": 7400,
       "y": 320,
       "width": 180,
       "height": 60
@@ -2294,7 +2402,7 @@
       "id": "n_httpx",
       "type": "file",
       "file": "httpx.md",
-      "x": 7180,
+      "x": 7600,
       "y": 320,
       "width": 180,
       "height": 60
@@ -2303,8 +2411,8 @@
       "id": "n_08_experiments_rag_demo_rag_app_index_source",
       "type": "file",
       "file": "index_source().md",
-      "x": 7380,
-      "y": 320,
+      "x": 6200,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -2312,7 +2420,7 @@
       "id": "n_io",
       "type": "file",
       "file": "io.md",
-      "x": 5980,
+      "x": 6400,
       "y": 400,
       "width": 180,
       "height": 60
@@ -2321,7 +2429,7 @@
       "id": "n_08_experiments_rag_demo_rag_app_legal_chat",
       "type": "file",
       "file": "legal_chat().md",
-      "x": 6180,
+      "x": 6600,
       "y": 400,
       "width": 180,
       "height": 60
@@ -2330,7 +2438,7 @@
       "id": "n_math",
       "type": "file",
       "file": "math.md",
-      "x": 6380,
+      "x": 6800,
       "y": 400,
       "width": 180,
       "height": 60
@@ -2339,7 +2447,7 @@
       "id": "n_08_experiments_rag_demo_rag_app_normalize_vector",
       "type": "file",
       "file": "normalize_vector().md",
-      "x": 6580,
+      "x": 7000,
       "y": 400,
       "width": 180,
       "height": 60
@@ -2348,7 +2456,7 @@
       "id": "n_07_resources_brand_scripts_abrid_hybrid_v2_offset",
       "type": "file",
       "file": "offset().md",
-      "x": 6780,
+      "x": 7200,
       "y": 400,
       "width": 180,
       "height": 60
@@ -2357,7 +2465,7 @@
       "id": "n_os",
       "type": "file",
       "file": "os.md",
-      "x": 6980,
+      "x": 7400,
       "y": 400,
       "width": 180,
       "height": 60
@@ -2366,7 +2474,7 @@
       "id": "n_post",
       "type": "file",
       "file": "post.md",
-      "x": 7180,
+      "x": 7600,
       "y": 400,
       "width": 180,
       "height": 60
@@ -2375,8 +2483,8 @@
       "id": "n_08_experiments_rag_demo_rag_app_provider_request",
       "type": "file",
       "file": "provider_request().md",
-      "x": 7380,
-      "y": 400,
+      "x": 6200,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -2384,7 +2492,7 @@
       "id": "n_pydantic",
       "type": "file",
       "file": "pydantic.md",
-      "x": 5980,
+      "x": 6400,
       "y": 480,
       "width": 180,
       "height": 60
@@ -2393,7 +2501,7 @@
       "id": "n_pypdf",
       "type": "file",
       "file": "pypdf.md",
-      "x": 6180,
+      "x": 6600,
       "y": 480,
       "width": 180,
       "height": 60
@@ -2402,7 +2510,7 @@
       "id": "n_pypdf_errors",
       "type": "file",
       "file": "pypdf_errors.md",
-      "x": 6380,
+      "x": 6800,
       "y": 480,
       "width": 180,
       "height": 60
@@ -2411,7 +2519,7 @@
       "id": "n_pypdf_generic",
       "type": "file",
       "file": "pypdf_generic.md",
-      "x": 6580,
+      "x": 7000,
       "y": 480,
       "width": 180,
       "height": 60
@@ -2420,7 +2528,7 @@
       "id": "n_08_experiments_rag_demo_rag_app",
       "type": "file",
       "file": "rag_app.py.md",
-      "x": 6780,
+      "x": 7200,
       "y": 480,
       "width": 180,
       "height": 60
@@ -2429,7 +2537,7 @@
       "id": "n_08_experiments_rag_demo_rag_app_reviewed_legal_answer",
       "type": "file",
       "file": "reviewed_legal_answer().md",
-      "x": 6980,
+      "x": 7400,
       "y": 480,
       "width": 180,
       "height": 60
@@ -2438,7 +2546,7 @@
       "id": "n_07_resources_brand_scripts_abrid_hybrid_v2_segment",
       "type": "file",
       "file": "segment().md",
-      "x": 7180,
+      "x": 7600,
       "y": 480,
       "width": 180,
       "height": 60
@@ -2447,8 +2555,8 @@
       "id": "n_starlette_concurrency",
       "type": "file",
       "file": "starlette_concurrency.md",
-      "x": 7380,
-      "y": 480,
+      "x": 6200,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -2456,7 +2564,16 @@
       "id": "n_starlette_middleware_trustedhost",
       "type": "file",
       "file": "starlette_middleware_trustedhost.md",
-      "x": 5980,
+      "x": 6400,
+      "y": 560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_subprocess",
+      "type": "file",
+      "file": "subprocess.md",
+      "x": 6600,
       "y": 560,
       "width": 180,
       "height": 60
@@ -2465,7 +2582,7 @@
       "id": "n_07_resources_brand_scripts_abrid_hybrid_v2_segment_tangent",
       "type": "file",
       "file": "tangent().md",
-      "x": 6180,
+      "x": 6800,
       "y": 560,
       "width": 180,
       "height": 60
@@ -2474,7 +2591,7 @@
       "id": "n_08_experiments_rag_demo_test_rag",
       "type": "file",
       "file": "test_rag.py.md",
-      "x": 6380,
+      "x": 7000,
       "y": 560,
       "width": 180,
       "height": 60
@@ -2483,7 +2600,7 @@
       "id": "n_typing",
       "type": "file",
       "file": "typing.md",
-      "x": 6580,
+      "x": 7200,
       "y": 560,
       "width": 180,
       "height": 60
@@ -2492,7 +2609,7 @@
       "id": "n_08_experiments_rag_demo_rag_app_upload",
       "type": "file",
       "file": "upload().md",
-      "x": 6780,
+      "x": 7400,
       "y": 560,
       "width": 180,
       "height": 60
@@ -2501,7 +2618,7 @@
       "id": "n_08_experiments_rag_demo_test_rag_ragtest_test_local_flow_upload",
       "type": "file",
       "file": "upload()_1.md",
-      "x": 6980,
+      "x": 7600,
       "y": 560,
       "width": 180,
       "height": 60
@@ -2510,8 +2627,8 @@
       "id": "g4",
       "type": "group",
       "label": "Presentations & Render Pipeline",
-      "x": 0,
-      "y": 1200,
+      "x": 8020,
+      "y": 0,
       "width": 1540,
       "height": 820,
       "color": "5"
@@ -2520,8 +2637,8 @@
       "id": "n_07_resources_presentations_deck_build_build_a",
       "type": "file",
       "file": "A.md",
-      "x": 20,
-      "y": 1280,
+      "x": 8040,
+      "y": 80,
       "width": 180,
       "height": 60
     },
@@ -2529,8 +2646,8 @@
       "id": "n_07_resources_presentations_deck_build_build_c",
       "type": "file",
       "file": "C.md",
-      "x": 220,
-      "y": 1280,
+      "x": 8240,
+      "y": 80,
       "width": 180,
       "height": 60
     },
@@ -2538,8 +2655,8 @@
       "id": "n_07_resources_presentations_deck_build_build_canonical_img",
       "type": "file",
       "file": "CANONICAL_IMG.md",
-      "x": 420,
-      "y": 1280,
+      "x": 8440,
+      "y": 80,
       "width": 180,
       "height": 60
     },
@@ -2547,8 +2664,8 @@
       "id": "n_07_resources_presentations_deck_build_simple_canonical_img",
       "type": "file",
       "file": "CANONICAL_IMG_1.md",
-      "x": 620,
-      "y": 1280,
+      "x": 8640,
+      "y": 80,
       "width": 180,
       "height": 60
     },
@@ -2556,8 +2673,8 @@
       "id": "n_07_resources_presentations_deck_build_build_repo",
       "type": "file",
       "file": "REPO.md",
-      "x": 820,
-      "y": 1280,
+      "x": 8840,
+      "y": 80,
       "width": 180,
       "height": 60
     },
@@ -2565,8 +2682,8 @@
       "id": "n_07_resources_presentations_deck_build_simple_repo",
       "type": "file",
       "file": "REPO_1.md",
-      "x": 1020,
-      "y": 1280,
+      "x": 9040,
+      "y": 80,
       "width": 180,
       "height": 60
     },
@@ -2574,8 +2691,8 @@
       "id": "n_07_resources_brand_scripts_abrid_render",
       "type": "file",
       "file": "abrid-render.mjs.md",
-      "x": 1220,
-      "y": 1280,
+      "x": 9240,
+      "y": 80,
       "width": 180,
       "height": 60
     },
@@ -2583,8 +2700,8 @@
       "id": "n_07_resources_presentations_deck_build_simple_assets",
       "type": "file",
       "file": "assets.md",
-      "x": 20,
-      "y": 1360,
+      "x": 8040,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -2592,8 +2709,8 @@
       "id": "n_07_resources_presentations_deck_build_build_box",
       "type": "file",
       "file": "box().md",
-      "x": 220,
-      "y": 1360,
+      "x": 8240,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -2601,8 +2718,8 @@
       "id": "n_07_resources_presentations_deck_build_build",
       "type": "file",
       "file": "build.mjs.md",
-      "x": 420,
-      "y": 1360,
+      "x": 8440,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -2610,8 +2727,8 @@
       "id": "n_07_resources_presentations_deck_build_finalize_builddir",
       "type": "file",
       "file": "buildDir.md",
-      "x": 620,
-      "y": 1360,
+      "x": 8640,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -2619,8 +2736,8 @@
       "id": "n_07_resources_presentations_deck_build_capture",
       "type": "file",
       "file": "capture.mjs.md",
-      "x": 820,
-      "y": 1360,
+      "x": 8840,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -2628,8 +2745,8 @@
       "id": "n_07_resources_brand_scripts_abrid_render_chrome",
       "type": "file",
       "file": "chrome.md",
-      "x": 1020,
-      "y": 1360,
+      "x": 9040,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -2637,8 +2754,8 @@
       "id": "n_07_resources_presentations_deck_build_capture_chrome",
       "type": "file",
       "file": "chrome_1.md",
-      "x": 1220,
-      "y": 1360,
+      "x": 9240,
+      "y": 160,
       "width": 180,
       "height": 60
     },
@@ -2646,8 +2763,8 @@
       "id": "n_07_resources_presentations_deck_build_build_draft",
       "type": "file",
       "file": "draft.md",
-      "x": 20,
-      "y": 1440,
+      "x": 8040,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -2655,8 +2772,8 @@
       "id": "n_07_resources_presentations_deck_build_finalize",
       "type": "file",
       "file": "finalize.mjs.md",
-      "x": 220,
-      "y": 1440,
+      "x": 8240,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -2664,8 +2781,8 @@
       "id": "n_07_resources_presentations_deck_build_build_footer",
       "type": "file",
       "file": "footer().md",
-      "x": 420,
-      "y": 1440,
+      "x": 8440,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -2673,8 +2790,8 @@
       "id": "n_07_resources_presentations_deck_build_build_img",
       "type": "file",
       "file": "img().md",
-      "x": 620,
-      "y": 1440,
+      "x": 8640,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -2682,8 +2799,8 @@
       "id": "n_07_resources_presentations_deck_build_build_item",
       "type": "file",
       "file": "item().md",
-      "x": 820,
-      "y": 1440,
+      "x": 8840,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -2691,8 +2808,8 @@
       "id": "n_07_resources_presentations_deck_build_simple_line",
       "type": "file",
       "file": "line.md",
-      "x": 1020,
-      "y": 1440,
+      "x": 9040,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -2700,8 +2817,8 @@
       "id": "n_07_resources_presentations_deck_build_build_none",
       "type": "file",
       "file": "none.md",
-      "x": 1220,
-      "y": 1440,
+      "x": 9240,
+      "y": 240,
       "width": 180,
       "height": 60
     },
@@ -2709,8 +2826,8 @@
       "id": "n_07_resources_presentations_deck_build_build_notes",
       "type": "file",
       "file": "notes().md",
-      "x": 20,
-      "y": 1520,
+      "x": 8040,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -2718,8 +2835,8 @@
       "id": "n_07_resources_presentations_deck_build_build_out",
       "type": "file",
       "file": "out.md",
-      "x": 220,
-      "y": 1520,
+      "x": 8240,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -2727,8 +2844,8 @@
       "id": "n_07_resources_presentations_deck_build_simple_out",
       "type": "file",
       "file": "out_1.md",
-      "x": 420,
-      "y": 1520,
+      "x": 8440,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -2736,8 +2853,8 @@
       "id": "n_07_resources_presentations_deck_build_build_p",
       "type": "file",
       "file": "p.md",
-      "x": 620,
-      "y": 1520,
+      "x": 8640,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -2745,8 +2862,8 @@
       "id": "n_07_resources_presentations_deck_build_simple_p",
       "type": "file",
       "file": "p_1.md",
-      "x": 820,
-      "y": 1520,
+      "x": 8840,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -2754,8 +2871,8 @@
       "id": "n_07_resources_presentations_deck_build_simple_page",
       "type": "file",
       "file": "page().md",
-      "x": 1020,
-      "y": 1520,
+      "x": 9040,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -2763,8 +2880,8 @@
       "id": "n_07_resources_presentations_deck_build_simple_picture",
       "type": "file",
       "file": "picture().md",
-      "x": 1220,
-      "y": 1520,
+      "x": 9240,
+      "y": 320,
       "width": 180,
       "height": 60
     },
@@ -2772,8 +2889,8 @@
       "id": "n_07_resources_presentations_deck_build_finalize_presdir",
       "type": "file",
       "file": "presDir.md",
-      "x": 20,
-      "y": 1600,
+      "x": 8040,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -2781,8 +2898,8 @@
       "id": "n_ref_node_child_process",
       "type": "file",
       "file": "ref_node_child_process.md",
-      "x": 220,
-      "y": 1600,
+      "x": 8240,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -2790,8 +2907,8 @@
       "id": "n_ref_node_fs",
       "type": "file",
       "file": "ref_node_fs.md",
-      "x": 420,
-      "y": 1600,
+      "x": 8440,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -2799,8 +2916,8 @@
       "id": "n_ref_node_module",
       "type": "file",
       "file": "ref_node_module.md",
-      "x": 620,
-      "y": 1600,
+      "x": 8640,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -2808,8 +2925,8 @@
       "id": "n_ref_node_os",
       "type": "file",
       "file": "ref_node_os.md",
-      "x": 820,
-      "y": 1600,
+      "x": 8840,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -2817,8 +2934,8 @@
       "id": "n_ref_node_path",
       "type": "file",
       "file": "ref_node_path.md",
-      "x": 1020,
-      "y": 1600,
+      "x": 9040,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -2826,8 +2943,8 @@
       "id": "n_ref_node_url",
       "type": "file",
       "file": "ref_node_url.md",
-      "x": 1220,
-      "y": 1600,
+      "x": 9240,
+      "y": 400,
       "width": 180,
       "height": 60
     },
@@ -2835,8 +2952,8 @@
       "id": "n_ref_sharp",
       "type": "file",
       "file": "ref_sharp.md",
-      "x": 20,
-      "y": 1680,
+      "x": 8040,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -2844,8 +2961,8 @@
       "id": "n_07_resources_brand_scripts_abrid_render_render",
       "type": "file",
       "file": "render().md",
-      "x": 220,
-      "y": 1680,
+      "x": 8240,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -2853,8 +2970,8 @@
       "id": "n_07_resources_presentations_deck_build_simple_require",
       "type": "file",
       "file": "require.md",
-      "x": 420,
-      "y": 1680,
+      "x": 8440,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -2862,8 +2979,8 @@
       "id": "n_07_resources_brand_scripts_abrid_render_root",
       "type": "file",
       "file": "root.md",
-      "x": 620,
-      "y": 1680,
+      "x": 8640,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -2871,8 +2988,8 @@
       "id": "n_07_resources_presentations_deck_build_simple_sharp",
       "type": "file",
       "file": "sharp.md",
-      "x": 820,
-      "y": 1680,
+      "x": 8840,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -2880,8 +2997,8 @@
       "id": "n_07_resources_presentations_deck_build_simple",
       "type": "file",
       "file": "simple.mjs.md",
-      "x": 1020,
-      "y": 1680,
+      "x": 9040,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -2889,8 +3006,8 @@
       "id": "n_07_resources_presentations_deck_build_capture_sleep",
       "type": "file",
       "file": "sleep().md",
-      "x": 1220,
-      "y": 1680,
+      "x": 9240,
+      "y": 480,
       "width": 180,
       "height": 60
     },
@@ -2898,8 +3015,8 @@
       "id": "n_07_resources_presentations_deck_build_build_slide",
       "type": "file",
       "file": "slide().md",
-      "x": 20,
-      "y": 1760,
+      "x": 8040,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -2907,8 +3024,8 @@
       "id": "n_07_resources_presentations_deck_build_simple_text",
       "type": "file",
       "file": "text().md",
-      "x": 220,
-      "y": 1760,
+      "x": 8240,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -2916,8 +3033,8 @@
       "id": "n_07_resources_presentations_deck_build_build_txt",
       "type": "file",
       "file": "txt().md",
-      "x": 420,
-      "y": 1760,
+      "x": 8440,
+      "y": 560,
       "width": 180,
       "height": 60
     },
@@ -2925,7 +3042,7 @@
       "id": "g5",
       "type": "group",
       "label": "Corpus Docs, Brand & Web Experiments",
-      "x": 2280,
+      "x": 0,
       "y": 1200,
       "width": 1540,
       "height": 720,
@@ -2935,7 +3052,7 @@
       "id": "n_04_development_readme_module",
       "type": "file",
       "file": "04-Development Core Legal Processing Directory.md",
-      "x": 2300,
+      "x": 20,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -2944,7 +3061,7 @@
       "id": "n_07_resources_readme_hub",
       "type": "file",
       "file": "07-Resources Hub (Legal-Corpus, Brand, Presentations).md",
-      "x": 2500,
+      "x": 220,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -2953,7 +3070,7 @@
       "id": "n_08_experiments_readme_hub",
       "type": "file",
       "file": "08-Experiments Directory (Retrieval, Web, RAG-Demo).md",
-      "x": 2700,
+      "x": 420,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -2962,7 +3079,7 @@
       "id": "n_08_experiments_web_readme_hub",
       "type": "file",
       "file": "08-Experiments Web Prototypes Overview.md",
-      "x": 2900,
+      "x": 620,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -2971,7 +3088,7 @@
       "id": "n_07_resources_brand_readme_assets_hub",
       "type": "file",
       "file": "ABRID Brand Assets Canonical Home.md",
-      "x": 3100,
+      "x": 820,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -2980,16 +3097,7 @@
       "id": "n_07_resources_brand_readme_mascot",
       "type": "file",
       "file": "ABRID Mascot Artwork (12 Unique PNGs + 1 Animation MP4).md",
-      "x": 3300,
-      "y": 1280,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_07_resources_presentations_readme_decks",
-      "type": "file",
-      "file": "ABRID Project Journey Slide Decks (15-Slide Full & 6-Slide Simple .pptx).md",
-      "x": 3500,
+      "x": 1020,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -2998,8 +3106,8 @@
       "id": "n_08_experiments_web_index_directory",
       "type": "file",
       "file": "ABRID Web Prototypes Visual HTML Directory (08-ExperimentsWebindex.html).md",
-      "x": 2300,
-      "y": 1360,
+      "x": 1220,
+      "y": 1280,
       "width": 180,
       "height": 60
     },
@@ -3007,7 +3115,7 @@
       "id": "n_08_experiments_web_readme_landing_page_repo",
       "type": "file",
       "file": "Abrid Landing Page Nested Repo (houssamzakiAbrid-landing-page hero.html, legal.html, chat.html, abrid-loader.html).md",
-      "x": 2500,
+      "x": 20,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3016,7 +3124,7 @@
       "id": "n_08_experiments_rag_demo_readme_server",
       "type": "file",
       "file": "Abrid RAG Prototype Server (rag_app.py, Abrid-FR.cmd, test_rag.py).md",
-      "x": 2700,
+      "x": 220,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3025,7 +3133,7 @@
       "id": "n_08_experiments_web_alwayzz_index_app",
       "type": "file",
       "file": "Alwayzz React 19  Vite  Tailwind Landing Concept (srcmain.jsx, Inter + Source Serif 4).md",
-      "x": 2900,
+      "x": 420,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3034,7 +3142,7 @@
       "id": "n_07_resources_legal_corpus_batch_01_readme_manifest_receipts",
       "type": "file",
       "file": "Batch 01 Acquisition Manifest & Byte-Pinning Receipts (manifest.csv, receipts).md",
-      "x": 3100,
+      "x": 620,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3043,7 +3151,7 @@
       "id": "n_07_resources_legal_corpus_batch_01_readme_redistribution_abr015",
       "type": "file",
       "file": "Batch 01 Git Exclusion & ABR-015 Public Redistribution Rights Tracking.md",
-      "x": 3300,
+      "x": 820,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3052,7 +3160,7 @@
       "id": "n_07_resources_brand_readme_scripts",
       "type": "file",
       "file": "Brand Generator Scripts (abrid-build.py, abrid-hybrid.py, abrid-hybrid-v2.py, abrid-lock.py, abrid-render.mjs) & Najma 212 Glyphs.md",
-      "x": 3500,
+      "x": 1020,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3061,8 +3169,8 @@
       "id": "n_08_experiments_web_brand_showcase_loader_component",
       "type": "file",
       "file": "Brand Showcase Particle-Morphing Loader (loader.css, abrid-particle riverparallelaccent SVG).md",
-      "x": 2300,
-      "y": 1440,
+      "x": 1220,
+      "y": 1360,
       "width": 180,
       "height": 60
     },
@@ -3070,7 +3178,7 @@
       "id": "n_08_experiments_web_brand_showcase_index_page",
       "type": "file",
       "file": "Brand Showcase Static Page (River Bend + Parallel Study 07, styles.css, ForestIvory Colorways).md",
-      "x": 2500,
+      "x": 20,
       "y": 1440,
       "width": 180,
       "height": 60
@@ -3079,7 +3187,7 @@
       "id": "n_08_experiments_rag_demo_readme_document_upload_demo",
       "type": "file",
       "file": "Document Upload RAG Demo (chat.html, Gemini EmbeddingsGeneration, Hive deepseek-v4.1-flash-1214, rug.sqlite3).md",
-      "x": 2700,
+      "x": 220,
       "y": 1440,
       "width": 180,
       "height": 60
@@ -3088,7 +3196,7 @@
       "id": "n_04_development_document_processor_requirements_core_stack",
       "type": "file",
       "file": "Document-Processor Core Dependency Stack (PyMuPDF==1.26.7).md",
-      "x": 2900,
+      "x": 420,
       "y": 1440,
       "width": 180,
       "height": 60
@@ -3096,8 +3204,8 @@
     {
       "id": "n_04_development_document_processor_requirements_lock_pinned_stack",
       "type": "file",
-      "file": "Document-Processor Pinned Lock Stack (31 packages PyMuPDF, fastembed, onnxruntime, numpy, huggingface_hub, httpx==0.29.0, tokenizers, PyYAML).md",
-      "x": 3100,
+      "file": "Document-Processor Pinned Lock Stack (31 packages PyMuPDF, fastembed, onnxruntime, numpy, huggingface_hub, httpx==0.29.0, t_29f69d59.md",
+      "x": 620,
       "y": 1440,
       "width": 180,
       "height": 60
@@ -3106,7 +3214,7 @@
       "id": "n_04_development_readme_document_processor",
       "type": "file",
       "file": "Document-Processor Pipeline (acquire, process, ocr_sample, retrieve, evaluate, verify, answer).md",
-      "x": 3300,
+      "x": 820,
       "y": 1440,
       "width": 180,
       "height": 60
@@ -3115,7 +3223,7 @@
       "id": "n_04_development_document_processor_requirements_semantic_stack",
       "type": "file",
       "file": "Document-Processor Semantic Dependency Stack (fastembed==0.7.4).md",
-      "x": 3500,
+      "x": 1020,
       "y": 1440,
       "width": 180,
       "height": 60
@@ -3124,16 +3232,25 @@
       "id": "n_04_development_readme_unit_test_suite",
       "type": "file",
       "file": "Document-Processor Unit Test Suite (20 tests test_pipeline.py, test_answer.py).md",
-      "x": 2300,
-      "y": 1520,
+      "x": 1220,
+      "y": 1440,
       "width": 180,
       "height": 60
     },
     {
       "id": "n_08_experiments_retrieval_readme_benchmarks",
       "type": "file",
-      "file": "Edition-Scoped Retrieval Benchmarks (4 Question Sets, 10 Evaluation Runs).md",
-      "x": 2500,
+      "file": "Edition-Scoped Retrieval Benchmarks and Local Indexes.md",
+      "x": 20,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_answer_ux_french_legal_answer_browser_verification",
+      "type": "file",
+      "file": "French Legal Answer Browser Verification.md",
+      "x": 220,
       "y": 1520,
       "width": 180,
       "height": 60
@@ -3142,7 +3259,7 @@
       "id": "n_08_experiments_rag_demo_readme_french_legal_demo",
       "type": "file",
       "file": "French SMS Legal Demo (legal.html - apilegalask, 2009 Article 10 & CNDP Guidance, Current-Law Refusal).md",
-      "x": 2700,
+      "x": 420,
       "y": 1520,
       "width": 180,
       "height": 60
@@ -3151,16 +3268,7 @@
       "id": "n_07_resources_brand_readme_identity_study",
       "type": "file",
       "file": "Identity Study 01-06 (Initial LogoWordmark Studies & OFL.txt).md",
-      "x": 2900,
-      "y": 1520,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_07_resources_readme_legal_corpus_immutability",
-      "type": "file",
-      "file": "Immutable Moroccan Legal Corpus Policy (Never Edit Official Sources).md",
-      "x": 3100,
+      "x": 620,
       "y": 1520,
       "width": 180,
       "height": 60
@@ -3169,7 +3277,7 @@
       "id": "n_08_experiments_rag_demo_sample_source_juniper_lab",
       "type": "file",
       "file": "Juniper Lab Equipment Loans Sample Fixture (5-Day Field Recorder Loan).md",
-      "x": 3300,
+      "x": 820,
       "y": 1520,
       "width": 180,
       "height": 60
@@ -3178,7 +3286,7 @@
       "id": "n_07_resources_legal_corpus_batch_01_readme_corpus",
       "type": "file",
       "file": "Legal Corpus Batch 01 (47 PDF Editions 35 Arabic, 12 French; 5,355 Pages).md",
-      "x": 3500,
+      "x": 1020,
       "y": 1520,
       "width": 180,
       "height": 60
@@ -3187,8 +3295,8 @@
       "id": "n_04_development_readme_legal_corpus_doc_ref",
       "type": "file",
       "file": "Legal-Corpus Setup & Reproduction Guide (05-DocumentationLegal-Corpus.md).md",
-      "x": 2300,
-      "y": 1600,
+      "x": 1220,
+      "y": 1520,
       "width": 180,
       "height": 60
     },
@@ -3196,7 +3304,7 @@
       "id": "n_08_experiments_retrieval_readme_sqlite_indexes",
       "type": "file",
       "file": "Local SQLite Retrieval Indexes (Keyword dce7b92658ab7dd4.sqlite & Hybrid 989e821f5ea08e92.sqlite).md",
-      "x": 2500,
+      "x": 20,
       "y": 1600,
       "width": 180,
       "height": 60
@@ -3205,7 +3313,7 @@
       "id": "n_08_experiments_rag_demo_readme_loopback_security",
       "type": "file",
       "file": "Loopback-Only Server Binding Rationale (Shared Index, No Sign-In).md",
-      "x": 2700,
+      "x": 220,
       "y": 1600,
       "width": 180,
       "height": 60
@@ -3214,7 +3322,7 @@
       "id": "n_07_resources_presentations_readme_deck_assets",
       "type": "file",
       "file": "Presentation-Only Deck Assets (10 WebsiteChat Captures, jury.png, rug.png).md",
-      "x": 2900,
+      "x": 420,
       "y": 1600,
       "width": 180,
       "height": 60
@@ -3223,7 +3331,7 @@
       "id": "n_07_resources_presentations_readme_deck_build",
       "type": "file",
       "file": "Presentations Deck-Build Pipeline (build.mjs, simple.mjs, finalize.mjs, capture.mjs).md",
-      "x": 3100,
+      "x": 620,
       "y": 1600,
       "width": 180,
       "height": 60
@@ -3232,7 +3340,7 @@
       "id": "n_08_experiments_rag_demo_requirements_stack",
       "type": "file",
       "file": "RAG-Demo Dependency Stack (fastapi==0.170.4, uvicorn==0.58.0, httpx==0.29.0, pypdf==7.3.1).md",
-      "x": 3300,
+      "x": 820,
       "y": 1600,
       "width": 180,
       "height": 60
@@ -3241,7 +3349,7 @@
       "id": "n_08_experiments_retrieval_readme_reviewed_passages",
       "type": "file",
       "file": "Reviewed Legal Passages (reviewed-passages.json 28 Page-Checked Passages).md",
-      "x": 3500,
+      "x": 1020,
       "y": 1600,
       "width": 180,
       "height": 60
@@ -3250,8 +3358,8 @@
       "id": "n_08_experiments_web_brand_showcase_index_svg_sprite",
       "type": "file",
       "file": "River Bend + Parallel SVG Sprite (abrid-logo, abrid-symbol).md",
-      "x": 2300,
-      "y": 1680,
+      "x": 1220,
+      "y": 1600,
       "width": 180,
       "height": 60
     },
@@ -3259,7 +3367,7 @@
       "id": "n_07_resources_brand_readme_river_bend",
       "type": "file",
       "file": "River-Bend Brand Study (Approved Study 06 Masters, Icons, Mockups).md",
-      "x": 2500,
+      "x": 20,
       "y": 1680,
       "width": 180,
       "height": 60
@@ -3268,7 +3376,7 @@
       "id": "n_07_resources_brand_readme_river_parallel_v1",
       "type": "file",
       "file": "River-Parallel Brand Study (Study 07 v1 Hybrid Mark).md",
-      "x": 2700,
+      "x": 220,
       "y": 1680,
       "width": 180,
       "height": 60
@@ -3277,7 +3385,7 @@
       "id": "n_07_resources_brand_readme_river_parallel_v2",
       "type": "file",
       "file": "River-Parallel-v2 Brand Study (Study 07 v2 Offset-Curve Hybrid Mark).md",
-      "x": 2900,
+      "x": 420,
       "y": 1680,
       "width": 180,
       "height": 60
@@ -3286,7 +3394,7 @@
       "id": "n_07_resources_legal_corpus_batch_01_readme_source_registry",
       "type": "file",
       "file": "Source Registry & Official Sources Inventory (document-registry.csv, official-sources.csv).md",
-      "x": 3100,
+      "x": 620,
       "y": 1680,
       "width": 180,
       "height": 60
@@ -3295,7 +3403,7 @@
       "id": "n_08_experiments_web_loader_versions_two_element_abrid_loader_component",
       "type": "file",
       "file": "Two-Element ABRID SVG Loader Prototype (abrid-loader.css, abrid-mark + 16 abrid-dot circles).md",
-      "x": 3300,
+      "x": 820,
       "y": 1680,
       "width": 180,
       "height": 60
@@ -3304,7 +3412,7 @@
       "id": "n_08_experiments_web_readme_screenshots",
       "type": "file",
       "file": "Web UI Screenshots (5 PNGs chat-mobile, chat-motion, legal-qa-3203901440).md",
-      "x": 3500,
+      "x": 1020,
       "y": 1680,
       "width": 180,
       "height": 60
@@ -3312,18 +3420,379 @@
     {
       "id": "g6",
       "type": "group",
+      "label": "Backlog",
+      "x": 2280,
+      "y": 1200,
+      "width": 1540,
+      "height": 720,
+      "color": "1"
+    },
+    {
+      "id": "n_backlog_abr_003",
+      "type": "file",
+      "file": "ABR-003 Reconcile Roadmap and Project Status.md",
+      "x": 2300,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_backlog_abr_004",
+      "type": "file",
+      "file": "ABR-004 Define First Target User and Workflow.md",
+      "x": 2500,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_backlog_abr_005",
+      "type": "file",
+      "file": "ABR-005 Inventory Authoritative Moroccan Legal Sources.md",
+      "x": 2700,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_backlog_abr_006",
+      "type": "file",
+      "file": "ABR-006 Define Legal Document Provenance and Lifecycle.md",
+      "x": 2900,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_backlog_abr_007_014_015",
+      "type": "file",
+      "file": "ABR-007  ABR-014  ABR-015 Privacy, Security Threat Model & Legal Rights.md",
+      "x": 3100,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_backlog_abr_008",
+      "type": "file",
+      "file": "ABR-008 Specify the First Vertical Slice.md",
+      "x": 3300,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_backlog_abr_009",
+      "type": "file",
+      "file": "ABR-009 Build the Initial Evaluation Set.md",
+      "x": 3500,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_backlog_abr_010",
+      "type": "file",
+      "file": "ABR-010 Compare Architecture Options.md",
+      "x": 2300,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_backlog_p2_tasks",
+      "type": "file",
+      "file": "ABR-011  ABR-012  ABR-013 Answer UX, Deployment & Business Validation (P2).md",
+      "x": 2500,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_mission_boundary",
+      "type": "file",
+      "file": "ABRID Mission & Legal-Information Boundary.md",
+      "x": 2700,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_sms_vertical_slice_advertising_sms_acceptance_checks",
+      "type": "file",
+      "file": "Advertising SMS Acceptance Checks.md",
+      "x": 2900,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_official_source_inventory_authenticity_and_source_refresh",
+      "type": "file",
+      "file": "Authenticity and Source Refresh.md",
+      "x": 3100,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_privacy_assessment_cli_and_upload_personal_data_flow",
+      "type": "file",
+      "file": "CLI and Upload Personal Data Flow.md",
+      "x": 3300,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_decisions_d_003",
+      "type": "file",
+      "file": "D-003 Initial Product Direction (Morocco-First).md",
+      "x": 3500,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_decisions_d_004",
+      "type": "file",
+      "file": "D-004 Information, Not Legal Representation.md",
+      "x": 2300,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_decisions_d_005",
+      "type": "file",
+      "file": "D-005 Roadmap Technology Choices Remain Proposals.md",
+      "x": 2500,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_decisions_d_007",
+      "type": "file",
+      "file": "D-007 Local Retrieval Experiment (SQLite FTS5 + MiniLM ONNX).md",
+      "x": 2700,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_decisions_d_009_phase_0_baselines_and_production_selection",
+      "type": "file",
+      "file": "D-009 Phase 0 Baselines and Production Selection.md",
+      "x": 2900,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_security_threat_model_defensive_validation_and_incident_ownership",
+      "type": "file",
+      "file": "Defensive Validation and Incident Ownership.md",
+      "x": 3100,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_legal_obligations_and_source_rights_edition_level_reuse_clearance",
+      "type": "file",
+      "file": "Edition-Level Reuse Clearance.md",
+      "x": 3300,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_sms_vertical_slice_edition_scoped_sms_citation_and_abstention_contract",
+      "type": "file",
+      "file": "Edition-Scoped SMS Citation and Abstention Contract.md",
+      "x": 3500,
+      "y": 1440,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_deployment_and_observability_environment_and_index_promotion_gates",
+      "type": "file",
+      "file": "Environment and Index Promotion Gates.md",
+      "x": 2300,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_business_assumptions_validation_exploratory_citizen_needs_validation",
+      "type": "file",
+      "file": "Exploratory Citizen Needs Validation.md",
+      "x": 2500,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_official_source_inventory_fifteen_official_source_access_points",
+      "type": "file",
+      "file": "Fifteen Official Source Access Points.md",
+      "x": 2700,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_08_experiments_retrieval_french_citizen_evaluation_french_candidate_retrieval_and_answer_results",
+      "type": "file",
+      "file": "French Candidate Retrieval and Answer Results.md",
+      "x": 2900,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_08_experiments_retrieval_french_citizen_evaluation_frozen_french_citizen_question_candidate_set",
+      "type": "file",
+      "file": "Frozen French Citizen Question Candidate Set.md",
+      "x": 3100,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_answer_ux_grounded_answer_presentation_and_accessibility",
+      "type": "file",
+      "file": "Grounded Answer Presentation and Accessibility.md",
+      "x": 3300,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_business_assumptions_validation_hypothetical_free_plus_and_pro_pricing",
+      "type": "file",
+      "file": "Hypothetical Free Plus and Pro Pricing.md",
+      "x": 3500,
+      "y": 1520,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_07_resources_readme_legal_corpus_immutability",
+      "type": "file",
+      "file": "Immutable Moroccan Legal Corpus Policy (Never Edit Official Sources).md",
+      "x": 2300,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_phase_0_architecture_comparison_local_keyword_and_hybrid_lookup_measurements",
+      "type": "file",
+      "file": "Local Keyword and Hybrid Lookup Measurements.md",
+      "x": 2500,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_legal_obligations_and_source_rights_moroccan_legal_information_product_obligations",
+      "type": "file",
+      "file": "Moroccan Legal Information Product Obligations.md",
+      "x": 2700,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_decisions_open_decisions",
+      "type": "file",
+      "file": "Phase 0 Open Decisions List (11 Unresolved Areas).md",
+      "x": 2900,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_deployment_and_observability_pilot_cost_scenarios_and_cost_per_grounded_answer",
+      "type": "file",
+      "file": "Pilot Cost Scenarios and Cost per Grounded Answer.md",
+      "x": 3100,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_phase_0_architecture_comparison_production_architecture_selection_gates",
+      "type": "file",
+      "file": "Production Architecture Selection Gates.md",
+      "x": 3300,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_privacy_assessment_proposed_retention_and_data_rights_controls",
+      "type": "file",
+      "file": "Proposed Retention and Data Rights Controls.md",
+      "x": 3500,
+      "y": 1600,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_handoff_sms_boundary_draft_053_26",
+      "type": "file",
+      "file": "SMS Refusal Boundary Checks & Draft 053.26 Current-Law Restriction.md",
+      "x": 2300,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_deployment_and_observability_source_freshness_and_answer_quality_signals",
+      "type": "file",
+      "file": "Source Freshness and Answer Quality Signals.md",
+      "x": 2500,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_security_threat_model_untrusted_upload_evidence_boundary",
+      "type": "file",
+      "file": "Untrusted Upload Evidence Boundary.md",
+      "x": 2700,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_deployment_and_observability_verified_local_sqlite_backup_and_restore",
+      "type": "file",
+      "file": "Verified Local SQLite Backup and Restore.md",
+      "x": 2900,
+      "y": 1680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g7",
+      "type": "group",
       "label": "Alwayzz React Prototype",
-      "x": 4120,
+      "x": 4340,
       "y": 1200,
       "width": 1320,
       "height": 720,
-      "color": "1"
+      "color": "2"
     },
     {
       "id": "n_ref_tailwindcss_vite",
       "type": "file",
       "file": "@tailwindcssvite.md",
-      "x": 4140,
+      "x": 4360,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -3332,7 +3801,7 @@
       "id": "n_08_experiments_web_alwayzz_package_devdependencies_tailwindcss_vite",
       "type": "file",
       "file": "@tailwindcssvite@4.1.13.md",
-      "x": 4340,
+      "x": 4560,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -3341,7 +3810,7 @@
       "id": "n_ref_vitejs_plugin_react",
       "type": "file",
       "file": "@vitejsplugin-react.md",
-      "x": 4540,
+      "x": 4760,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -3350,7 +3819,7 @@
       "id": "n_08_experiments_web_alwayzz_package_devdependencies_vitejs_plugin_react",
       "type": "file",
       "file": "@vitejsplugin-react@5.0.2.md",
-      "x": 4740,
+      "x": 4960,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -3359,7 +3828,7 @@
       "id": "n_08_experiments_web_alwayzz_src_main_app",
       "type": "file",
       "file": "App().md",
-      "x": 4940,
+      "x": 5160,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -3368,7 +3837,7 @@
       "id": "n_08_experiments_web_alwayzz_src_main_wordmark",
       "type": "file",
       "file": "Wordmark().md",
-      "x": 5140,
+      "x": 5360,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -3377,7 +3846,7 @@
       "id": "n_08_experiments_web_alwayzz_package_scripts_build",
       "type": "file",
       "file": "build.md",
-      "x": 4140,
+      "x": 4360,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3386,7 +3855,7 @@
       "id": "n_08_experiments_web_alwayzz_package_dependencies",
       "type": "file",
       "file": "dependencies.md",
-      "x": 4340,
+      "x": 4560,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3395,7 +3864,7 @@
       "id": "n_08_experiments_web_alwayzz_package_scripts_dev",
       "type": "file",
       "file": "dev.md",
-      "x": 4540,
+      "x": 4760,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3404,7 +3873,7 @@
       "id": "n_08_experiments_web_alwayzz_package_devdependencies",
       "type": "file",
       "file": "devDependencies.md",
-      "x": 4740,
+      "x": 4960,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3413,7 +3882,7 @@
       "id": "n_ref_lucide_react",
       "type": "file",
       "file": "lucide-react.md",
-      "x": 4940,
+      "x": 5160,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3422,7 +3891,7 @@
       "id": "n_08_experiments_web_alwayzz_package_dependencies_lucide_react",
       "type": "file",
       "file": "lucide-react@0.544.0.md",
-      "x": 5140,
+      "x": 5360,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3431,7 +3900,7 @@
       "id": "n_08_experiments_web_alwayzz_src_main",
       "type": "file",
       "file": "main.jsx.md",
-      "x": 4140,
+      "x": 4360,
       "y": 1440,
       "width": 180,
       "height": 60
@@ -3440,7 +3909,7 @@
       "id": "n_08_experiments_web_alwayzz_src_main_menuitems",
       "type": "file",
       "file": "menuItems.md",
-      "x": 4340,
+      "x": 4560,
       "y": 1440,
       "width": 180,
       "height": 60
@@ -3449,7 +3918,7 @@
       "id": "n_08_experiments_web_alwayzz_package_name",
       "type": "file",
       "file": "name.md",
-      "x": 4540,
+      "x": 4760,
       "y": 1440,
       "width": 180,
       "height": 60
@@ -3458,7 +3927,7 @@
       "id": "n_08_experiments_web_alwayzz_package",
       "type": "file",
       "file": "package.json.md",
-      "x": 4740,
+      "x": 4960,
       "y": 1440,
       "width": 180,
       "height": 60
@@ -3467,7 +3936,7 @@
       "id": "n_08_experiments_web_alwayzz_src_main_panelcopy",
       "type": "file",
       "file": "panelCopy.md",
-      "x": 4940,
+      "x": 5160,
       "y": 1440,
       "width": 180,
       "height": 60
@@ -3476,7 +3945,7 @@
       "id": "n_08_experiments_web_alwayzz_package_scripts_preview",
       "type": "file",
       "file": "preview.md",
-      "x": 5140,
+      "x": 5360,
       "y": 1440,
       "width": 180,
       "height": 60
@@ -3485,7 +3954,7 @@
       "id": "n_08_experiments_web_alwayzz_package_private",
       "type": "file",
       "file": "private.md",
-      "x": 4140,
+      "x": 4360,
       "y": 1520,
       "width": 180,
       "height": 60
@@ -3494,7 +3963,7 @@
       "id": "n_ref_react",
       "type": "file",
       "file": "react.md",
-      "x": 4340,
+      "x": 4560,
       "y": 1520,
       "width": 180,
       "height": 60
@@ -3503,7 +3972,7 @@
       "id": "n_ref_react_dom",
       "type": "file",
       "file": "react-dom.md",
-      "x": 4540,
+      "x": 4760,
       "y": 1520,
       "width": 180,
       "height": 60
@@ -3512,7 +3981,7 @@
       "id": "n_08_experiments_web_alwayzz_package_dependencies_react_dom",
       "type": "file",
       "file": "react-dom@19.1.1.md",
-      "x": 4740,
+      "x": 4960,
       "y": 1520,
       "width": 180,
       "height": 60
@@ -3521,7 +3990,7 @@
       "id": "n_08_experiments_web_alwayzz_package_dependencies_react",
       "type": "file",
       "file": "react@19.1.1.md",
-      "x": 4940,
+      "x": 5160,
       "y": 1520,
       "width": 180,
       "height": 60
@@ -3530,7 +3999,7 @@
       "id": "n_ref:stylesheet:08-Experiments/Web/alwayzz/src/styles.css",
       "type": "file",
       "file": "refstylesheet08-ExperimentsWebalwayzzsrcstyles.css.md",
-      "x": 5140,
+      "x": 5360,
       "y": 1520,
       "width": 180,
       "height": 60
@@ -3539,7 +4008,7 @@
       "id": "n_08_experiments_web_alwayzz_package_scripts",
       "type": "file",
       "file": "scripts.md",
-      "x": 4140,
+      "x": 4360,
       "y": 1600,
       "width": 180,
       "height": 60
@@ -3548,7 +4017,7 @@
       "id": "n_08_experiments_web_alwayzz_src_main_app_showpanel",
       "type": "file",
       "file": "showPanel().md",
-      "x": 4340,
+      "x": 4560,
       "y": 1600,
       "width": 180,
       "height": 60
@@ -3557,7 +4026,7 @@
       "id": "n_ref_tailwindcss",
       "type": "file",
       "file": "tailwindcss.md",
-      "x": 4540,
+      "x": 4760,
       "y": 1600,
       "width": 180,
       "height": 60
@@ -3566,7 +4035,7 @@
       "id": "n_08_experiments_web_alwayzz_package_devdependencies_tailwindcss",
       "type": "file",
       "file": "tailwindcss@4.1.13.md",
-      "x": 4740,
+      "x": 4960,
       "y": 1600,
       "width": 180,
       "height": 60
@@ -3575,7 +4044,7 @@
       "id": "n_08_experiments_web_alwayzz_package_type",
       "type": "file",
       "file": "type.md",
-      "x": 4940,
+      "x": 5160,
       "y": 1600,
       "width": 180,
       "height": 60
@@ -3584,7 +4053,7 @@
       "id": "n_08_experiments_web_alwayzz_package_version",
       "type": "file",
       "file": "version.md",
-      "x": 5140,
+      "x": 5360,
       "y": 1600,
       "width": 180,
       "height": 60
@@ -3593,7 +4062,7 @@
       "id": "n_ref_vite",
       "type": "file",
       "file": "vite.md",
-      "x": 4140,
+      "x": 4360,
       "y": 1680,
       "width": 180,
       "height": 60
@@ -3602,7 +4071,7 @@
       "id": "n_08_experiments_web_alwayzz_vite_config",
       "type": "file",
       "file": "vite.config.js.md",
-      "x": 4340,
+      "x": 4560,
       "y": 1680,
       "width": 180,
       "height": 60
@@ -3611,26 +4080,26 @@
       "id": "n_08_experiments_web_alwayzz_package_devdependencies_vite",
       "type": "file",
       "file": "vite@7.1.5.md",
-      "x": 4540,
+      "x": 4760,
       "y": 1680,
       "width": 180,
       "height": 60
     },
     {
-      "id": "g7",
+      "id": "g8",
       "type": "group",
       "label": "Brand Identity SVG Generator",
-      "x": 5960,
+      "x": 6180,
       "y": 1200,
       "width": 880,
       "height": 420,
-      "color": "2"
+      "color": "3"
     },
     {
       "id": "n_07_resources_brand_scripts_abrid_build",
       "type": "file",
       "file": "abrid-build.py.md",
-      "x": 5980,
+      "x": 6200,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -3639,7 +4108,7 @@
       "id": "n_07_resources_brand_scripts_abrid_build_compact",
       "type": "file",
       "file": "compact().md",
-      "x": 6180,
+      "x": 6400,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -3648,7 +4117,7 @@
       "id": "n_html",
       "type": "file",
       "file": "html.md",
-      "x": 6380,
+      "x": 6600,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -3657,7 +4126,7 @@
       "id": "n_07_resources_brand_scripts_abrid_build_logo",
       "type": "file",
       "file": "logo().md",
-      "x": 6580,
+      "x": 6800,
       "y": 1280,
       "width": 180,
       "height": 60
@@ -3666,7 +4135,7 @@
       "id": "n_07_resources_brand_scripts_abrid_build_place",
       "type": "file",
       "file": "place().md",
-      "x": 5980,
+      "x": 6200,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3675,7 +4144,7 @@
       "id": "n_07_resources_brand_scripts_abrid_build_rect",
       "type": "file",
       "file": "rect().md",
-      "x": 6180,
+      "x": 6400,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3684,7 +4153,7 @@
       "id": "n_07_resources_brand_scripts_abrid_build_save",
       "type": "file",
       "file": "save().md",
-      "x": 6380,
+      "x": 6600,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3693,7 +4162,7 @@
       "id": "n_07_resources_brand_scripts_abrid_build_svg",
       "type": "file",
       "file": "svg().md",
-      "x": 6580,
+      "x": 6800,
       "y": 1360,
       "width": 180,
       "height": 60
@@ -3702,7 +4171,7 @@
       "id": "n_07_resources_brand_scripts_abrid_build_symbol",
       "type": "file",
       "file": "symbol()_1.md",
-      "x": 5980,
+      "x": 6200,
       "y": 1440,
       "width": 180,
       "height": 60
@@ -3711,7 +4180,7 @@
       "id": "n_07_resources_brand_scripts_abrid_build_txt",
       "type": "file",
       "file": "txt()_1.md",
-      "x": 6180,
+      "x": 6400,
       "y": 1440,
       "width": 180,
       "height": 60
@@ -3720,27 +4189,27 @@
       "id": "n_07_resources_brand_scripts_abrid_build_word",
       "type": "file",
       "file": "word().md",
-      "x": 6380,
+      "x": 6600,
       "y": 1440,
       "width": 180,
       "height": 60
     },
     {
-      "id": "g8",
+      "id": "g9",
       "type": "group",
       "label": "SMS Answer Grounding Tests",
-      "x": 0,
-      "y": 2100,
+      "x": 8020,
+      "y": 1200,
       "width": 660,
       "height": 420,
-      "color": "3"
+      "color": "4"
     },
     {
       "id": "n_04_development_document_processor_test_answer_answertests_test_abstentions_and_exclusions_do_not_retrieve_or_cite",
       "type": "file",
       "file": "dot-test_abstentions_and_exclusions_do_not_retrieve_or_cite().md",
-      "x": 20,
-      "y": 2180,
+      "x": 8040,
+      "y": 1280,
       "width": 180,
       "height": 60
     },
@@ -3748,8 +4217,8 @@
       "id": "n_04_development_document_processor_test_answer_answertests_test_french_demo_refuses_uncovered_topics_in_french",
       "type": "file",
       "file": "dot-test_french_demo_refuses_uncovered_topics_in_french().md",
-      "x": 220,
-      "y": 2180,
+      "x": 8240,
+      "y": 1280,
       "width": 180,
       "height": 60
     },
@@ -3757,8 +4226,8 @@
       "id": "n_04_development_document_processor_test_answer_answertests_test_misleading_premises_keep_rule_and_narrow_exception",
       "type": "file",
       "file": "dot-test_misleading_premises_keep_rule_and_narrow_exception().md",
-      "x": 420,
-      "y": 2180,
+      "x": 8440,
+      "y": 1280,
       "width": 180,
       "height": 60
     },
@@ -3766,8 +4235,8 @@
       "id": "n_04_development_document_processor_test_answer_answertests_test_missing_reviewed_article_abstains",
       "type": "file",
       "file": "dot-test_missing_reviewed_article_abstains().md",
-      "x": 20,
-      "y": 2260,
+      "x": 8040,
+      "y": 1360,
       "width": 180,
       "height": 60
     },
@@ -3775,8 +4244,8 @@
       "id": "n_04_development_document_processor_test_answer_answertests_test_multilingual_sms_boundaries",
       "type": "file",
       "file": "dot-test_multilingual_sms_boundaries().md",
-      "x": 220,
-      "y": 2260,
+      "x": 8240,
+      "y": 1360,
       "width": 180,
       "height": 60
     },
@@ -3784,8 +4253,8 @@
       "id": "n_04_development_document_processor_test_answer_answertests_test_supported_questions_require_citations_and_date",
       "type": "file",
       "file": "dot-test_supported_questions_require_citations_and_date().md",
-      "x": 420,
-      "y": 2260,
+      "x": 8440,
+      "y": 1360,
       "width": 180,
       "height": 60
     },
@@ -3793,8 +4262,8 @@
       "id": "n_04_development_document_processor_test_answer_answertests_test_text_or_source_change_abstains",
       "type": "file",
       "file": "dot-test_text_or_source_change_abstains().md",
-      "x": 20,
-      "y": 2340,
+      "x": 8040,
+      "y": 1440,
       "width": 180,
       "height": 60
     },
@@ -3802,8 +4271,8 @@
       "id": "n_04_development_document_processor_test_answer_answertests",
       "type": "file",
       "file": "AnswerTests.md",
-      "x": 220,
-      "y": 2340,
+      "x": 8240,
+      "y": 1440,
       "width": 180,
       "height": 60
     },
@@ -3811,119 +4280,625 @@
       "id": "n_04_development_document_processor_answer_answer",
       "type": "file",
       "file": "answer().md",
-      "x": 420,
-      "y": 2340,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "g9",
-      "type": "group",
-      "label": "Brand Lockup PowerShell Renderer",
-      "x": 2280,
-      "y": 2100,
-      "width": 600,
-      "height": 400,
-      "color": "4"
-    },
-    {
-      "id": "n_07_resources_brand_scripts_abrid_lock_render",
-      "type": "file",
-      "file": "abrid-lock-render.ps1.md",
-      "x": 2300,
-      "y": 2180,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_07_resources_brand_scripts_abrid_lock_render_brushfor",
-      "type": "file",
-      "file": "brushFor()_1.md",
-      "x": 2500,
-      "y": 2180,
-      "width": 180,
-      "height": 60
-    },
-    {
-      "id": "n_07_resources_brand_scripts_abrid_lock_render_drawnode",
-      "type": "file",
-      "file": "drawNode()_1.md",
-      "x": 2300,
-      "y": 2260,
+      "x": 8440,
+      "y": 1440,
       "width": 180,
       "height": 60
     },
     {
       "id": "g10",
       "type": "group",
-      "label": "Brand PNG PowerShell Renderer",
-      "x": 4120,
-      "y": 2100,
-      "width": 600,
+      "label": "Deployment And Observability",
+      "x": 0,
+      "y": 2000,
+      "width": 660,
       "height": 400,
       "color": "5"
     },
     {
-      "id": "n_07_resources_brand_scripts_abrid_png",
+      "id": "n_03_architecture_deployment_and_observability_backup_recovery_and_deletion",
       "type": "file",
-      "file": "abrid-png.ps1.md",
-      "x": 4140,
-      "y": 2180,
+      "file": "Backup, recovery and deletion.md",
+      "x": 20,
+      "y": 2080,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_07_resources_brand_scripts_abrid_png_brushfor",
+      "id": "n_03_architecture_deployment_and_observability_deployment_observability_and_cost_specification",
       "type": "file",
-      "file": "brushFor().md",
-      "x": 4340,
-      "y": 2180,
+      "file": "Deployment, observability and cost specification.md",
+      "x": 220,
+      "y": 2080,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_07_resources_brand_scripts_abrid_png_drawnode",
+      "id": "n_03_architecture_deployment_and_observability_environments_and_promotion",
       "type": "file",
-      "file": "drawNode().md",
-      "x": 4140,
-      "y": 2260,
+      "file": "Environments and promotion.md",
+      "x": 420,
+      "y": 2080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_deployment_and_observability_planning_costs_2027_01_01",
+      "type": "file",
+      "file": "Planning costs \u00b7 2027-01-01.md",
+      "x": 20,
+      "y": 2160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_deployment_and_observability_signals_and_response",
+      "type": "file",
+      "file": "Signals and response.md",
+      "x": 220,
+      "y": 2160,
       "width": 180,
       "height": 60
     },
     {
       "id": "g11",
       "type": "group",
-      "label": "River Parallel v1 Script",
-      "x": 5960,
-      "y": 2100,
-      "width": 600,
+      "label": "Phase 0 Architecture Comparison",
+      "x": 2280,
+      "y": 2000,
+      "width": 660,
       "height": 400,
       "color": "6"
     },
     {
-      "id": "n_07_resources_brand_scripts_abrid_hybrid",
+      "id": "n_03_architecture_phase_0_architecture_comparison_data_flow_and_operating_decision",
       "type": "file",
-      "file": "abrid-hybrid.py.md",
-      "x": 5980,
-      "y": 2180,
+      "file": "Data flow and operating decision.md",
+      "x": 2300,
+      "y": 2080,
       "width": 180,
       "height": 60
     },
     {
-      "id": "n_07_resources_brand_scripts_abrid_hybrid_symbol",
+      "id": "n_03_architecture_phase_0_architecture_comparison_observed_baseline_2027_01_01",
       "type": "file",
-      "file": "symbol().md",
-      "x": 6180,
-      "y": 2180,
+      "file": "Observed baseline \u00b7 2027-01-01.md",
+      "x": 2500,
+      "y": 2080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_phase_0_architecture_comparison_options_against_the_requirements",
+      "type": "file",
+      "file": "Options against the requirements.md",
+      "x": 2700,
+      "y": 2080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_phase_0_architecture_comparison_phase_0_requirements_and_architecture_options",
+      "type": "file",
+      "file": "Phase 0 requirements and architecture options.md",
+      "x": 2300,
+      "y": 2160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_phase_0_architecture_comparison_requirements",
+      "type": "file",
+      "file": "Requirements.md",
+      "x": 2500,
+      "y": 2160,
       "width": 180,
       "height": 60
     },
     {
       "id": "g12",
       "type": "group",
-      "label": "Brand Font Export Script",
+      "label": "Sms Vertical Slice",
+      "x": 4340,
+      "y": 2000,
+      "width": 660,
+      "height": 400,
+      "color": "1"
+    },
+    {
+      "id": "n_03_architecture_sms_vertical_slice_acceptance_checks",
+      "type": "file",
+      "file": "Acceptance checks.md",
+      "x": 4360,
+      "y": 2080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_sms_vertical_slice_advertising_sms_vertical_slice_specification",
+      "type": "file",
+      "file": "Advertising SMS vertical-slice specification.md",
+      "x": 4560,
+      "y": 2080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_sms_vertical_slice_answer_and_citation_contract",
+      "type": "file",
+      "file": "Answer and citation contract.md",
+      "x": 4760,
+      "y": 2080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_sms_vertical_slice_data_flow",
+      "type": "file",
+      "file": "Data flow.md",
+      "x": 4360,
+      "y": 2160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_sms_vertical_slice_scope_and_source",
+      "type": "file",
+      "file": "Scope and source.md",
+      "x": 4560,
+      "y": 2160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g13",
+      "type": "group",
+      "label": "Privacy Assessment",
+      "x": 6180,
+      "y": 2000,
+      "width": 600,
+      "height": 400,
+      "color": "2"
+    },
+    {
+      "id": "n_02_research_privacy_assessment_observed_data_flow",
+      "type": "file",
+      "file": "Observed data flow.md",
+      "x": 6200,
+      "y": 2080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_privacy_assessment_phase_0_privacy_and_data_governance_assessment",
+      "type": "file",
+      "file": "Phase 0 privacy and data governance assessment.md",
+      "x": 6400,
+      "y": 2080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_privacy_assessment_primary_source_assessment",
+      "type": "file",
+      "file": "Primary-source assessment.md",
+      "x": 6200,
+      "y": 2160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_privacy_assessment_proposed_controls_and_ownership",
+      "type": "file",
+      "file": "Proposed controls and ownership.md",
+      "x": 6400,
+      "y": 2160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g14",
+      "type": "group",
+      "label": "Security Threat Model",
+      "x": 8020,
+      "y": 2000,
+      "width": 600,
+      "height": 400,
+      "color": "3"
+    },
+    {
+      "id": "n_03_architecture_security_threat_model_abrid_phase_0_security_threat_model",
+      "type": "file",
+      "file": "ABRID Phase 0 security threat model.md",
+      "x": 8040,
+      "y": 2080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_security_threat_model_local_verification_2027_01_01",
+      "type": "file",
+      "file": "Local verification \u00b7 2027-01-01.md",
+      "x": 8240,
+      "y": 2080,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_security_threat_model_trust_boundaries_and_controls",
+      "type": "file",
+      "file": "Trust boundaries and controls.md",
+      "x": 8040,
+      "y": 2160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_security_threat_model_validation_and_incidents",
+      "type": "file",
+      "file": "Validation and incidents.md",
+      "x": 8240,
+      "y": 2160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g15",
+      "type": "group",
+      "label": "Answer Ux",
       "x": 0,
-      "y": 2600,
+      "y": 2480,
+      "width": 600,
+      "height": 400,
+      "color": "4"
+    },
+    {
+      "id": "n_05_documentation_answer_ux_answer_and_source_presentation",
+      "type": "file",
+      "file": "Answer and source presentation.md",
+      "x": 20,
+      "y": 2560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_answer_ux_grounded_answer_user_experience",
+      "type": "file",
+      "file": "Grounded answer user experience.md",
+      "x": 220,
+      "y": 2560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_answer_ux_interaction_and_language",
+      "type": "file",
+      "file": "Interaction and language.md",
+      "x": 20,
+      "y": 2640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_answer_ux_local_verification_2027_01_01",
+      "type": "file",
+      "file": "Local verification \u00b7 2027-01-01_1.md",
+      "x": 220,
+      "y": 2640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g16",
+      "type": "group",
+      "label": "French Citizen Evaluation",
+      "x": 2280,
+      "y": 2480,
+      "width": 600,
+      "height": 400,
+      "color": "5"
+    },
+    {
+      "id": "n_08_experiments_retrieval_french_citizen_evaluation_baseline_results_2027_01_01",
+      "type": "file",
+      "file": "Baseline results \u00b7 2027-01-01.md",
+      "x": 2300,
+      "y": 2560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_08_experiments_retrieval_french_citizen_evaluation_french_citizen_question_evaluation",
+      "type": "file",
+      "file": "French citizen question evaluation.md",
+      "x": 2500,
+      "y": 2560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_08_experiments_retrieval_french_citizen_evaluation_reproduce_retrieval_from_the_repository_root",
+      "type": "file",
+      "file": "Reproduce retrieval from the repository root.md",
+      "x": 2300,
+      "y": 2640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_08_experiments_retrieval_french_citizen_evaluation_scoring_protocol",
+      "type": "file",
+      "file": "Scoring protocol.md",
+      "x": 2500,
+      "y": 2640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g17",
+      "type": "group",
+      "label": "Article 10 Applicability",
+      "x": 4340,
+      "y": 2480,
+      "width": 600,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "n_02_research_article_10_applicability_applicability_matrix",
+      "type": "file",
+      "file": "Applicability matrix.md",
+      "x": 4360,
+      "y": 2560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_article_10_applicability_article_10_applicability_and_sectoral_review",
+      "type": "file",
+      "file": "Article 10 applicability and sectoral review.md",
+      "x": 4560,
+      "y": 2560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_article_10_applicability_qualified_review_packet",
+      "type": "file",
+      "file": "Qualified review packet.md",
+      "x": 4360,
+      "y": 2640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g18",
+      "type": "group",
+      "label": "Legal Obligations And Source Rights",
+      "x": 6180,
+      "y": 2480,
+      "width": 600,
+      "height": 400,
+      "color": "1"
+    },
+    {
+      "id": "n_02_research_legal_obligations_and_source_rights_phase_0_legal_obligations_and_source_rights_register",
+      "type": "file",
+      "file": "Phase 0 legal obligations and source-rights register.md",
+      "x": 6200,
+      "y": 2560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_legal_obligations_and_source_rights_product_obligations",
+      "type": "file",
+      "file": "Product obligations.md",
+      "x": 6400,
+      "y": 2560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_legal_obligations_and_source_rights_publisher_rights_by_catalogue_entry",
+      "type": "file",
+      "file": "Publisher rights by catalogue entry.md",
+      "x": 6200,
+      "y": 2640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g19",
+      "type": "group",
+      "label": "Official Source Inventory",
+      "x": 8020,
+      "y": 2480,
+      "width": 600,
+      "height": 400,
+      "color": "2"
+    },
+    {
+      "id": "n_02_research_official_source_inventory_acceptance_and_refresh",
+      "type": "file",
+      "file": "Acceptance and refresh.md",
+      "x": 8040,
+      "y": 2560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_official_source_inventory_official_moroccan_source_inventory",
+      "type": "file",
+      "file": "Official Moroccan source inventory.md",
+      "x": 8240,
+      "y": 2560,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_02_research_official_source_inventory_what_each_authority_can_establish",
+      "type": "file",
+      "file": "What each authority can establish.md",
+      "x": 8040,
+      "y": 2640,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g20",
+      "type": "group",
+      "label": "Legal Document Lifecycle",
+      "x": 0,
+      "y": 2960,
+      "width": 600,
+      "height": 400,
+      "color": "3"
+    },
+    {
+      "id": "n_03_architecture_legal_document_lifecycle_legal_document_provenance_and_lifecycle",
+      "type": "file",
+      "file": "Legal document provenance and lifecycle.md",
+      "x": 20,
+      "y": 3040,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_legal_document_lifecycle_mapping_and_gates",
+      "type": "file",
+      "file": "Mapping and gates.md",
+      "x": 220,
+      "y": 3040,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_03_architecture_legal_document_lifecycle_validation_and_remaining_decisions",
+      "type": "file",
+      "file": "Validation and remaining decisions.md",
+      "x": 20,
+      "y": 3120,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g21",
+      "type": "group",
+      "label": "Governance And Client Loading",
+      "x": 2280,
+      "y": 2960,
+      "width": 600,
+      "height": 400,
+      "color": "4"
+    },
+    {
+      "id": "n_05_documentation_governance_and_client_loading_client_matrix_2027_01_01",
+      "type": "file",
+      "file": "Client matrix \u00b7 2027-01-01.md",
+      "x": 2300,
+      "y": 3040,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_governance_and_client_loading_governance_baseline",
+      "type": "file",
+      "file": "Governance baseline.md",
+      "x": 2500,
+      "y": 3040,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_05_documentation_governance_and_client_loading_phase_0_governance_and_client_instruction_audit",
+      "type": "file",
+      "file": "Phase 0 governance and client instruction audit.md",
+      "x": 2300,
+      "y": 3120,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g22",
+      "type": "group",
+      "label": "Brand Lockup PowerShell Renderer",
+      "x": 4340,
+      "y": 2960,
+      "width": 600,
+      "height": 400,
+      "color": "5"
+    },
+    {
+      "id": "n_07_resources_brand_scripts_abrid_lock_render",
+      "type": "file",
+      "file": "abrid-lock-render.ps1.md",
+      "x": 4360,
+      "y": 3040,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_07_resources_brand_scripts_abrid_lock_render_brushfor",
+      "type": "file",
+      "file": "brushFor().md",
+      "x": 4560,
+      "y": 3040,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_07_resources_brand_scripts_abrid_lock_render_drawnode",
+      "type": "file",
+      "file": "drawNode().md",
+      "x": 4360,
+      "y": 3120,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g23",
+      "type": "group",
+      "label": "Brand PNG PowerShell Renderer",
+      "x": 6180,
+      "y": 2960,
+      "width": 600,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "n_07_resources_brand_scripts_abrid_png",
+      "type": "file",
+      "file": "abrid-png.ps1.md",
+      "x": 6200,
+      "y": 3040,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_07_resources_brand_scripts_abrid_png_brushfor",
+      "type": "file",
+      "file": "brushFor()_1.md",
+      "x": 6400,
+      "y": 3040,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_07_resources_brand_scripts_abrid_png_drawnode",
+      "type": "file",
+      "file": "drawNode()_1.md",
+      "x": 6200,
+      "y": 3120,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g24",
+      "type": "group",
+      "label": "Abrid Font",
+      "x": 8020,
+      "y": 2960,
       "width": 600,
       "height": 400,
       "color": "1"
@@ -3932,8 +4907,8 @@
       "id": "n_07_resources_brand_scripts_abrid_font",
       "type": "file",
       "file": "abrid-font.ps1.md",
-      "x": 20,
-      "y": 2680,
+      "x": 8040,
+      "y": 3040,
       "width": 180,
       "height": 60
     }
@@ -3985,6 +4960,12 @@
       "id": "e_04_development_document_processor_test_pipeline_corpustests_04_development_document_processor_test_pipeline_corpustests_test_quality",
       "fromNode": "n_04_development_document_processor_test_pipeline_corpustests",
       "toNode": "n_04_development_document_processor_test_pipeline_corpustests_test_quality",
+      "label": "method [EXTRACTED]"
+    },
+    {
+      "id": "e_04_development_document_processor_test_pipeline_corpustests_04_development_document_processor_test_pipeline_corpustests_test_pinned_decree_columns_exclude_next_instrument",
+      "fromNode": "n_04_development_document_processor_test_pipeline_corpustests",
+      "toNode": "n_04_development_document_processor_test_pipeline_corpustests_test_pinned_decree_columns_exclude_next_instrument",
       "label": "method [EXTRACTED]"
     },
     {
@@ -4954,6 +5935,48 @@
       "label": "contains [EXTRACTED]"
     },
     {
+      "id": "e_08_experiments_retrieval_french_citizen_evaluation_frozen_french_citizen_question_candidate_set_04_development_document_processor_evaluate_evaluate",
+      "fromNode": "n_08_experiments_retrieval_french_citizen_evaluation_frozen_french_citizen_question_candidate_set",
+      "toNode": "n_04_development_document_processor_evaluate_evaluate",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_04_development_document_processor_ocr_sample_column_regions_pymupdf",
+      "fromNode": "n_04_development_document_processor_ocr_sample_column_regions",
+      "toNode": "n_pymupdf",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_04_development_document_processor_ocr_sample_sample_04_development_document_processor_ocr_sample_column_regions",
+      "fromNode": "n_04_development_document_processor_ocr_sample_sample",
+      "toNode": "n_04_development_document_processor_ocr_sample_column_regions",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_04_development_document_processor_test_pipeline_corpustests_test_pinned_decree_columns_exclude_next_instrument_04_development_document_processor_ocr_sample_column_regions",
+      "fromNode": "n_04_development_document_processor_test_pipeline_corpustests_test_pinned_decree_columns_exclude_next_instrument",
+      "toNode": "n_04_development_document_processor_ocr_sample_column_regions",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_04_development_document_processor_test_pipeline_04_development_document_processor_ocr_sample_column_regions",
+      "fromNode": "n_04_development_document_processor_test_pipeline",
+      "toNode": "n_04_development_document_processor_ocr_sample_column_regions",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_04_development_document_processor_ocr_sample_04_development_document_processor_ocr_sample_column_regions",
+      "fromNode": "n_04_development_document_processor_ocr_sample",
+      "toNode": "n_04_development_document_processor_ocr_sample_column_regions",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_02_research_data_protection_verification_french_decree_ocr_04_development_document_processor_ocr_sample_column_regions",
+      "fromNode": "n_02_research_data_protection_verification_french_decree_ocr",
+      "toNode": "n_04_development_document_processor_ocr_sample_column_regions",
+      "label": "references [EXTRACTED]"
+    },
+    {
       "id": "e_04_development_document_processor_ocr_sample_column_text_pymupdf",
       "fromNode": "n_04_development_document_processor_ocr_sample_column_text",
       "toNode": "n_pymupdf",
@@ -4972,8 +5995,8 @@
       "label": "contains [EXTRACTED]"
     },
     {
-      "id": "e_04_development_document_processor_ocr_sample_rationale_12_04_development_document_processor_ocr_sample_column_text",
-      "fromNode": "n_04_development_document_processor_ocr_sample_rationale_12",
+      "id": "e_04_development_document_processor_ocr_sample_rationale_33_04_development_document_processor_ocr_sample_column_text",
+      "fromNode": "n_04_development_document_processor_ocr_sample_rationale_33",
       "toNode": "n_04_development_document_processor_ocr_sample_column_text",
       "label": "rationale_for [EXTRACTED]"
     },
@@ -5090,54 +6113,6 @@
       "fromNode": "n_04_development_document_processor_test_pipeline_corpustests_test_repealed_and_unreviewed_never_enter_index",
       "toNode": "n_04_development_document_processor_process_extract",
       "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_04_development_document_processor_test_pipeline_corpustests_test_retrieval_filters_conflicting_editions_and_provenance_04_development_document_processor_process_extract",
-      "fromNode": "n_04_development_document_processor_test_pipeline_corpustests_test_retrieval_filters_conflicting_editions_and_provenance",
-      "toNode": "n_04_development_document_processor_process_extract",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_04_development_document_processor_test_pipeline_04_development_document_processor_process_extract",
-      "fromNode": "n_04_development_document_processor_test_pipeline",
-      "toNode": "n_04_development_document_processor_process_extract",
-      "label": "imports [EXTRACTED]"
-    },
-    {
-      "id": "e_04_development_document_processor_process_04_development_document_processor_process_extract",
-      "fromNode": "n_04_development_document_processor_process",
-      "toNode": "n_04_development_document_processor_process_extract",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_04_development_document_processor_process_process_04_development_document_processor_process_jsonlines",
-      "fromNode": "n_04_development_document_processor_process_process",
-      "toNode": "n_04_development_document_processor_process_jsonlines",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_04_development_document_processor_process_04_development_document_processor_process_jsonlines",
-      "fromNode": "n_04_development_document_processor_process",
-      "toNode": "n_04_development_document_processor_process_jsonlines",
-      "label": "contains [EXTRACTED]"
-    },
-    {
-      "id": "e_04_development_document_processor_process_process_collections",
-      "fromNode": "n_04_development_document_processor_process_process",
-      "toNode": "n_collections",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_04_development_document_processor_test_pipeline_corpustests_test_duplicate_files_broken_row_and_atomic_reports_04_development_document_processor_process_process",
-      "fromNode": "n_04_development_document_processor_test_pipeline_corpustests_test_duplicate_files_broken_row_and_atomic_reports",
-      "toNode": "n_04_development_document_processor_process_process",
-      "label": "calls [EXTRACTED]"
-    },
-    {
-      "id": "e_04_development_document_processor_test_pipeline_04_development_document_processor_process_process",
-      "fromNode": "n_04_development_document_processor_test_pipeline",
-      "toNode": "n_04_development_document_processor_process_process",
-      "label": "imports [EXTRACTED]"
     }
   ]
 }

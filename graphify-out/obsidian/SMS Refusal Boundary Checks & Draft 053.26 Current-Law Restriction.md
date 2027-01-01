@@ -1,12 +1,12 @@
 ---
 source_file: "HANDOFF.md"
 type: "concept"
-community: "Governance, Decisions & Backlog"
-location: "L28-L36"
+community: "Backlog"
+location: "L50"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Governance_Decisions__Backlog
+  - community/Backlog
 ---
 
 # SMS Refusal Boundary Checks & Draft 053.26 Current-Law Restriction
@@ -15,4 +15,4 @@ tags:
 - [[ABR-009 Build the Initial Evaluation Set]] - `references` [EXTRACTED]
 - [[ABRID Agent Handoff (HANDOFF.md)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Governance_Decisions__Backlog
+#graphify/concept #graphify/EXTRACTED #community/Backlog

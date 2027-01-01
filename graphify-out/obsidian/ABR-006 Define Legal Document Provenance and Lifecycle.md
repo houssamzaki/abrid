@@ -1,12 +1,12 @@
 ---
 source_file: "Backlog.md"
 type: "concept"
-community: "Governance, Decisions & Backlog"
-location: "L134-L152"
+community: "Backlog"
+location: "L138-L157"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Governance_Decisions__Backlog
+  - community/Backlog
 ---
 
 # ABR-006: Define Legal Document Provenance and Lifecycle
@@ -17,5 +17,6 @@ tags:
 - [[ABR-009 Build the Initial Evaluation Set]] - `references` [EXTRACTED]
 - [[ABRID Backlog (Backlog.md)]] - `references` [EXTRACTED]
 - [[D-003 Initial Product Direction (Morocco-First)]] - `references` [EXTRACTED]
+- [[Provision-Level Legal Lifecycle Events]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Governance_Decisions__Backlog
+#graphify/concept #graphify/EXTRACTED #community/Backlog

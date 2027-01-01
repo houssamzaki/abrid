@@ -1,12 +1,12 @@
 ---
 source_file: "Decisions.md"
 type: "concept"
-community: "Governance, Decisions & Backlog"
-location: "L68-L78"
+community: "Backlog"
+location: "L68-L80"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Governance_Decisions__Backlog
+  - community/Backlog
 ---
 
 # D-003: Initial Product Direction (Morocco-First)
@@ -21,4 +21,4 @@ tags:
 - [[ABRID Decision Log (Decisions.md)]] - `references` [EXTRACTED]
 - [[D-008 First Audience, Domain and Answer Experience]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Governance_Decisions__Backlog
+#graphify/concept #graphify/EXTRACTED #community/Backlog

@@ -12,6 +12,7 @@ tags:
 # evaluate()
 
 ## Connections
+- [[Frozen French Citizen Question Candidate Set]] - `references` [EXTRACTED]
 - [[evaluate.py]] - `contains` [EXTRACTED]
 - [[search()]] - `calls` [EXTRACTED]
 

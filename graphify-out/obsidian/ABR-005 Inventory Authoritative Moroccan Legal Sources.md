@@ -1,12 +1,12 @@
 ---
 source_file: "Backlog.md"
 type: "concept"
-community: "Governance, Decisions & Backlog"
-location: "L115-L133"
+community: "Backlog"
+location: "L118-L137"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Governance_Decisions__Backlog
+  - community/Backlog
 ---
 
 # ABR-005: Inventory Authoritative Moroccan Legal Sources
@@ -18,5 +18,6 @@ tags:
 - [[ABR-009 Build the Initial Evaluation Set]] - `references` [EXTRACTED]
 - [[ABRID Backlog (Backlog.md)]] - `references` [EXTRACTED]
 - [[D-003 Initial Product Direction (Morocco-First)]] - `references` [EXTRACTED]
+- [[Fifteen Official Source Access Points]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Governance_Decisions__Backlog
+#graphify/concept #graphify/EXTRACTED #community/Backlog

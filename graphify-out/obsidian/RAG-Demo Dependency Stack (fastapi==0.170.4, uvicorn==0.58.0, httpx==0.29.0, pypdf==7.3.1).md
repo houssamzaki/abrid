@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[Abrid RAG Prototype Server (rag_app.py, Abrid-FR.cmd, test_rag.py)]] - `references` [EXTRACTED]
-- [[Document-Processor Pinned Lock Stack (31 packages PyMuPDF, fastembed, onnxruntime, numpy, huggingface_hub, httpx==0.29.0, tokenizers, PyYAML)]] - `conceptually_related_to` [INFERRED]
+- [[Document-Processor Pinned Lock Stack (31 packages PyMuPDF, fastembed, onnxruntime, numpy, huggingface_hub, httpx==0.29.0, t_29f69d59]] - `conceptually_related_to` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Corpus_Docs_Brand__Web_Experiments

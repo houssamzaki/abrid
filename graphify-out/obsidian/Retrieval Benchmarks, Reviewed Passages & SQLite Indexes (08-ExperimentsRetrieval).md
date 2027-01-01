@@ -2,7 +2,7 @@
 source_file: "INDEX.md"
 type: "concept"
 community: "Governance, Decisions & Backlog"
-location: "L85-L94"
+location: "L98-L108"
 tags:
   - graphify/concept
   - graphify/INFERRED

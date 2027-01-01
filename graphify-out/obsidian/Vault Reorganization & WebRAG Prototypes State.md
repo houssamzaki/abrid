@@ -2,7 +2,7 @@
 source_file: "HANDOFF.md"
 type: "concept"
 community: "Governance, Decisions & Backlog"
-location: "L40-L46"
+location: "L62-L68"
 tags:
   - graphify/concept
   - graphify/EXTRACTED

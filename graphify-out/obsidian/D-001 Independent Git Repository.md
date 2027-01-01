@@ -2,7 +2,7 @@
 source_file: "Decisions.md"
 type: "concept"
 community: "Governance, Decisions & Backlog"
-location: "L30-L54"
+location: "L30-L56"
 tags:
   - graphify/concept
   - graphify/INFERRED

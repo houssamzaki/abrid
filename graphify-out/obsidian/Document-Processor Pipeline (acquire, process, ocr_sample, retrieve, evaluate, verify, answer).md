@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[04-Development Core Legal Processing Directory]] - `references` [EXTRACTED]
-- [[Document-Processor Pinned Lock Stack (31 packages PyMuPDF, fastembed, onnxruntime, numpy, huggingface_hub, httpx==0.29.0, tokenizers, PyYAML)]] - `references` [INFERRED]
+- [[Document-Processor Pinned Lock Stack (31 packages PyMuPDF, fastembed, onnxruntime, numpy, huggingface_hub, httpx==0.29.0, t_29f69d59]] - `references` [INFERRED]
 - [[French SMS Legal Demo (legal.html - apilegalask, 2009 Article 10 & CNDP Guidance, Current-Law Refusal)]] - `shares_data_with` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Corpus_Docs_Brand__Web_Experiments

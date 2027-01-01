@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[ABRID Legal Corpus and Retrieval Guide]] - `references` [EXTRACTED]
+- [[Draft 053.26 Referral Evidence]] - `shares_data_with` [EXTRACTED]
 - [[Law 09-08 (Dahir 1-09-15 of 18 Feb 2009)]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Roadmap_Legal_Research__Vault_Structure

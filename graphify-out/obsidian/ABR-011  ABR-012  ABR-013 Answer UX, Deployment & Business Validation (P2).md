@@ -1,12 +1,12 @@
 ---
 source_file: "Backlog.md"
 type: "concept"
-community: "Governance, Decisions & Backlog"
-location: "L281-L335"
+community: "Backlog"
+location: "L292-L349"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Governance_Decisions__Backlog
+  - community/Backlog
 ---
 
 # ABR-011 / ABR-012 / ABR-013: Answer UX, Deployment & Business Validation (P2)
@@ -18,5 +18,8 @@ tags:
 - [[ABRID Backlog (Backlog.md)]] - `references` [EXTRACTED]
 - [[D-003 Initial Product Direction (Morocco-First)]] - `references` [EXTRACTED]
 - [[D-005 Roadmap Technology Choices Remain Proposals]] - `references` [EXTRACTED]
+- [[Environment and Index Promotion Gates]] - `references` [EXTRACTED]
+- [[Exploratory Citizen Needs Validation]] - `references` [EXTRACTED]
+- [[Grounded Answer Presentation and Accessibility]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Governance_Decisions__Backlog
+#graphify/concept #graphify/EXTRACTED #community/Backlog

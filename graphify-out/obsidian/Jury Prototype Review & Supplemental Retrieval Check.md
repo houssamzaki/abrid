@@ -2,7 +2,7 @@
 source_file: "02-Research/Data-Protection-Verification.md"
 type: "concept"
 community: "Roadmap, Legal Research & Vault Structure"
-location: "L84-L102"
+location: "L94-L97"
 tags:
   - graphify/concept
   - graphify/EXTRACTED

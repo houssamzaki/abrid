@@ -2,7 +2,7 @@
 source_file: "Decisions.md"
 type: "concept"
 community: "Governance, Decisions & Backlog"
-location: "L57-L65"
+location: "L57-L67"
 tags:
   - graphify/concept
   - graphify/EXTRACTED

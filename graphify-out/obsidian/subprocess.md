@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Document Processor & Legal Retrieval Pipeline"
+community: "Local RAG Server & Hybrid Mark Scripts"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Document_Processor__Legal_Retrieval_Pipeline
+  - community/Local_RAG_Server__Hybrid_Mark_Scripts
 ---
 
 # subprocess
@@ -16,4 +16,4 @@ tags:
 - [[rag_app.py]] - `imports` [EXTRACTED]
 - [[reviewed_legal_answer()]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Document_Processor__Legal_Retrieval_Pipeline
+#graphify/concept #graphify/EXTRACTED #community/Local_RAG_Server__Hybrid_Mark_Scripts

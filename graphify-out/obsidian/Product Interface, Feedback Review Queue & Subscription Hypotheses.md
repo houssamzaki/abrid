@@ -12,6 +12,7 @@ tags:
 # Product Interface, Feedback Review Queue & Subscription Hypotheses
 
 ## Connections
+- [[Hypothetical Free Plus and Pro Pricing]] - `references` [EXTRACTED]
 - [[Phase 4 Web Application and Private Alpha]] - `implements` [EXTRACTED]
 - [[Phases 6–8 Public Beta, Production Launch & Evidence-Based Expansion]] - `implements` [EXTRACTED]
 

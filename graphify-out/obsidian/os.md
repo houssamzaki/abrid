@@ -11,7 +11,6 @@ tags:
 # os
 
 ## Connections
-- [[ask_legal()]] - `calls` [EXTRACTED]
 - [[corpus.py]] - `imports` [EXTRACTED]
 - [[embed()]] - `calls` [EXTRACTED]
 - [[freeze()]] - `calls` [EXTRACTED]

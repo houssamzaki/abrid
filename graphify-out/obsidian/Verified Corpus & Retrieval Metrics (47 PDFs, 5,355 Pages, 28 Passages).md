@@ -2,7 +2,7 @@
 source_file: "STATUS.md"
 type: "concept"
 community: "Governance, Decisions & Backlog"
-location: "L29-L38"
+location: "L13-L38"
 tags:
   - graphify/concept
   - graphify/INFERRED

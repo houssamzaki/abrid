@@ -2,7 +2,7 @@
 source_file: "04-Development/Document-Processor/ocr_sample.py"
 type: "rationale"
 community: "Document Processor & Legal Retrieval Pipeline"
-location: "L12"
+location: "L33"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ABRID Legal Corpus and Retrieval Guide]] - `references` [EXTRACTED]
 - [[CNDP Direct-Marketing Guidance & Regulator Signals]] - `cites` [EXTRACTED]
-- [[Execution Checkpoint (2026-12-29) & First Vertical Slice]] - `references` [EXTRACTED]
+- [[Execution Checkpoint (2027-01-01) and Verified Phase Evidence]] - `references` [EXTRACTED]
 - [[First Citizen Workflow Advertising SMS Marketing Consent]] - `implements` [INFERRED]
 - [[French SMS Web Demo & Public Wording Regression Checks]] - `references` [EXTRACTED]
 - [[Law 09-08 Article 10 (Direct Marketing & Prior Consent)]] - `cites` [EXTRACTED]

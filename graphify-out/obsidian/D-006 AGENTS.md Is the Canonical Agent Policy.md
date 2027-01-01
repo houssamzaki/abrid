@@ -2,7 +2,7 @@
 source_file: "Decisions.md"
 type: "concept"
 community: "Governance, Decisions & Backlog"
-location: "L103-L111"
+location: "L103-L113"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
@@ -16,5 +16,6 @@ tags:
 - [[ABR-002 Verify AI Client Instruction Loading]] - `references` [EXTRACTED]
 - [[ABRID Agent Instructions (AGENTS.md)]] - `references` [EXTRACTED]
 - [[ABRID Decision Log (Decisions.md)]] - `references` [EXTRACTED]
+- [[Three Installed Coding Client Instruction Paths]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Governance_Decisions__Backlog

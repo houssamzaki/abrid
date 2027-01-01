@@ -1,12 +1,10 @@
 ---
 type: community
-cohesion: 0.06
 members: 45
 ---
 
 # Presentations & Render Pipeline
 
-**Cohesion:** 0.06 - loosely connected
 **Members:** 45 nodes
 
 ## Members

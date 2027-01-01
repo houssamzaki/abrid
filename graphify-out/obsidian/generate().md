@@ -13,7 +13,6 @@ tags:
 
 ## Connections
 - [[ask()]] - `calls` [EXTRACTED]
-- [[ask_legal()]] - `calls` [EXTRACTED]
 - [[gemini_request()]] - `calls` [EXTRACTED]
 - [[os]] - `calls` [EXTRACTED]
 - [[provider_request()]] - `calls` [EXTRACTED]

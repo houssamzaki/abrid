@@ -2,7 +2,7 @@
 source_file: "04-Development/Document-Processor/ocr_sample.py"
 type: "code"
 community: "Document Processor & Legal Retrieval Pipeline"
-location: "L27"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # sample()
 
 ## Connections
+- [[column_regions()]] - `calls` [EXTRACTED]
 - [[column_text()]] - `calls` [EXTRACTED]
 - [[digest()]] - `calls` [EXTRACTED]
 - [[freeze()]] - `calls` [EXTRACTED]

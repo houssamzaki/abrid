@@ -1,12 +1,12 @@
 ---
 source_file: "Backlog.md"
 type: "concept"
-community: "Governance, Decisions & Backlog"
-location: "L217-L237"
+community: "Backlog"
+location: "L225-L245"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Governance_Decisions__Backlog
+  - community/Backlog
 ---
 
 # ABR-008: Specify the First Vertical Slice
@@ -21,6 +21,7 @@ tags:
 - [[ABRID Backlog (Backlog.md)]] - `references` [EXTRACTED]
 - [[D-003 Initial Product Direction (Morocco-First)]] - `references` [EXTRACTED]
 - [[D-005 Roadmap Technology Choices Remain Proposals]] - `references` [EXTRACTED]
+- [[Edition-Scoped SMS Citation and Abstention Contract]] - `references` [EXTRACTED]
 - [[Immediate Next Steps & Open Questions (Article 10  Draft 053.26)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Governance_Decisions__Backlog
+#graphify/concept #graphify/EXTRACTED #community/Backlog

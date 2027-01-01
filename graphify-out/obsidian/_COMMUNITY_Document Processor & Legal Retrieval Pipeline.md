@@ -1,13 +1,11 @@
 ---
 type: community
-cohesion: 0.07
-members: 94
+members: 97
 ---
 
 # Document Processor & Legal Retrieval Pipeline
 
-**Cohesion:** 0.07 - loosely connected
-**Members:** 94 nodes
+**Members:** 97 nodes
 
 ## Members
 - [[dot-redirect_request()]] - code - 04-Development/Document-Processor/acquire.py
@@ -23,6 +21,7 @@ members: 94
 - [[dot-test_immutable_output()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_manifest_roundtrip_and_missing_schema()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_personal_case_lookups_abstain_without_touching_index()]] - code - 04-Development/Document-Processor/test_pipeline.py
+- [[dot-test_pinned_decree_columns_exclude_next_instrument()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_quality()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_repealed_and_unreviewed_never_enter_index()]] - code - 04-Development/Document-Processor/test_pipeline.py
 - [[dot-test_restore_missing_original_from_pinned_receipt()]] - code - 04-Development/Document-Processor/test_pipeline.py
@@ -42,6 +41,7 @@ members: 94
 - [[Run edition-scoped OCR on explicit 1-based PDF pages. Results stay quarantined.]] - rationale - 04-Development/Document-Processor/ocr_sample.py
 - [[Shared ABRID paths, immutable outputs and manifest validation.]] - rationale - 04-Development/Document-Processor/corpus.py
 - [[Verify or fetch pinned model assets for the optional offline experiments.]] - rationale - 04-Development/Document-Processor/prepare_assets.py
+- [[abrid-hybrid.py]] - code - 07-Resources/Brand/Scripts/abrid-hybrid.py
 - [[abrid-lock.py]] - code - 07-Resources/Brand/Scripts/abrid-lock.py
 - [[acquire()]] - code - 04-Development/Document-Processor/acquire.py
 - [[acquire.py]] - code - 04-Development/Document-Processor/acquire.py
@@ -51,6 +51,7 @@ members: 94
 - [[build()]] - code - 04-Development/Document-Processor/retrieve.py
 - [[chunks()]] - code - 04-Development/Document-Processor/process.py
 - [[collections]] - concept
+- [[column_regions()]] - code - 04-Development/Document-Processor/ocr_sample.py
 - [[column_text()]] - code - 04-Development/Document-Processor/ocr_sample.py
 - [[concurrent_futures]] - concept
 - [[corpus.py]] - code - 04-Development/Document-Processor/corpus.py
@@ -91,7 +92,7 @@ members: 94
 - [[shutil]] - concept
 - [[sqlite3]] - concept
 - [[struct]] - concept
-- [[subprocess]] - concept
+- [[symbol()]] - code - 07-Resources/Brand/Scripts/abrid-hybrid.py
 - [[sys]] - concept
 - [[tempfile]] - concept
 - [[terms()]] - code - 04-Development/Document-Processor/retrieve.py
@@ -113,14 +114,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Local RAG Server & Hybrid Mark Scripts]]
+- 25 edges to [[_COMMUNITY_Local RAG Server & Hybrid Mark Scripts]]
 - 12 edges to [[_COMMUNITY_SMS Answer Grounding Tests]]
 - 4 edges to [[_COMMUNITY_Brand Identity SVG Generator]]
-- 1 edge to [[_COMMUNITY_River Parallel v1 Script]]
+- 1 edge to [[_COMMUNITY_Backlog]]
+- 1 edge to [[_COMMUNITY_Roadmap, Legal Research & Vault Structure]]
+- 1 edge to [[_COMMUNITY_Deployment And Observability]]
 
 ## Top bridge nodes
-- [[pathlib]] - degree 16, connects to 3 communities
 - [[re]] - degree 14, connects to 3 communities
-- [[json]] - degree 24, connects to 2 communities
+- [[json]] - degree 22, connects to 2 communities
 - [[search()]] - degree 17, connects to 2 communities
+- [[pathlib]] - degree 16, connects to 2 communities
 - [[corpus.py]] - degree 30, connects to 1 community

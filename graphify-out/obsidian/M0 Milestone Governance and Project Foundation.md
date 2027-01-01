@@ -2,7 +2,7 @@
 source_file: "STATUS.md"
 type: "concept"
 community: "Governance, Decisions & Backlog"
-location: "L60-L73"
+location: "L95-L108"
 tags:
   - graphify/concept
   - graphify/EXTRACTED

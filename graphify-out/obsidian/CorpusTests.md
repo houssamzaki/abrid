@@ -2,7 +2,7 @@
 source_file: "04-Development/Document-Processor/test_pipeline.py"
 type: "code"
 community: "Document Processor & Legal Retrieval Pipeline"
-location: "L17"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -23,6 +23,7 @@ tags:
 - [[dot-test_immutable_output()]] - `method` [EXTRACTED]
 - [[dot-test_manifest_roundtrip_and_missing_schema()]] - `method` [EXTRACTED]
 - [[dot-test_personal_case_lookups_abstain_without_touching_index()]] - `method` [EXTRACTED]
+- [[dot-test_pinned_decree_columns_exclude_next_instrument()]] - `method` [EXTRACTED]
 - [[dot-test_quality()]] - `method` [EXTRACTED]
 - [[dot-test_repealed_and_unreviewed_never_enter_index()]] - `method` [EXTRACTED]
 - [[dot-test_restore_missing_original_from_pinned_receipt()]] - `method` [EXTRACTED]

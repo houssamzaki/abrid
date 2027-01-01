@@ -23,7 +23,7 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Current checkpoint
 
-- 2027-01-01 · ABR-012/013 [deployment and cost](03-Architecture/Deployment-and-Observability.md) and [business validation](02-Research/Business-Assumptions-Validation.md) proposals. Both temporary SQLite backup copies passed corpus/index audit. Staging and citizen research remain in review.
+- 2027-01-01 · ABR-012/013, commit `40c1e31`. [Deployment and cost](03-Architecture/Deployment-and-Observability.md) and [business validation](02-Research/Business-Assumptions-Validation.md) proposals. Both temporary SQLite backup copies passed corpus/index audit. Staging and citizen research remain in review.
 
 - 2027-01-01 · ABR-011 [French answer UX](05-Documentation/Answer-UX.md), ABRID commit `3718326`, nested branch `work/french-legal-ux` at `c991b2a`. Edge checks passed at 320, 390 and 1440 CSS px. The four demo tests passed. Manual accessibility and maintainer review remain open.
 
@@ -70,6 +70,12 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 1. Continue Wave 1–2 acceptance. Start with `Get-Content 02-Research/Article-10-Applicability.md,08-Experiments/Retrieval/French-Citizen-Evaluation.md`. Obtain qualified applicability review and independently collected, labelled French questions. Retain the current-law gate and existing 28 reviewed passages.
 2. Expansion remains gated by those Wave 1–2 criteria. After acceptance, page-check and evaluate the next eligible Law 09-08 rights passages under edition scope. Decree promotion also needs reviewed OCR transcriptions and replayable admission.
+
+## Final verification · 2027-01-01
+
+- [Core and demo commands](STATUS.md#verification--2027-01-01) passed 23 processor tests and four RAG demo tests. Both corpus/index audits and both restored copies covered 47 PDFs, 5,355 pages and 28 indexed passages. The baseline answer outcomes reproduced on all 20 candidate cases per index.
+- [Graphify](graphify-out/GRAPH_REPORT.md) was refreshed from committed source snapshot `40c1e31` using `graphify update .` in an isolated archive and offline semantic review. Verified 518 nodes, 1,201 edges, 25 communities and all 518 file references in the [Obsidian canvas](graphify-out/obsidian/graph.canvas). `graphify def column_regions` and `graphify query "French answer UX edition badges backup restore business validation" --depth 1 --budget 1400` resolved locally.
+- ABRID checkpoints are on `work/abrid-execution`. The nested legal pages are on `work/french-legal-ux`. Existing unrelated Web work remains in both worktrees. No branch was pushed or deployed.
 
 ## Update before handoff
 

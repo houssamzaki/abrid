@@ -2,7 +2,7 @@
 source_file: "INDEX.md"
 type: "concept"
 community: "Governance, Decisions & Backlog"
-location: "L61-L69"
+location: "L74-L82"
 tags:
   - graphify/concept
   - graphify/EXTRACTED

@@ -12,7 +12,7 @@ tags:
 # abrid-png.ps1
 
 ## Connections
-- [[brushFor()]] - `contains` [EXTRACTED]
-- [[drawNode()]] - `contains` [EXTRACTED]
+- [[brushFor()_1]] - `contains` [EXTRACTED]
+- [[drawNode()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Brand_PNG_PowerShell_Renderer

@@ -1,39 +1,32 @@
 ---
 type: community
-cohesion: 0.06
-members: 62
+members: 57
 ---
 
 # Roadmap, Legal Research & Vault Structure
 
-**Cohesion:** 0.06 - loosely connected
-**Members:** 62 nodes
+**Members:** 57 nodes
 
 ## Members
-- [[00-Overview Index]] - document - 00-Overview/README.md
-- [[01-Roadmap Index]] - document - 01-Roadmap/README.md
-- [[02-Research Index]] - document - 02-Research/README.md
-- [[03-Architecture Index]] - document - 03-Architecture/README.md
-- [[05-Documentation Index]] - document - 05-Documentation/README.md
 - [[06-Logs Index]] - document - 06-Logs/README.md
 - [[200-Question Evaluation Benchmark & Release Gates]] - concept - 01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md
 - [[ABRID Folder Map & Naming Rules]] - document - 00-Overview/Folder-Map.md
-- [[ABRID Legal Corpus and Retrieval Guide]] - document - 05-Documentation/Legal-Corpus.md
-- [[ABRID Product & Engineering Roadmap]] - document - 01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md
 - [[ABRID Vault Reorganization Changelog (2027-01-01)]] - document - 06-Logs/CHANGELOG_REORG.md
 - [[Authorized Duplicate & Retired Folder Deletion]] - concept - 06-Logs/CHANGELOG_REORG.md
 - [[Batch 01 Official Legal Corpus (47 PDFs, 5,355 Pages)]] - concept - 05-Documentation/Legal-Corpus.md
 - [[Bilingual Source Review (Law 09-08 Articles 7, 8, 9, 17, 19, 67)]] - concept - 02-Research/Data-Protection-Verification.md
 - [[CNDP Direct-Marketing Guidance & Regulator Signals]] - concept - 02-Research/Data-Protection-Verification.md
-- [[Data-Protection Edition Verification]] - document - 02-Research/Data-Protection-Verification.md
+- [[Consumer and Telecom SMS Scope]] - concept - 02-Research/Article-10-Applicability.md
 - [[Draft 053.26 & Parliamentary Proposals (272, 334) Amending Law 09-08]] - concept - 02-Research/Data-Protection-Verification.md
-- [[Execution Checkpoint (2026-12-29) & First Vertical Slice]] - concept - 01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md
+- [[Draft 053.26 Referral Evidence]] - concept - 02-Research/Article-10-Applicability.md
+- [[Execution Checkpoint (2027-01-01) and Verified Phase Evidence]] - concept - 01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md
 - [[First Citizen Workflow Advertising SMS Marketing Consent]] - concept - 01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md
 - [[French Decree 2-09-165 Two-Column OCR Verification]] - concept - 02-Research/Data-Protection-Verification.md
 - [[French SMS Web Demo & Public Wording Regression Checks]] - concept - 05-Documentation/Legal-Corpus.md
 - [[Graphify Knowledge Graph Integration & Agent Access]] - concept - 06-Logs/CHANGELOG_REORG.md
 - [[Grounded CLI Answer Workflow for Advertising SMS (answer.py)]] - concept - 05-Documentation/Legal-Corpus.md
 - [[Hybrid Retrieval, Structured Evidence Pack & Citation Validation]] - concept - 01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md
+- [[Immutable Legal Edition Identity]] - concept - 03-Architecture/Legal-Document-Lifecycle.md
 - [[Immutable Legal Provenance Rule]] - rationale - 00-Overview/Folder-Map.md
 - [[Implementing Decree 2-09-165 (21 May 2009, BO 5744)]] - concept - 02-Research/Data-Protection-Verification.md
 - [[Jury Prototype Review & Supplemental Retrieval Check]] - concept - 02-Research/Data-Protection-Verification.md
@@ -60,8 +53,8 @@ members: 62
 - [[Pre-Reorg Safety Verification & Git Bundle Backups]] - concept - 06-Logs/CHANGELOG_REORG.md
 - [[Product Interface, Feedback Review Queue & Subscription Hypotheses]] - concept - 01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md
 - [[Product Principles, V0 Scope & Explicit Non-Goals]] - concept - 01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md
-- [[Proposed Modular RAG System Architecture]] - concept - 01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md
-- [[Relational Data Model (18 Tables) & REST API v1 Outline]] - concept - 01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md
+- [[Provision-Level Legal Lifecycle Events]] - concept - 03-Architecture/Legal-Document-Lifecycle.md
+- [[Qualified Moroccan Article 10 Review]] - concept - 02-Research/Article-10-Applicability.md
 - [[Research Review PNGs & Brand Asset Reorganization]] - concept - 06-Logs/CHANGELOG_REORG.md
 - [[Retrieval Abstention Check (Cosine 0.35 Cutoff)]] - concept - 02-Research/Data-Protection-Verification.md
 - [[SMS Boundary & Out-of-Scope Refusal Checks (2027-01-01)]] - concept - 05-Documentation/Legal-Corpus.md
@@ -79,3 +72,15 @@ members: 62
 TABLE source_file, type FROM #community/Roadmap_Legal_Research__Vault_Structure
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 35 edges to [[_COMMUNITY_Governance, Decisions & Backlog]]
+- 5 edges to [[_COMMUNITY_Backlog]]
+- 1 edge to [[_COMMUNITY_Document Processor & Legal Retrieval Pipeline]]
+
+## Top bridge nodes
+- [[Qualified Moroccan Article 10 Review]] - degree 9, connects to 2 communities
+- [[French Decree 2-09-165 Two-Column OCR Verification]] - degree 4, connects to 2 communities
+- [[Provision-Level Legal Lifecycle Events]] - degree 4, connects to 2 communities
+- [[ABRID Vault Reorganization Changelog (2027-01-01)]] - degree 13, connects to 1 community
+- [[Grounded CLI Answer Workflow for Advertising SMS (answer.py)]] - degree 9, connects to 1 community

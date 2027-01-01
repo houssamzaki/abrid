@@ -248,7 +248,7 @@ Acceptance criteria:
 - Related research: [Answer and retrieval evaluation](05-Documentation/Legal-Corpus.md#grounded-cli-answer-for-advertising-sms)
 - [Synthetic regression checks](05-Documentation/Legal-Corpus.md#sms-boundary-checks) cover 15 refusal cases. Keep these out of the independent evaluation set.
 - [French demo checks](05-Documentation/Legal-Corpus.md#french-sms-demo) cover nine additional consent phrasings and four public refusal examples. Exclude these from future independent scoring.
-- Next check: Collect fresh French citizen questions with independent labels for consent, opt-out, earlier purchases, scope and source freshness. Arabic and Darija evaluation is deferred for this demo.
+- [French candidate benchmark](08-Experiments/Retrieval/French-Citizen-Evaluation.md) ran 20 new, held-out questions. Keyword retrieved 9/10 expected passages at five, hybrid retrieved 8/10, and the CLI answered 0/10 expected grounded cases. Both CLI runs correctly abstained on all ten negatives. Independent collection and labelling remain open. Arabic and Darija answer evaluation is deferred for this demo.
 
 Acceptance criteria:
 

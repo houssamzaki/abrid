@@ -91,7 +91,8 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 - [data-protection-questions.jsonl](08-Experiments/Retrieval/data-protection-questions.jsonl) — 7 supplemental Law 09-08 lookup & abstention cases.
 - [data-protection-bilingual-questions.jsonl](08-Experiments/Retrieval/data-protection-bilingual-questions.jsonl) — 11 bilingual AR/FR/Darija Law 09-08 cases.
 - [abstention-validation-questions.jsonl](08-Experiments/Retrieval/abstention-validation-questions.jsonl) — 13 fresh abstention & positive validation cases.
-- **Evaluation runs (`evaluation-*.json`)** — 10 recorded JSON evaluation runs across 17-, 19-, 27-, and 28-passage indexes.
+- [French SMS candidate benchmark](08-Experiments/Retrieval/French-Citizen-Evaluation.md) — 20 held-out questions and evaluation records for raw retrieval and the grounded CLI.
+- **Retrieval runs (`evaluation-*.json`)** — 12 recorded JSON evaluation runs across 17-, 19-, 27-, and 28-passage indexes.
 - **Local SQLite indexes (`indexes/`, gitignored)** — 6 milestone `.sqlite` indexes (current 28-passage keyword `dce7b92658ab7dd4.sqlite` & hybrid `989e821f5ea08e92.sqlite`).
 
 ## Web Prototypes & Local RAG Server (`08-Experiments/Web/`, `08-Experiments/RAG-Demo/`)

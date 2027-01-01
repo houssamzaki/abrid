@@ -23,7 +23,9 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Current checkpoint
 
-- 2027-01-01 · ABR-006/008 [decree OCR review](02-Research/Data-Protection-Verification.md#french-decree-ocr). All five rendered pages checked. The new crops follow the scanned columns and exclude the next decree on p. 5. Five samples remain quarantined with page-specific blockers. Processor tests passed 23, demo tests passed four, and both unchanged 28-passage indexes passed the audit.
+- 2027-01-01 · ABR-009. [French candidate benchmark](08-Experiments/Retrieval/French-Citizen-Evaluation.md) scored 20 separate prompts on both audited indexes. Keyword hit 9/10 expected passages at five and hybrid 8/10. The CLI gave no grounded answer to ten expected positives and correctly abstained on all ten negatives. Independent citizen questions and labels are pending.
+
+- 2027-01-01 · ABR-006/008 [decree OCR review](02-Research/Data-Protection-Verification.md#french-decree-ocr), commit `480a903`. All five rendered pages checked. The new crops follow the scanned columns and exclude the next decree on p. 5. Five samples remain quarantined with page-specific blockers. Processor tests passed 23, demo tests passed four, and both unchanged 28-passage indexes passed the audit.
 
 - 2027-01-01 · ABR-005/006/008, commit `87713ea`. The [applicability matrix](02-Research/Article-10-Applicability.md#qualified-review-packet) records evidence for the dated edition, draft referral and consumer/telecom overlap. The [vertical-slice specification](03-Architecture/SMS-Vertical-Slice.md) is ready for review. Current-law remains closed.
 
@@ -51,7 +53,7 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Resume here
 
-1. Evaluate fresh French questions about consent, opt-out, channel and prior-customer variants on both local indexes. Keep public regression examples out of scoring and obtain independent citizen questions and labels. Arabic and Darija are deferred for the demo.
+1. Finish the Phase 0 official-source inventory and instrument-lifecycle model. Start with `Import-Csv 07-Resources/Legal-Corpus/Source-Registry/official-sources.csv` and the [ABR-005/006 criteria](Backlog.md#abr-005--inventory-authoritative-moroccan-legal-sources).
 2. The qualified reviewer can use the [Article 10 review packet](02-Research/Article-10-Applicability.md#qualified-review-packet). Adding decree passages requires reviewed OCR transcriptions and replayable admission.
 
 ## Update before handoff

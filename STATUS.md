@@ -44,6 +44,7 @@ The roadmap is a proposal, not proof of implementation.
 
 ## Confirmed achievements
 
+- 2027-01-01 · The [French SMS candidate benchmark](08-Experiments/Retrieval/French-Citizen-Evaluation.md#baseline-results--2027-01-01) found 9/10 exact passage hits at five for keyword and 8/10 for hybrid. The CLI declined all ten answerable cases and all ten expected refusals on both indexes. Independent citizen evaluation remains open.
 - 2027-01-01 · Five [decree OCR](02-Research/Data-Protection-Verification.md#french-decree-ocr) pages passed boundary review. The new crop excludes the next decree on page 5. Processor tests passed 23, demo tests passed four, and both index audits passed. Text admission remains open.
 - 2027-01-01 · The [SMS specification](03-Architecture/SMS-Vertical-Slice.md) and [applicability matrix](02-Research/Article-10-Applicability.md) document the dated evidence, sectoral gaps and tests. The latest verified stage of draft 053.26 is referral to SGG. Current-law retrieval stays closed pending qualified review.
 
@@ -110,7 +111,7 @@ Objective: establish a reliable foundation before committing to expensive implem
 ## Immediate next steps
 
 1. Verify Article 10 applicability and watch draft 053.26 before considering current-law answers. [Research](02-Research/Data-Protection-Verification.md#direct-marketing-by-sms--article-10)
-2. Evaluate independently collected French citizen questions before expanding the [answer slice](Backlog.md#abr-008--specify-the-first-vertical-slice). Arabic and Darija are deferred for this demo.
+2. Obtain independently collected and labelled French questions before expanding the [answer slice](Backlog.md#abr-008--specify-the-first-vertical-slice). The candidate baseline documents retrieval and routing gaps. Arabic and Darija are deferred for this demo.
 3. Track governance review and client instruction loading in the [foundation backlog](Backlog.md#p0--foundation).
 
 ## Open questions

@@ -4,7 +4,7 @@ type: decision-log
 status: active
 phase: 0
 claimed_by: "ABRID maintainers"
-updated: 2026-12-29
+updated: 2027-01-01
 tags: [abrid, decisions, architecture, governance]
 ---
 
@@ -137,6 +137,15 @@ Remote:
 **First workflow:** A citizen asks whether a company can use their phone number for marketing without permission. Start with advertising SMS. Validate retrieval, claim support and abstention through the CLI before designing the conversational interface. Gradually expand to other Moroccan legal fields after verifying evidence and answer quality.
 
 ---
+
+## D-009 — Phase 0 baselines and production selection
+
+- Status: Proposed
+- Date: 2027-01-01
+- Owner: ABRID maintainers
+- Proposal: Continue the tested local PDF, SQLite and prepared-reply workflow under D-007. Compare Docling, PostgreSQL and Qdrant on the same provenance-preserving benchmark before choosing a production stack. Review local and hosted generation against answer quality, legal boundaries, privacy and measured cost.
+- Evidence: [Requirements and options](03-Architecture/Phase-0-Architecture-Comparison.md), [French evaluation](08-Experiments/Retrieval/French-Citizen-Evaluation.md).
+- Consequences: Preserve portable edition metadata and versioned inputs. A storage, model or hosting decision requires explicit maintainer acceptance.
 
 ## Open decisions
 

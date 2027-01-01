@@ -267,12 +267,13 @@ Acceptance criteria:
 ## ABR-010 — Compare architecture options
 
 - Priority: P1
-- Status: in-progress
+- Status: in-review
 - Owner: unclaimed
 - Phase: 0
 - Dependencies: ABR-008, ABR-009
-- Related decisions: [D-005](Decisions.md#d-005--roadmap-technology-choices-remain-proposals)
-- Related research: Pending
+- Related decisions: [D-005](Decisions.md#d-005--roadmap-technology-choices-remain-proposals), [D-009](Decisions.md#d-009--phase-0-baselines-and-production-selection)
+- Related research: [Requirements-first architecture comparison](03-Architecture/Phase-0-Architecture-Comparison.md)
+- Review needed: Benchmarked alternatives at approved scale and maintainer acceptance before production selection.
 
 Acceptance criteria:
 

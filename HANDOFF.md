@@ -23,7 +23,9 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Current checkpoint
 
-- 2027-01-01 · ABR-005/006/008. The [applicability matrix](02-Research/Article-10-Applicability.md#qualified-review-packet) records evidence for the dated edition, draft referral and consumer/telecom overlap. The [vertical-slice specification](03-Architecture/SMS-Vertical-Slice.md) is ready for review. Current-law remains closed.
+- 2027-01-01 · ABR-006/008 [decree OCR review](02-Research/Data-Protection-Verification.md#french-decree-ocr). All five rendered pages checked. The new crops follow the scanned columns and exclude the next decree on p. 5. Five samples remain quarantined with page-specific blockers. Processor tests passed 23, demo tests passed four, and both unchanged 28-passage indexes passed the audit.
+
+- 2027-01-01 · ABR-005/006/008, commit `87713ea`. The [applicability matrix](02-Research/Article-10-Applicability.md#qualified-review-packet) records evidence for the dated edition, draft referral and consumer/telecom overlap. The [vertical-slice specification](03-Architecture/SMS-Vertical-Slice.md) is ready for review. Current-law remains closed.
 
 - 2027-01-01 · ABR-003 [roadmap reconciliation](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2027-01-01) committed as `c19dbdc`. From consolidated baseline `c4f83cb`, the processor suite passed 22 tests, the local RAG suite passed four, and both index audits passed. Each audit covered 47 PDFs, 5,355 pages and 28 reviewed passages. [Commands](STATUS.md#verification--2027-01-01)
 - [French SMS demo](05-Documentation/Legal-Corpus.md#french-sms-demo). Launch [Abrid-FR.cmd](08-Experiments/RAG-Demo/Abrid-FR.cmd) from the consolidated workspace. It serves [the French legal page](08-Experiments/Web/landing-page/pages/legal.html) from the nested landing-page repository at `/legal.html`. Historical Edge checks at 320, 390 and 1440 px covered submission, citations, editing and refusals. Historical CLI checks passed 37 questions on each index.
@@ -49,8 +51,8 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Resume here
 
-1. Complete the five-page decree OCR boundary and passage admission review. The qualified reviewer can use the [Article 10 review packet](02-Research/Article-10-Applicability.md#qualified-review-packet) in parallel.
-2. Collect fresh, independently labelled French questions about consent, opt-out, channel and prior-customer variants. Keep the public regression examples out of scoring. Arabic and Darija are deferred for the demo.
+1. Evaluate fresh French questions about consent, opt-out, channel and prior-customer variants on both local indexes. Keep public regression examples out of scoring and obtain independent citizen questions and labels. Arabic and Darija are deferred for the demo.
+2. The qualified reviewer can use the [Article 10 review packet](02-Research/Article-10-Applicability.md#qualified-review-packet). Adding decree passages requires reviewed OCR transcriptions and replayable admission.
 
 ## Update before handoff
 

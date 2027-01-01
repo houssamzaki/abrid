@@ -11,6 +11,7 @@ from acquire import acquire
 import pymupdf
 
 import corpus
+from ocr_sample import FRENCH_DECREE_SHA256, column_regions
 from process import chunks, extract, process, quality
 from retrieve import REV, build, readonly, search
 
@@ -118,6 +119,24 @@ class CorpusTests(unittest.TestCase):
         self.assertEqual(quality("","fr"),"sparse_or_empty")
         self.assertEqual(quality("French source of sufficient length","ar"),"script_mismatch")
         self.assertEqual(quality("garbled characters in source \ufffd","fr"),"garbled")
+
+    def test_pinned_decree_columns_exclude_next_instrument(self):
+        with pymupdf.open() as pdf:
+            for _ in range(5):
+                pdf.new_page()
+            second_left, second_right = column_regions(pdf[1], FRENCH_DECREE_SHA256)
+            self.assertLess(second_left.x1, second_right.x0)
+            self.assertLess(second_right.x0, pdf[1].rect.width / 2)
+            page = pdf[4]
+            page.insert_text((40, 50), "Gazette header")
+            page.insert_text((40, 790), "Article 50")
+            page.insert_text((330, 75), "Article 51")
+            page.insert_text((330, 330), "Unrelated decree")
+            left, right = column_regions(page, FRENCH_DECREE_SHA256)
+            self.assertEqual(page.get_text(clip=left).strip(), "Article 50")
+            self.assertEqual(page.get_text(clip=right).strip(), "Article 51")
+            _, ordinary_right = column_regions(page, "other edition")
+            self.assertIn("Unrelated decree", page.get_text(clip=ordinary_right))
 
     def test_duplicate_files_broken_row_and_atomic_reports(self):
         bad=dict(self.row,local_path="missing.pdf")

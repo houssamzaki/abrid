@@ -38,6 +38,8 @@ The [quality summary](../07-Resources/Legal-Corpus/Derived/quality-reports/b9414
 
 Four OCR samples ran. French Constitution page 8 recovered readable articles. The two-column French privacy decree interleaved columns. Arabic Constitution page 8 and the Arabic company-law cover still had recognition or order errors. [Sample output](../07-Resources/Legal-Corpus/Derived/ocr/samples/) preserves page mapping, engine versions, and data hashes. OCR stays outside retrieval pending visual review.
 
+The subsequent five-page [decree review](../02-Research/Data-Protection-Verification.md#french-decree-ocr) verified the column dividers and excluded the following gazette decree from page 5. The new samples record exact crop coordinates and residual transcription errors. The native index still has zero admitted decree passages.
+
 ## Retrieval and evaluation
 
 The offline SQLite experiment combines FTS5 with a pinned multilingual MiniLM ONNX model and rank fusion. The [review list](../08-Experiments/Retrieval/reviewed-passages.json) admits 17 visually checked passages from nine editions. Seven Arabic passages use page-checked transcriptions and retain the original native extraction. Results provide document, edition, article, PDF page span, legal status and citation. The default `current` scope has no eligible passages. Use `--status edition` for explicitly edition-scoped research. Repealed editions are excluded. [D-007](../Decisions.md#d-007--local-retrieval-experiment)

@@ -141,6 +141,7 @@ Acceptance criteria:
 - Dependency: ABR-005
 - Related decisions: [D-003](Decisions.md#d-003--initial-product-direction)
 - Related research: [Article 10 applicability matrix](02-Research/Article-10-Applicability.md#qualified-review-packet)
+- Checkpoint: [Five decree pages](02-Research/Data-Protection-Verification.md#french-decree-ocr) have checked order and crop bounds. The scan still needs verified transcription and OCR-to-index provenance before admission.
 
 Acceptance criteria:
 

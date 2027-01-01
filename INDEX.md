@@ -57,7 +57,7 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 - [answer.py](04-Development/Document-Processor/answer.py) — Grounded offline EN/FR CLI for Moroccan advertising SMS questions (Law 09-08 Art. 10 + CNDP guidance) with strict abstention boundaries.
 - [evaluate.py](04-Development/Document-Processor/evaluate.py) — Retrieval recall@k and abstention evaluator writing content-addressed JSON reports.
 - [verify.py](04-Development/Document-Processor/verify.py) — Offline end-to-end integrity audit across originals, extracted pages, chunks, manifests, and SQLite indexes.
-- [test_pipeline.py](04-Development/Document-Processor/test_pipeline.py) & [test_answer.py](04-Development/Document-Processor/test_answer.py) — 22 offline unit tests covering corpus provenance, extraction, retrieval gating, and EN/FR SMS answers.
+- [test_pipeline.py](04-Development/Document-Processor/test_pipeline.py) & [test_answer.py](04-Development/Document-Processor/test_answer.py) — 23 offline unit tests covering corpus provenance, OCR boundaries, extraction, retrieval gating and EN/FR SMS answers.
 - [requirements.txt](04-Development/Document-Processor/requirements.txt), [requirements-semantic.txt](04-Development/Document-Processor/requirements-semantic.txt), [requirements-lock.txt](04-Development/Document-Processor/requirements-lock.txt) — Pinned Python 3.12 dependencies (local `.venv/` gitignored).
 
 ## Authoritative Legal Corpus (`07-Resources/Legal-Corpus/`)

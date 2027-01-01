@@ -4,7 +4,7 @@ type: research
 status: in-progress
 phase: 1
 claimed_by: "unclaimed"
-updated: 2026-12-29
+updated: 2027-01-01
 tags: [abrid, data-protection, legal-corpus, ocr]
 ---
 
@@ -74,7 +74,17 @@ $python = "$dev/.venv/Scripts/python.exe"
 
 ## French decree OCR
 
-Rendered all five pages to verify the two-column layout. At 250 DPI, processing each column separately and reading left before right eliminated the page 1 interleaving. The recognizable numbered headings appeared in increasing order on all five pages. OCR still misread punctuation, including `ART, 2.` on page 1. Page 5 contains the next gazette instrument after Article 51 and needs cropping at the document boundary. Whole pages and partial OCR passages remain excluded from retrieval.
+On 2027-01-01, checked all five rendered pages of the pinned CNDP reproduction against fresh 250-DPI OCR. Native text was empty on every page. The old midpoint crossed the divider on alternating scans. The new two-column sampling uses measured dividers tied to the exact PDF hash, skips the running gazette header and ends the last right column before the next decree.
+
+| PDF page / BO page | Source order | OCR sample suffix | Remaining admission blocker |
+|---|---|---|---|
+| 1 / 1006 | Arts. 1–4 left, 5–16 right | `df506997bb82` | Heading punctuation and character substitutions remain, including `ART, 2.` and a damaged verb in Art. 5. |
+| 2 / 1007 | Arts. 17–22 left, 23–26 right | `b63f31bfc8a0` | Art. 26 continues on page 3. The chapter numeral and words in Art. 25 were misread. |
+| 3 / 1008 | End of Art. 26, then 27–30 left; end of Art. 30, then 31–34 right | `016f1211f557` | Art. 30 crosses columns. Heading punctuation and added characters still require checked transcription. |
+| 4 / 1009 | Arts. 35–38 left, 39–45 right | `a2a5c43cffed` | Arts. 43–45 are present in order. Spacing and punctuation need correction against the page before using the text. |
+| 5 / 1010 | Arts. 46–50 left, 51 and signatures in upper right | `bc423e298697` | The crop excludes Decree 2-07-1237. OCR misreads Art. 51 as `ART. Si.` and retains a stray mark at the end of the left column. |
+
+Each sample records its clip coordinates and remains quarantined. The active builder can approve only candidates in the native extraction snapshot, so it has no decree passage IDs to approve. Admission needs a reviewed OCR transcription path that preserves page and column spans, then passage-by-passage checks. Both existing 28-passage indexes passed the integrity audit. [Commands](../STATUS.md#verification--2027-01-01) · [Pinned official pages](https://www.cndp.ma/wp-content/uploads/2023/06/Decret-2-09-165-FR.pdf#page=1)
 
 ```powershell
 $python = '04-Development/Document-Processor/.venv/Scripts/python.exe'

@@ -36,10 +36,12 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 - [01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md) — Proposed Phases 0–8 and the [verified execution checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2027-01-01).
 
 ## Legal Research & Verification (`02-Research/`)
+- [Article 10 applicability](02-Research/Article-10-Applicability.md) — Source-graded statutory, regulator and sectoral review.
 - [02-Research/Data-Protection-Verification.md](02-Research/Data-Protection-Verification.md) — Law 09-08 & Decree 2-09-165 edition verification, SMS Article 10 review, bilingual review, abstention check, and decree OCR findings.
 - [02-Research/Law-09-08-Reviews/](02-Research/README.md) — 11 rendered PDF page-review PNGs for Law 09-08 (Arabic pp. 8–10, 15, 32; French pp. 7–9, 13, 29) backing `reviewed-passages.json`.
 
 ## Architecture & Documentation (`03-Architecture/`, `05-Documentation/`, `06-Logs/`)
+- [Advertising SMS vertical-slice specification](03-Architecture/SMS-Vertical-Slice.md) — Sources, retrieval, citations, abstentions and acceptance checks.
 - [03-Architecture/README.md](03-Architecture/README.md) — Architecture docs home (open Phase 0 decisions tracked in `Decisions.md`).
 - [05-Documentation/Legal-Corpus.md](05-Documentation/Legal-Corpus.md) — End-to-end corpus ingestion, OCR, retrieval, audit (`verify.py`), and grounded SMS CLI reproduction guide.
 - [06-Logs/CHANGELOG_REORG.md](06-Logs/CHANGELOG_REORG.md) — Complete log of moves, renames, path fixes, Git bundle backup, and `_trash/` items from the 2027-01-01 vault reorganization.

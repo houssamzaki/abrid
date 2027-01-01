@@ -120,7 +120,7 @@ Acceptance criteria:
 - Owner: unclaimed
 - Phase: 0
 - Related decisions: [D-003](Decisions.md#d-003--initial-product-direction)
-- Related research: Pending
+- Related research: [Article 10 applicability matrix](02-Research/Article-10-Applicability.md)
 
 Acceptance criteria:
 
@@ -140,7 +140,7 @@ Acceptance criteria:
 - Phase: 0
 - Dependency: ABR-005
 - Related decisions: [D-003](Decisions.md#d-003--initial-product-direction)
-- Related research: Pending
+- Related research: [Article 10 applicability matrix](02-Research/Article-10-Applicability.md#qualified-review-packet)
 
 Acceptance criteria:
 
@@ -223,7 +223,7 @@ Acceptance criteria:
 - Phase: 0
 - Dependencies: ABR-004, ABR-005, ABR-006, ABR-007, ABR-014, ABR-015
 - Related decisions: [D-003](Decisions.md#d-003--initial-product-direction), [D-005](Decisions.md#d-005--roadmap-technology-choices-remain-proposals)
-- Related research: [Article 10 and CNDP guidance](02-Research/Data-Protection-Verification.md#direct-marketing-by-sms--article-10)
+- Related research: [Applicability and qualified review](02-Research/Article-10-Applicability.md), [vertical-slice specification](03-Architecture/SMS-Vertical-Slice.md)
 - Local checkpoint: The English and French SMS workflow passed 20 unit tests and 22 CLI question cases. Review Article 10's applicability and the treatment of the SMS exception before a wider rollout. [Implementation and checks](05-Documentation/Legal-Corpus.md#grounded-cli-answer-for-advertising-sms)
 
 Acceptance criteria:

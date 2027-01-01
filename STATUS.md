@@ -44,6 +44,8 @@ The roadmap is a proposal, not proof of implementation.
 
 ## Confirmed achievements
 
+- 2027-01-01 · The [SMS specification](03-Architecture/SMS-Vertical-Slice.md) and [applicability matrix](02-Research/Article-10-Applicability.md) document the dated evidence, sectoral gaps and tests. The latest verified stage of draft 053.26 is referral to SGG. Current-law retrieval stays closed pending qualified review.
+
 - 2027-01-01 · [French SMS demo](05-Documentation/Legal-Corpus.md#french-sms-demo) passed 22 processor tests and 37 questions per local index. The French web client displays page-specific references and French refusals.
 - 2027-01-01 · [SMS boundary checks](05-Documentation/Legal-Corpus.md#sms-boundary-checks) passed for 15 synthetic prompts. General Arabic and Darija permission probes still received refusals.
 

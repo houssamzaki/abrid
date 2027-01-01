@@ -23,7 +23,9 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Current checkpoint
 
-- 2027-01-01 · ABR-003 [roadmap reconciliation](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2027-01-01). From consolidated baseline `c4f83cb`, the processor suite passed 22 tests, the local RAG suite passed four, and both index audits passed. Each audit covered 47 PDFs, 5,355 pages and 28 reviewed passages. [Commands](STATUS.md#verification--2027-01-01)
+- 2027-01-01 · ABR-005/006/008. The [applicability matrix](02-Research/Article-10-Applicability.md#qualified-review-packet) records evidence for the dated edition, draft referral and consumer/telecom overlap. The [vertical-slice specification](03-Architecture/SMS-Vertical-Slice.md) is ready for review. Current-law remains closed.
+
+- 2027-01-01 · ABR-003 [roadmap reconciliation](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2027-01-01) committed as `c19dbdc`. From consolidated baseline `c4f83cb`, the processor suite passed 22 tests, the local RAG suite passed four, and both index audits passed. Each audit covered 47 PDFs, 5,355 pages and 28 reviewed passages. [Commands](STATUS.md#verification--2027-01-01)
 - [French SMS demo](05-Documentation/Legal-Corpus.md#french-sms-demo). Launch [Abrid-FR.cmd](08-Experiments/RAG-Demo/Abrid-FR.cmd) from the consolidated workspace. It serves [the French legal page](08-Experiments/Web/landing-page/pages/legal.html) from the nested landing-page repository at `/legal.html`. Historical Edge checks at 320, 390 and 1440 px covered submission, citations, editing and refusals. Historical CLI checks passed 37 questions on each index.
 
 - 2027-01-01 · ABR-009 [SMS boundary checks](05-Documentation/Legal-Corpus.md#sms-boundary-checks). Ran `& './04-Development/Document-Processor/.venv/Scripts/python.exe' -B -m unittest discover -s 04-Development/Document-Processor -p 'test_*.py'` from the repository root. All 21 passed. Both local indexes passed 15 refusal checks and five supported controls. Collect independent questions next. Arabic and Darija answers remain unsupported. The [Ministry report](https://www.chambredesrepresentants.ma/system/files/documents/RapportBudgetJustice.pdf#page=82) records referral. Searches of SGG and the House of Representatives for 053.26 and 09-08 did not establish adoption or commencement. Keep the current-law restriction.
@@ -47,9 +49,8 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Resume here
 
-1. Resolve the Article 10 applicability gap. Check draft 053.26 against SGG and Parliament for adoption and commencement, and reconcile the statute, CNDP SMS guidance and consumer and telecom rules before opening current-law answers.
+1. Complete the five-page decree OCR boundary and passage admission review. The qualified reviewer can use the [Article 10 review packet](02-Research/Article-10-Applicability.md#qualified-review-packet) in parallel.
 2. Collect fresh, independently labelled French questions about consent, opt-out, channel and prior-customer variants. Keep the public regression examples out of scoring. Arabic and Darija are deferred for the demo.
-3. Continue the decree OCR page-boundary and applicability review before admitting decree passages.
 
 ## Update before handoff
 

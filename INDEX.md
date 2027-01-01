@@ -36,6 +36,7 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 - [01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md) — Proposed Phases 0–8 and the [verified execution checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2027-01-01).
 
 ## Legal Research & Verification (`02-Research/`)
+- [Privacy and data governance assessment](02-Research/Privacy-Assessment.md) — Data flows, storage, transfers, retention and accountable review.
 - [Official-source inventory](02-Research/Official-Source-Inventory.md) — Authority, access, authenticity and freshness across 15 official entry points.
 - [Article 10 applicability](02-Research/Article-10-Applicability.md) — Source-graded statutory, regulator and sectoral review.
 - [02-Research/Data-Protection-Verification.md](02-Research/Data-Protection-Verification.md) — Law 09-08 & Decree 2-09-165 edition verification, SMS Article 10 review, bilingual review, abstention check, and decree OCR findings.

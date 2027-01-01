@@ -156,12 +156,13 @@ Acceptance criteria:
 ## ABR-007 — Assess privacy and data governance
 
 - Priority: P0
-- Status: not-started
+- Status: in-review
 - Owner: unclaimed
 - Phase: 0
 - Dependency: ABR-004
 - Related decisions: Pending
-- Related research: Pending
+- Related research: [Privacy assessment](02-Research/Privacy-Assessment.md)
+- Review needed: Legal basis, CNDP filing and transfer requirements, provider terms and retention/rights workflow. The general RAG server's legal routing is covered by ABR-014.
 
 Acceptance criteria:
 

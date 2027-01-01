@@ -44,6 +44,7 @@ The roadmap is a proposal, not proof of implementation.
 
 ## Confirmed achievements
 
+- 2027-01-01 · [Privacy assessment](02-Research/Privacy-Assessment.md) documents the observed CLI and demo data flows, provider boundary and outstanding retention and rights decisions. ABR-007 is in review.
 - 2027-01-01 · [Source inventory](02-Research/Official-Source-Inventory.md) and [lifecycle specification](03-Architecture/Legal-Document-Lifecycle.md) now cover 15 access points and discrete legal events. Regenerated snapshot `ad421433296c20c9` with three metadata updates and byte-identical candidate chunks. Both indexes audited successfully against it.
 - 2027-01-01 · The [French SMS candidate benchmark](08-Experiments/Retrieval/French-Citizen-Evaluation.md#baseline-results--2027-01-01) found 9/10 exact passage hits at five for keyword and 8/10 for hybrid. The CLI declined all ten answerable cases and all ten expected refusals on both indexes. Independent citizen evaluation remains open.
 - 2027-01-01 · Five [decree OCR](02-Research/Data-Protection-Verification.md#french-decree-ocr) pages passed boundary review. The new crop excludes the next decree on page 5. Processor tests passed 23, demo tests passed four, and both index audits passed. Text admission remains open.

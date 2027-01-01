@@ -23,7 +23,9 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Current checkpoint
 
-- 2027-01-01 · ABR-005/006. [Source inventory](02-Research/Official-Source-Inventory.md), [lifecycle specification](03-Architecture/Legal-Document-Lifecycle.md) and snapshot `ad421433296c20c9` updated. Three metadata records changed. Both indexes passed audit with byte-identical candidate chunks. [Verification](STATUS.md#verification--2027-01-01)
+- 2027-01-01 · ABR-007 [privacy assessment](02-Research/Privacy-Assessment.md). Baseline data flows and qualified-review questions recorded. The legal route in the general server can send questions/history when provider keys are present. Correct that in ABR-014.
+
+- 2027-01-01 · ABR-005/006, commit `8f9d9be`. [Source inventory](02-Research/Official-Source-Inventory.md), [lifecycle specification](03-Architecture/Legal-Document-Lifecycle.md) and snapshot `ad421433296c20c9` updated. Three metadata records changed. Both indexes passed audit with byte-identical candidate chunks. [Verification](STATUS.md#verification--2027-01-01)
 - 2027-01-01 · ABR-009, commit `8bd16cb`. [French candidate benchmark](08-Experiments/Retrieval/French-Citizen-Evaluation.md) scored 20 separate prompts on both audited indexes. Keyword hit 9/10 expected passages at five and hybrid 8/10. The CLI gave no grounded answer to ten expected positives and correctly abstained on all ten negatives. Independent citizen questions and labels are pending.
 
 - 2027-01-01 · ABR-006/008 [decree OCR review](02-Research/Data-Protection-Verification.md#french-decree-ocr), commit `480a903`. All five rendered pages checked. The new crops follow the scanned columns and exclude the next decree on p. 5. Five samples remain quarantined with page-specific blockers. Processor tests passed 23, demo tests passed four, and both unchanged 28-passage indexes passed the audit.
@@ -54,7 +56,7 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Resume here
 
-1. Assess privacy for the CLI and RAG demo. Start with `Get-Content 08-Experiments/RAG-Demo/rag_app.py` and the [ABR-007 criteria](Backlog.md#abr-007--assess-privacy-and-data-governance).
+1. Harden the local legal route and complete the [ABR-014 threat model](Backlog.md#abr-014--establish-the-security-threat-model). Start with `rg -n 'ask_legal|LEGAL_ROUTING|gemini_request' 08-Experiments/RAG-Demo`.
 2. The qualified reviewer can use the [Article 10 review packet](02-Research/Article-10-Applicability.md#qualified-review-packet). Adding decree passages requires reviewed OCR transcriptions and replayable admission.
 
 ## Update before handoff

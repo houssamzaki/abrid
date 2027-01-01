@@ -44,6 +44,8 @@ The roadmap is a proposal, not proof of implementation.
 
 ## Confirmed achievements
 
+- 2027-01-01 · [Deployment and observability](03-Architecture/Deployment-and-Observability.md) and [business validation](02-Research/Business-Assumptions-Validation.md) proposals documented. Both local SQLite backup copies passed audit. Pilot and paid-service evidence remain open.
+
 - 2027-01-01 · [French answer UX](05-Documentation/Answer-UX.md) verified in Edge at 320, 390 and 1440 CSS px. The page and script are checkpointed locally in the nested repo at `c991b2a`. The four demo tests passed.
 
 - 2027-01-01 · [Governance and client instruction audit](05-Documentation/Governance-and-Client-Loading.md) checked the five root files, verified three installed CLI versions and added the Claude adapter. Maintainer adoption and fresh-session verification remain open.

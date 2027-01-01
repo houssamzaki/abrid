@@ -118,7 +118,7 @@ Acceptance criteria:
 ## ABR-005 — Inventory authoritative Moroccan legal sources
 
 - Priority: P0
-- Status: in-progress
+- Status: in-review
 - Owner: unclaimed
 - Phase: 0
 - Related decisions: [D-003](Decisions.md#d-003--initial-product-direction)
@@ -138,7 +138,7 @@ Acceptance criteria:
 ## ABR-006 — Define legal document provenance and lifecycle
 
 - Priority: P0
-- Status: in-progress
+- Status: in-review
 - Owner: unclaimed
 - Phase: 0
 - Dependency: ABR-005
@@ -311,12 +311,13 @@ Acceptance criteria:
 ## ABR-012 — Define deployment and observability
 
 - Priority: P2
-- Status: not-started
+- Status: in-review
 - Owner: unclaimed
 - Phase: 1
 - Dependency: ABR-010
 - Related decisions: [D-005](Decisions.md#d-005--roadmap-technology-choices-remain-proposals)
-- Related research: Pending
+- Related research: [Deployment, observability and cost specification](03-Architecture/Deployment-and-Observability.md)
+- Checkpoint: Both local SQLite backups restored and passed the corpus audit. Staging load, recovery, retention and cost-limit validation remain open.
 
 Acceptance criteria:
 
@@ -329,12 +330,13 @@ Acceptance criteria:
 ## ABR-013 — Validate business assumptions
 
 - Priority: P2
-- Status: not-started
+- Status: in-review
 - Owner: unclaimed
 - Phase: 1
 - Dependencies: ABR-004, ABR-011
 - Related decisions: [D-003](Decisions.md#d-003--initial-product-direction)
-- Related research: Pending
+- Related research: [Business validation framework](02-Research/Business-Assumptions-Validation.md)
+- Review needed: Approve the research protocol and collect actual citizen, pricing and operating cost evidence.
 
 Acceptance criteria:
 

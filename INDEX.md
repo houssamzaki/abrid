@@ -37,6 +37,7 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 - [01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md) — Proposed Phases 0–8 and the [verified execution checkpoint](01-Roadmap/ABRID_Product_and_Engineering_Roadmap.md#execution-checkpoint--2027-01-01).
 
 ## Legal Research & Verification (`02-Research/`)
+- [Business assumptions validation](02-Research/Business-Assumptions-Validation.md) — Proposed user, retention, pricing and cost tests.
 - [Legal obligations and source-rights register](02-Research/Legal-Obligations-and-Source-Rights.md) — Product boundaries, licensing, publisher terms and review ownership.
 - [Privacy and data governance assessment](02-Research/Privacy-Assessment.md) — Data flows, storage, transfers, retention and accountable review.
 - [Official-source inventory](02-Research/Official-Source-Inventory.md) — Authority, access, authenticity and freshness across 15 official entry points.
@@ -45,6 +46,7 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 - [02-Research/Law-09-08-Reviews/](02-Research/README.md) — 11 rendered PDF page-review PNGs for Law 09-08 (Arabic pp. 8–10, 15, 32; French pp. 7–9, 13, 29) backing `reviewed-passages.json`.
 
 ## Architecture & Documentation (`03-Architecture/`, `05-Documentation/`, `06-Logs/`)
+- [Deployment, observability and cost](03-Architecture/Deployment-and-Observability.md) — Promotion, monitoring, recovery, retention and scenario costs.
 - [Grounded answer UX](05-Documentation/Answer-UX.md) — Citation, edition, abstention, accessibility and mobile behavior for the local French demo.
 - [Governance and client instruction audit](05-Documentation/Governance-and-Client-Loading.md) — Five-file baseline review, client versions, adapters and runtime checks.
 - [Phase 0 architecture comparison](03-Architecture/Phase-0-Architecture-Comparison.md) — Requirements, extraction and retrieval alternatives, cost and selection evidence.

@@ -23,7 +23,9 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Current checkpoint
 
-- 2027-01-01 · ABR-011 [French answer UX](05-Documentation/Answer-UX.md), nested branch `work/french-legal-ux`, commit `c991b2a`. Edge checks passed at 320, 390 and 1440 CSS px. The four demo tests passed. Manual accessibility and maintainer review remain open.
+- 2027-01-01 · ABR-012/013 [deployment and cost](03-Architecture/Deployment-and-Observability.md) and [business validation](02-Research/Business-Assumptions-Validation.md) proposals. Both temporary SQLite backup copies passed corpus/index audit. Staging and citizen research remain in review.
+
+- 2027-01-01 · ABR-011 [French answer UX](05-Documentation/Answer-UX.md), ABRID commit `3718326`, nested branch `work/french-legal-ux` at `c991b2a`. Edge checks passed at 320, 390 and 1440 CSS px. The four demo tests passed. Manual accessibility and maintainer review remain open.
 
 - 2027-01-01 · ABR-001/002 [governance and client loading](05-Documentation/Governance-and-Client-Loading.md), commit `63aca24`. Codex 0.180.0, Claude Code 2.1.353 and OpenCode 2.6.6 verified. The Claude adapter imports the canonical policy. Separate authenticated loading and adoption remain in review.
 
@@ -66,8 +68,8 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Resume here
 
-1. Write the [ABR-012/013 operations and validation plans](Backlog.md#abr-012--define-deployment-and-observability). Start with `Get-Content 03-Architecture/Phase-0-Architecture-Comparison.md`.
-2. The qualified reviewer can use the [Article 10 review packet](02-Research/Article-10-Applicability.md#qualified-review-packet). Adding decree passages requires reviewed OCR transcriptions and replayable admission.
+1. Continue Wave 1–2 acceptance. Start with `Get-Content 02-Research/Article-10-Applicability.md,08-Experiments/Retrieval/French-Citizen-Evaluation.md`. Obtain qualified applicability review and independently collected, labelled French questions. Retain the current-law gate and existing 28 reviewed passages.
+2. Expansion remains gated by those Wave 1–2 criteria. After acceptance, page-check and evaluate the next eligible Law 09-08 rights passages under edition scope. Decree promotion also needs reviewed OCR transcriptions and replayable admission.
 
 ## Update before handoff
 

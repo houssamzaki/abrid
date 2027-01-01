@@ -5,7 +5,7 @@ import chatPreview from './assets/chat-preview.webp'
 import mascot from './assets/mascot.png'
 import appStoreBlack from './assets/app-store-black.svg'
 import googlePlay from './assets/google-play.svg'
-import downloadQr from './assets/download-qr.svg'
+import downloadQr from './assets/download-new.svg'
 import './styles.css'
 
 const routes = { About: '/#about', Pricing: '/pricing', Download: '/download', 'Sign in': '/sign-in', 'Sign up': '/sign-up' }

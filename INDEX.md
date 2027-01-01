@@ -45,6 +45,7 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 - [02-Research/Law-09-08-Reviews/](02-Research/README.md) — 11 rendered PDF page-review PNGs for Law 09-08 (Arabic pp. 8–10, 15, 32; French pp. 7–9, 13, 29) backing `reviewed-passages.json`.
 
 ## Architecture & Documentation (`03-Architecture/`, `05-Documentation/`, `06-Logs/`)
+- [Grounded answer UX](05-Documentation/Answer-UX.md) — Citation, edition, abstention, accessibility and mobile behavior for the local French demo.
 - [Governance and client instruction audit](05-Documentation/Governance-and-Client-Loading.md) — Five-file baseline review, client versions, adapters and runtime checks.
 - [Phase 0 architecture comparison](03-Architecture/Phase-0-Architecture-Comparison.md) — Requirements, extraction and retrieval alternatives, cost and selection evidence.
 - [Security threat model](03-Architecture/Security-Threat-Model.md) — Ingestion, retrieval and demo boundaries and defensive validation.

@@ -23,7 +23,9 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Current checkpoint
 
-- 2027-01-01 · ABR-001/002 [governance and client loading](05-Documentation/Governance-and-Client-Loading.md). Codex 0.180.0, Claude Code 2.1.353 and OpenCode 2.6.6 verified. The Claude adapter imports the canonical policy. Separate authenticated loading and adoption remain in review.
+- 2027-01-01 · ABR-011 [French answer UX](05-Documentation/Answer-UX.md), nested branch `work/french-legal-ux`, commit `c991b2a`. Edge checks passed at 320, 390 and 1440 CSS px. The four demo tests passed. Manual accessibility and maintainer review remain open.
+
+- 2027-01-01 · ABR-001/002 [governance and client loading](05-Documentation/Governance-and-Client-Loading.md), commit `63aca24`. Codex 0.180.0, Claude Code 2.1.353 and OpenCode 2.6.6 verified. The Claude adapter imports the canonical policy. Separate authenticated loading and adoption remain in review.
 
 - 2027-01-01 · ABR-010 [architecture comparison](03-Architecture/Phase-0-Architecture-Comparison.md), commit `27b5600`, proposal D-009. Benchmarked 30 local warm lookups per mode with 28 indexed passages. Production candidates require representative measurements and maintainer review.
 
@@ -64,7 +66,7 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Resume here
 
-1. Specify and verify the [ABR-011 answer UX](Backlog.md#abr-011--define-answer-ux). Start with `git -C 08-Experiments/Web/landing-page status --short --branch` to distinguish the existing nested changes from the local French demo refinements.
+1. Write the [ABR-012/013 operations and validation plans](Backlog.md#abr-012--define-deployment-and-observability). Start with `Get-Content 03-Architecture/Phase-0-Architecture-Comparison.md`.
 2. The qualified reviewer can use the [Article 10 review packet](02-Research/Article-10-Applicability.md#qualified-review-packet). Adding decree passages requires reviewed OCR transcriptions and replayable admission.
 
 ## Update before handoff

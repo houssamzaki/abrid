@@ -8,6 +8,8 @@ Open the [French legal demo](http://127.0.0.1:8000/legal.html), select **Essayer
 
 The legal endpoint runs locally even when the server has model provider keys for document upload chat. It passes each question to the CLI through standard input. [Threat model](../../03-Architecture/Security-Threat-Model.md)
 
+The French legal page and script are committed locally in the nested landing-page repository on `work/french-legal-ux` at `c991b2a`. [Answer UX and verification](../../05-Documentation/Answer-UX.md)
+
 The default ABRID checkout is `SecondBrain/Projects/Abrid` under your home folder. Set `ABRID_REPO` if yours is elsewhere. The checkout needs the document processor’s Windows virtual environment and the local keyword index `dce7b92658ab7dd4.sqlite`.
 
 ## Document upload demo

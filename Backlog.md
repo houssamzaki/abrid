@@ -292,12 +292,13 @@ Acceptance criteria:
 ## ABR-011 — Define answer UX
 
 - Priority: P2
-- Status: not-started
+- Status: in-review
 - Owner: unclaimed
 - Phase: 1
 - Dependencies: ABR-004, ABR-008
 - Related decisions: Pending
-- Related research: Pending
+- Related research: [Answer UX specification and browser verification](05-Documentation/Answer-UX.md)
+- Checkpoint: Nested `c991b2a`, 320/390/1440-pixel Edge checks and four passing demo tests. Manual screen-reader review and maintainer acceptance remain open.
 
 Acceptance criteria:
 

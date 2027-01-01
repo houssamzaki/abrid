@@ -23,7 +23,9 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Current checkpoint
 
-- 2027-01-01 · ABR-007 [privacy assessment](02-Research/Privacy-Assessment.md). Baseline data flows and qualified-review questions recorded. The legal route in the general server can send questions/history when provider keys are present. Correct that in ABR-014.
+- 2027-01-01 · ABR-014 [threat model and local checks](03-Architecture/Security-Threat-Model.md#local-verification--2027-01-01). Removed provider routing from legal questions, moved legal question input to stdin and moved Gemini credentials to headers. Tests 23/23 and 4/4, plus both index audits and two live local CLI smoke cases.
+
+- 2027-01-01 · ABR-007 [privacy assessment](02-Research/Privacy-Assessment.md), commit `21d1670`. Baseline data flows and qualified-review questions recorded.
 
 - 2027-01-01 · ABR-005/006, commit `8f9d9be`. [Source inventory](02-Research/Official-Source-Inventory.md), [lifecycle specification](03-Architecture/Legal-Document-Lifecycle.md) and snapshot `ad421433296c20c9` updated. Three metadata records changed. Both indexes passed audit with byte-identical candidate chunks. [Verification](STATUS.md#verification--2027-01-01)
 - 2027-01-01 · ABR-009, commit `8bd16cb`. [French candidate benchmark](08-Experiments/Retrieval/French-Citizen-Evaluation.md) scored 20 separate prompts on both audited indexes. Keyword hit 9/10 expected passages at five and hybrid 8/10. The CLI gave no grounded answer to ten expected positives and correctly abstained on all ten negatives. Independent citizen questions and labels are pending.
@@ -56,7 +58,7 @@ Moroccan citizens are the initial audience. They should be able to ask everyday 
 
 ## Resume here
 
-1. Harden the local legal route and complete the [ABR-014 threat model](Backlog.md#abr-014--establish-the-security-threat-model). Start with `rg -n 'ask_legal|LEGAL_ROUTING|gemini_request' 08-Experiments/RAG-Demo`.
+1. Complete the [ABR-015 source-rights and legal obligations register](Backlog.md#abr-015--assess-legal-obligations-and-source-rights). Start with `Import-Csv 07-Resources/Legal-Corpus/Source-Registry/official-sources.csv`.
 2. The qualified reviewer can use the [Article 10 review packet](02-Research/Article-10-Applicability.md#qualified-review-packet). Adding decree passages requires reviewed OCR transcriptions and replayable admission.
 
 ## Update before handoff

@@ -18,7 +18,8 @@ class RagTest(unittest.TestCase):
     def test_legal_chat_uses_reviewed_local_index(self):
         with (
             tempfile.TemporaryDirectory() as directory,
-            patch.dict("os.environ", {"ABRID_REPO": directory}),
+            patch.dict("os.environ", {"ABRID_REPO": directory, "GEMINI_GENERATION_API_KEY": "configured-mock"}),
+            patch("rag_app.httpx.post") as network,
             patch("rag_app.subprocess.run") as run,
             TestClient(rag_app.app, base_url="http://localhost") as client,
         ):
@@ -33,23 +34,30 @@ class RagTest(unittest.TestCase):
             index = Path(directory) / "08-Experiments/Retrieval/indexes/dce7b92658ab7dd4.sqlite"
             index.parent.mkdir(parents=True)
             index.touch()
-            run.return_value.stdout = "D’après l’édition de 2009.\n"
-            response = client.post("/api/legal/ask", json=payload)
-            self.assertEqual(response.status_code, 200)
-            self.assertEqual(response.json(), {"answer": "D’après l’édition de 2009."})
-            self.assertEqual(run.call_args.args[0][-5:], ["--reply-language", "fr", "--", str(index.resolve()), question])
-            self.assertEqual(run.call_args.kwargs["timeout"], 10)
+            for reply in ("D’après l’édition de 2009. [Source](https://www.cndp.ma/test)",
+                          "Je n'ai pas assez de sources vérifiées pour répondre."):
+                with self.subTest(reply=reply):
+                    run.return_value.stdout = reply + "\n"
+                    response = client.post("/api/legal/ask", json={**payload, "history": ["Une question précédente."]})
+                    self.assertEqual(response.status_code, 200)
+                    self.assertEqual(response.json(), {"answer": reply})
+                    self.assertEqual(run.call_args.args[0][-3:], ["--reply-language", "fr", str(index.resolve())])
+                    self.assertEqual(run.call_args.kwargs["input"], question)
+                    self.assertEqual(run.call_args.kwargs["timeout"], 10)
+            network.assert_not_called()
 
     def test_gemini_flow(self):
         request = httpx.Request("POST", "https://generativelanguage.googleapis.com")
 
-        def gemini(url, *, params, json, **kwargs):
-            self.assertIn(params, ({"key": "embedding-mock"}, {"key": "generation-mock"}))
+        def gemini(url, *, headers, json, **kwargs):
+            self.assertNotIn("params", kwargs)
             if ":batchEmbedContents" in url:
+                self.assertEqual(headers, {"x-goog-api-key": "embedding-mock"})
                 return httpx.Response(200, request=request, json={
                     "embeddings": [{"values": [1] + [0] * 1535} for _ in json["requests"]]
                 })
             self.assertIn(":generateContent", url)
+            self.assertEqual(headers, {"x-goog-api-key": "generation-mock"})
             self.assertIn("five days", json["contents"][0]["parts"][0]["text"])
             return httpx.Response(200, request=request, json={
                 "candidates": [{"content": {"parts": [{"text": "Five days [S1]."}]}}]

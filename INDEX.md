@@ -43,6 +43,7 @@ Every meaningful file and project in the ABRID vault, grouped by type. Update th
 - [02-Research/Law-09-08-Reviews/](02-Research/README.md) — 11 rendered PDF page-review PNGs for Law 09-08 (Arabic pp. 8–10, 15, 32; French pp. 7–9, 13, 29) backing `reviewed-passages.json`.
 
 ## Architecture & Documentation (`03-Architecture/`, `05-Documentation/`, `06-Logs/`)
+- [Security threat model](03-Architecture/Security-Threat-Model.md) — Ingestion, retrieval and demo boundaries and defensive validation.
 - [Legal document provenance and lifecycle](03-Architecture/Legal-Document-Lifecycle.md) — Instrument, publication, edition, lifecycle event, provision and review fields.
 - [Advertising SMS vertical-slice specification](03-Architecture/SMS-Vertical-Slice.md) — Sources, retrieval, citations, abstentions and acceptance checks.
 - [03-Architecture/README.md](03-Architecture/README.md) — Architecture docs home (open Phase 0 decisions tracked in `Decisions.md`).

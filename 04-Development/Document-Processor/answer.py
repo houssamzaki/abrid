@@ -2,6 +2,7 @@
 import argparse
 import re
 import sqlite3
+import sys
 from pathlib import Path
 
 from corpus import digest, jsontext
@@ -121,10 +122,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--reply-language", choices=MESSAGES)
     parser.add_argument("index", type=Path)
-    parser.add_argument("question")
+    parser.add_argument("question", nargs="?", help="read from standard input if omitted")
     args = parser.parse_args()
+    question = args.question if args.question is not None else sys.stdin.read()
     try:
         with readonly(args.index) as db:
-            print(answer(db, args.question, reply_language=args.reply_language))
+            print(answer(db, question, reply_language=args.reply_language))
     except (OSError, sqlite3.Error, ValueError, KeyError, TypeError):
         parser.exit(2, "Unable to read the reviewed ABRID index.\n")

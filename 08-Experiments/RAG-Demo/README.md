@@ -6,6 +6,8 @@ On this Windows machine, double-click [Abrid-FR.cmd](Abrid-FR.cmd) and keep the 
 
 Open the [French legal demo](http://127.0.0.1:8000/legal.html), select **Essayer un exemple**, and press Enter. Shift+Enter inserts a line break. The numbered links point to the reviewed 2009 edition of Article 10 and the CNDP guidance. Try **Est-ce légal aujourd’hui ?** to check the current-law refusal. The demo reads the pinned keyword index through ABRID’s offline answer script. Questions are handled independently.
 
+The legal endpoint runs locally even when the server has model provider keys for document upload chat. It passes each question to the CLI through standard input. [Threat model](../../03-Architecture/Security-Threat-Model.md)
+
 The default ABRID checkout is `SecondBrain/Projects/Abrid` under your home folder. Set `ABRID_REPO` if yours is elsewhere. The checkout needs the document processor’s Windows virtual environment and the local keyword index `dce7b92658ab7dd4.sqlite`.
 
 ## Document upload demo

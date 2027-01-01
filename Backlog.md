@@ -177,11 +177,12 @@ Acceptance criteria:
 ## ABR-014 — Establish the security threat model
 
 - Priority: P0
-- Status: not-started
+- Status: in-review
 - Owner: unclaimed
 - Phase: 0
 - Related decisions: Pending
-- Related research: Pending
+- Related research: [Security threat model](03-Architecture/Security-Threat-Model.md)
+- Checkpoint: Verified local-only legal routing, stdin question passing and Gemini header authentication. Maintainer review and pre-pilot isolation, logging and recovery checks remain open.
 
 Acceptance criteria:
 
